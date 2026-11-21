@@ -1,0 +1,895 @@
+{
+ "provas": [
+  {
+   "id": "pcd-est",
+   "materia": "PCD",
+   "nome": "PCD – Estágio Supervisionado",
+   "data": "2026-11-24",
+   "formato": "Caso clínico único, itens A–E, 100% discursiva",
+   "total": 6
+  },
+  {
+   "id": "odonto-ci",
+   "materia": "Odontopediatria",
+   "nome": "Odontopediatria – Clínica Integrada",
+   "data": "2026-11-25",
+   "formato": "8 objetivas (0,5) + 2 discursivas (1,5)",
+   "total": 7
+  },
+  {
+   "id": "odonto-est",
+   "materia": "Odontopediatria",
+   "nome": "Odontopediatria – Estágio Supervisionado",
+   "data": "2026-11-26",
+   "formato": "4 casos clínicos de 1,5 com subitens, 100% discursiva",
+   "total": 6
+  },
+  {
+   "id": "pcd-ci",
+   "materia": "PCD",
+   "nome": "PCD – Clínica Integrada",
+   "data": "2026-11-30",
+   "formato": "8 objetivas (0,5) + 2 discursivas (1,5)",
+   "total": 7
+  }
+ ],
+ "dias": [
+  {
+   "data": "2026-11-19",
+   "rotulo": "qui",
+   "tempo": "~2 h 30",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Análise das provas do 1º bimestre: onde você perdeu pontos",
+     "tempoMin": 20,
+     "link": {
+      "view": "analise",
+      "filtro": {}
+     },
+     "detalhe": "Leia a análise e o roteiro de resposta do Estágio. Isso vale para todas as discursivas daqui até a prova.",
+     "id": "20261119-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Paciente oncológico (RT, QT, mucosite, xerostomia, cárie de radiação, osteorradionecrose, trismo)",
+     "tempoMin": 40,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Oncológico, idoso e gestante"
+      }
+     },
+     "id": "20261119-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Paciente oncológico",
+     "tempoMin": 25,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-onco",
+        "pcd-oncoef"
+       ],
+       "titulo": "Paciente oncológico",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261119-3"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Autoimunes (pênfigo vulgar, PMM, lúpus, Sjögren, líquen plano)",
+     "tempoMin": 30,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Doenças infecciosas e autoimunes"
+      }
+     },
+     "id": "20261119-4"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Autoimunes",
+     "tempoMin": 20,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-penf",
+        "pcd-lupus"
+       ],
+       "titulo": "Autoimunes",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261119-5"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "erros",
+     "titulo": "Refazer os erros do dia",
+     "tempoMin": 15,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261119-6"
+    }
+   ],
+   "nota": "Como o caderno começou hoje, este dia junta o que estava previsto para 18/11 (Oncológico e Autoimunes)."
+  },
+  {
+   "data": "2026-11-20",
+   "rotulo": "sex",
+   "tempo": "~3 h",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Gestante (trimestres, hipotensão supina, radiografia, anestesia, prescrição)",
+     "tempoMin": 30,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Oncológico, idoso e gestante"
+      }
+     },
+     "id": "20261120-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Gestação",
+     "tempoMin": 15,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-gest"
+       ],
+       "titulo": "Gestante",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261120-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Idoso, Parkinson e demência/Alzheimer",
+     "tempoMin": 30,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Oncológico, idoso e gestante"
+      }
+     },
+     "id": "20261120-3"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Parkinson e Demência/idoso",
+     "tempoMin": 20,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-park",
+        "pcd-idoso"
+       ],
+       "titulo": "Parkinson, idoso e demência",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261120-4"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Infecciosas (sífilis, tuberculose, fúngicas, virais)",
+     "tempoMin": 30,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Doenças infecciosas e autoimunes"
+      }
+     },
+     "id": "20261120-5"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Infecções fúngicas e virais",
+     "tempoMin": 20,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-sif",
+        "pcd-cand",
+        "pcd-paraco",
+        "pcd-viral"
+       ],
+       "titulo": "Infecções (bacterianas, fúngicas e virais)",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261120-6"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "simulado",
+     "titulo": "Caso clínico de PCD (nível médio) em modo estudo, usando o roteiro de resposta",
+     "tempoMin": 35,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "pcd-est",
+       "nivel": "Médio",
+       "id": "pcd-est-medio-1"
+      }
+     },
+     "detalhe": "Simulado PCD – Estágio – Médio – Simulado 1 (paciente oncológico, revisado ontem). Corrija com o Claude no fim.",
+     "id": "20261120-7"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-21",
+   "rotulo": "sáb",
+   "tempo": "~3 h (PCD 1 h 15 · Odonto 1 h 45)",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Comportamento (TEA, TDAH/TOD, transtornos alimentares) e Desvios psíquicos (humor, ansiedade, psicóticos, álcool/drogas)",
+     "tempoMin": 45,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Comportamento e desvios psíquicos"
+      }
+     },
+     "id": "20261121-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Comportamento e desvios psíquicos",
+     "tempoMin": 30,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-tea",
+        "pcd-tdah",
+        "pcd-ta",
+        "pcd-humor",
+        "pcd-ans",
+        "pcd-psic",
+        "pcd-drog"
+       ],
+       "titulo": "Comportamento e desvios psíquicos",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261121-2"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "revisar",
+     "titulo": "Revisar a aula de Maloclusão",
+     "tempoMin": 50,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "modulo": "Maloclusão"
+      }
+     },
+     "id": "20261121-3"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "fixacao",
+     "titulo": "Questões fechadas de Maloclusão",
+     "tempoMin": 30,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "topicos": [
+        "odo-aval",
+        "odo-angle",
+        "odo-plano",
+        "odo-lisch",
+        "odo-cruz",
+        "odo-trat"
+       ],
+       "titulo": "Maloclusão",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261121-4"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas de Maloclusão",
+     "tempoMin": 25,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "topicos": [
+        "odo-aval",
+        "odo-angle",
+        "odo-plano",
+        "odo-lisch",
+        "odo-cruz",
+        "odo-trat"
+       ],
+       "titulo": "Maloclusão",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261121-5"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-22",
+   "rotulo": "dom",
+   "tempo": "~3 h 15",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Revisar Sensoriais (DA, DV, surdocegueira, comunicação) + prescrições e condutas",
+     "tempoMin": 40,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "PCD",
+       "modulo": "Alterações sensoriais"
+      }
+     },
+     "id": "20261122-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas: Sensoriais",
+     "tempoMin": 15,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-da",
+        "pcd-sind",
+        "pcd-dv",
+        "pcd-com"
+       ],
+       "titulo": "Alterações sensoriais",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261122-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "erros",
+     "titulo": "Refazer os erros de PCD da semana",
+     "tempoMin": 25,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261122-3"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "revisar",
+     "titulo": "Revisar a aula de Periodontia",
+     "tempoMin": 50,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "modulo": "Periodontia"
+      }
+     },
+     "id": "20261122-4"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "fixacao",
+     "titulo": "Questões fechadas de Periodontia",
+     "tempoMin": 35,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "topicos": [
+        "odo-pnorm",
+        "odo-etio",
+        "odo-geng",
+        "odo-perio",
+        "odo-dxtx"
+       ],
+       "titulo": "Periodontia",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261122-5"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "fixacao",
+     "titulo": "Questões abertas de Periodontia",
+     "tempoMin": 30,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "topicos": [
+        "odo-pnorm",
+        "odo-etio",
+        "odo-geng",
+        "odo-perio",
+        "odo-dxtx"
+       ],
+       "titulo": "Periodontia",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261122-6"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-23",
+   "rotulo": "seg",
+   "tempo": "~3 h",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Pontos-chave dos temas de PCD com mais erros (veja Desempenho)",
+     "tempoMin": 30,
+     "link": {
+      "view": "desempenho",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261123-1"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "revisar",
+     "titulo": "Pontos-chave de Odontopediatria",
+     "tempoMin": 20,
+     "link": {
+      "view": "resumos",
+      "filtro": {
+       "materia": "Odontopediatria"
+      }
+     },
+     "id": "20261123-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "simulado",
+     "titulo": "Simulado PCD – Estágio, nível difícil, em MODO PROVA + correção",
+     "tempoMin": 100,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "pcd-est",
+       "nivel": "Difícil",
+       "id": "pcd-est-dificil-1"
+      }
+     },
+     "id": "20261123-3"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "erros",
+     "titulo": "Refazer os erros do simulado",
+     "tempoMin": 30,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261123-4"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-24",
+   "rotulo": "ter",
+   "tempo": "~1 h 55",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "prova",
+     "titulo": "Antes da prova: roteiro de resposta + seus erros de PCD",
+     "tempoMin": 25,
+     "link": {
+      "view": "analise",
+      "filtro": {}
+     },
+     "id": "20261124-1"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "simulado",
+     "titulo": "Depois da prova: Simulado Odontopediatria – Clínica Integrada (8+2) + correção",
+     "tempoMin": 90,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "odonto-ci"
+      }
+     },
+     "id": "20261124-2"
+    }
+   ],
+   "prova": "PROVA PCD – Estágio Supervisionado"
+  },
+  {
+   "data": "2026-11-25",
+   "rotulo": "qua",
+   "tempo": "~2 h 10",
+   "tarefas": [
+    {
+     "materia": "Odontopediatria",
+     "tipo": "prova",
+     "titulo": "Antes da prova: seus erros de Maloclusão e Periodontia",
+     "tempoMin": 20,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "Odontopediatria"
+      }
+     },
+     "id": "20261125-1"
+    },
+    {
+     "materia": "Odontopediatria",
+     "tipo": "simulado",
+     "titulo": "Depois da prova: Simulado Odontopediatria – Estágio + correção",
+     "tempoMin": 80,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "odonto-est"
+      }
+     },
+     "id": "20261125-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "PCD fechadas: Paciente oncológico",
+     "tempoMin": 30,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-onco",
+        "pcd-oncoef"
+       ],
+       "titulo": "Paciente oncológico",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261125-3"
+    }
+   ],
+   "prova": "PROVA Odontopediatria – Clínica Integrada"
+  },
+  {
+   "data": "2026-11-26",
+   "rotulo": "qui",
+   "tempo": "~1 h 45",
+   "tarefas": [
+    {
+     "materia": "Odontopediatria",
+     "tipo": "prova",
+     "titulo": "Antes da prova: pontos-chave das questões abertas",
+     "tempoMin": 20,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "Odontopediatria",
+       "topicos": [
+        "odo-pnorm",
+        "odo-etio",
+        "odo-geng",
+        "odo-perio",
+        "odo-dxtx",
+        "odo-aval",
+        "odo-angle",
+        "odo-plano",
+        "odo-lisch",
+        "odo-cruz",
+        "odo-trat"
+       ],
+       "titulo": "Todos os tópicos de Odontopediatria",
+       "tipo": "aberta"
+      }
+     },
+     "id": "20261126-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "PCD fechadas: Autoimunes",
+     "tempoMin": 40,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-penf",
+        "pcd-lupus"
+       ],
+       "titulo": "Autoimunes",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261126-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "PCD fechadas: Infecções (fúngicas e virais)",
+     "tempoMin": 45,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-sif",
+        "pcd-cand",
+        "pcd-paraco",
+        "pcd-viral"
+       ],
+       "titulo": "Infecções (bacterianas, fúngicas e virais)",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261126-3"
+    }
+   ],
+   "prova": "PROVA Odontopediatria – Estágio Supervisionado"
+  },
+  {
+   "data": "2026-11-27",
+   "rotulo": "sex",
+   "tempo": "~2 h 45",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Fechadas por tema (atenção aos distratores): Gestação, Demência e idoso, Parkinson",
+     "tempoMin": 40,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-onco",
+        "pcd-oncoef",
+        "pcd-idoso",
+        "pcd-park",
+        "pcd-gest"
+       ],
+       "titulo": "Oncológico, idoso e gestante",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261127-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Fechadas por tema: Comportamento e desvios psíquicos",
+     "tempoMin": 30,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-tea",
+        "pcd-tdah",
+        "pcd-ta",
+        "pcd-humor",
+        "pcd-ans",
+        "pcd-psic",
+        "pcd-drog"
+       ],
+       "titulo": "Comportamento e desvios psíquicos",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261127-2"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "fixacao",
+     "titulo": "Fechadas por tema: Sensoriais",
+     "tempoMin": 15,
+     "link": {
+      "view": "fixacao",
+      "filtro": {
+       "materia": "PCD",
+       "topicos": [
+        "pcd-da",
+        "pcd-sind",
+        "pcd-dv",
+        "pcd-com"
+       ],
+       "titulo": "Alterações sensoriais",
+       "tipo": "objetiva"
+      }
+     },
+     "id": "20261127-3"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "simulado",
+     "titulo": "Simulado PCD – Clínica Integrada, nível médio",
+     "tempoMin": 80,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "pcd-ci",
+       "nivel": "Médio"
+      }
+     },
+     "id": "20261127-4"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-28",
+   "rotulo": "sáb",
+   "tempo": "~3 h 15",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "simulado",
+     "titulo": "Simulado PCD – Clínica Integrada, nível difícil, em MODO PROVA + correção",
+     "tempoMin": 120,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "pcd-ci",
+       "nivel": "Difícil"
+      }
+     },
+     "id": "20261128-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "erros",
+     "titulo": "Erros de prioridade alta",
+     "tempoMin": 75,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261128-2"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-29",
+   "rotulo": "dom",
+   "tempo": "~1 h 40",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "revisar",
+     "titulo": "Pontos-chave dos temas com mais erros",
+     "tempoMin": 40,
+     "link": {
+      "view": "desempenho",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261129-1"
+    },
+    {
+     "materia": "PCD",
+     "tipo": "simulado",
+     "titulo": "Simulado PCD nível concurso (curto) ou refazer erros. Pare cedo.",
+     "tempoMin": 60,
+     "link": {
+      "view": "simulados",
+      "filtro": {
+       "provaId": "pcd-ci",
+       "nivel": "Nível concurso"
+      }
+     },
+     "id": "20261129-2"
+    }
+   ]
+  },
+  {
+   "data": "2026-11-30",
+   "rotulo": "seg",
+   "tempo": "25 min",
+   "tarefas": [
+    {
+     "materia": "PCD",
+     "tipo": "prova",
+     "titulo": "Antes da prova: revisão leve, só dos erros",
+     "tempoMin": 25,
+     "link": {
+      "view": "erros",
+      "filtro": {
+       "materia": "PCD"
+      }
+     },
+     "id": "20261130-1"
+    }
+   ],
+   "prova": "PROVA PCD – Clínica Integrada"
+  }
+ ],
+ "analise": {
+  "titulo": "PCD: onde os pontos foram perdidos no 1º bimestre",
+  "achados": [
+   "Nas objetivas, os erros vieram dos distratores que invertem o sentido (aumentado × reduzido, manhã × tarde, hipo × hiper, alta × baixa) ou trocam categorias (verbal × não verbal, estabilização ativa × passiva, via intrínseca × extrínseca).",
+   "Nas discursivas, as respostas ficaram incompletas: a pergunta pedia o mecanismo (o porquê) e a resposta trouxe só o nome ou a característica. Foi o que aconteceu nas questões com nota parcial nas folhas, como IPR na insuficiência renal crônica e hemofilia A × B.",
+   "No caso clínico (Cornelia de Lange), a professora descontou nas técnicas anestésicas incompletas: corrigiu acrescentando o nervo nasopalatino e o nervo lingual. Ela cobra TODAS as técnicas que o procedimento exige.",
+   "Ela valoriza o cálculo demonstrado passo a passo (mg/kg × peso → dose máxima; concentração × volume → mg por tubete; divisão → nº de tubetes) e a receita escrita por completo."
+  ],
+  "roteiro": [
+   "1. Condição: diga o que é (definição curta, com a causa ou o mecanismo).",
+   "2. Manifestações bucais e POR QUÊ cada uma acontece.",
+   "3. Plano de tratamento em sequência clínica (adequação do meio → procedimentos → manutenção), com o contato com o médico quando couber.",
+   "4. Farmacologia e anestesia: o fármaco de escolha, os que devem ser evitados e o motivo; todas as técnicas anestésicas; cálculo demonstrado.",
+   "5. Prescrição completa: uso (oral/tópico), nome e concentração, quantidade, posologia (dose, via, intervalo, duração) e orientações.",
+   "6. Justificativa: feche cada item explicando o porquê da conduta."
+  ],
+  "dica": "Leia o enunciado procurando os verbos: 'explique', 'justifique', 'demonstre os cálculos' e 'faça a prescrição' valem pontos separados."
+ }
+}
