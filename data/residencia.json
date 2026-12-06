@@ -11,32 +11,38 @@
     {
      "id": "anatomia",
      "nome": "Anatomia de cabeça e pescoço",
-     "det": "Ossos da face, músculos da mastigação, nervos trigêmeo e facial, espaços fasciais e vascularização."
+     "det": "Ossos da face, músculos da mastigação, nervos trigêmeo e facial, espaços fasciais e vascularização.",
+     "aula": "anatomia"
     },
     {
      "id": "anestesia",
      "nome": "Anestesia local",
-     "det": "Técnicas, anestésicos e vasoconstritores, dose máxima e complicações."
+     "det": "Técnicas, anestésicos e vasoconstritores, dose máxima e complicações.",
+     "aula": "anestesia"
     },
     {
      "id": "farmaco",
      "nome": "Farmacologia",
-     "det": "Analgésicos, anti-inflamatórios, antibióticos e profilaxia antibiótica."
+     "det": "Analgésicos, anti-inflamatórios, antibióticos e profilaxia antibiótica.",
+     "aula": "farmaco"
     },
     {
      "id": "preop",
      "nome": "Avaliação pré-operatória",
-     "det": "Classificação ASA, anticoagulados, diabéticos, hipertensos e gestantes."
+     "det": "Classificação ASA, anticoagulados, diabéticos, hipertensos e gestantes.",
+     "aula": "preop"
     },
     {
      "id": "emergencias",
      "nome": "Emergências médicas",
-     "det": "Síncope, anafilaxia, crise hipertensiva, hipoglicemia e suporte básico de vida."
+     "det": "Síncope, anafilaxia, crise hipertensiva, hipoglicemia e suporte básico de vida.",
+     "aula": "emergencias"
     },
     {
      "id": "principios",
      "nome": "Biossegurança e princípios de cirurgia",
-     "det": "Assepsia, instrumental, incisões, retalhos, suturas e hemostasia."
+     "det": "Assepsia, instrumental, incisões, retalhos, suturas e hemostasia.",
+     "aula": "principios"
     }
    ],
    "curto": "Bas.",
@@ -49,27 +55,32 @@
     {
      "id": "exodontia",
      "nome": "Exodontia",
-     "det": "Técnicas via alveolar e não alveolar, indicações e contraindicações."
+     "det": "Técnicas via alveolar e não alveolar, indicações e contraindicações.",
+     "aula": "exodontia"
     },
     {
      "id": "inclusos",
      "nome": "Dentes inclusos",
-     "det": "Terceiros molares e caninos; classificações de Winter e de Pell e Gregory."
+     "det": "Terceiros molares e caninos; classificações de Winter e de Pell e Gregory.",
+     "aula": "inclusos"
     },
     {
      "id": "complic-exo",
      "nome": "Complicações em exodontia",
-     "det": "Alveolite, hemorragia, comunicação buco-sinusal, fraturas e lesão nervosa."
+     "det": "Alveolite, hemorragia, comunicação buco-sinusal, fraturas e lesão nervosa.",
+     "aula": "complic-exo"
     },
     {
      "id": "preprotetica",
      "nome": "Cirurgia pré-protética",
-     "det": "Regularização de rebordo, tórus, freios e aprofundamento de vestíbulo."
+     "det": "Regularização de rebordo, tórus, freios e aprofundamento de vestíbulo.",
+     "aula": "preprotetica"
     },
     {
      "id": "biopsia",
      "nome": "Biópsias",
-     "det": "Incisional e excisional, cuidados com a peça e com o pedido de exame."
+     "det": "Incisional e excisional, cuidados com a peça e com o pedido de exame.",
+     "aula": "biopsia"
     }
    ],
    "curto": "Oral",
@@ -82,22 +93,26 @@
     {
      "id": "infec-odonto",
      "nome": "Infecções odontogênicas",
-     "det": "Disseminação pelos espaços fasciais, drenagem e antibioticoterapia."
+     "det": "Disseminação pelos espaços fasciais, drenagem e antibioticoterapia.",
+     "aula": "infec-odonto"
     },
     {
      "id": "ludwig",
      "nome": "Angina de Ludwig e infecções graves",
-     "det": "Via aérea, sinais de alarme e abordagem cirúrgica."
+     "det": "Via aérea, sinais de alarme e abordagem cirúrgica.",
+     "aula": "ludwig"
     },
     {
      "id": "osteo",
      "nome": "Osteomielite e osteonecroses",
-     "det": "Osteomielite, osteorradionecrose e osteonecrose associada a medicamentos."
+     "det": "Osteomielite, osteorradionecrose e osteonecrose associada a medicamentos.",
+     "aula": "osteo"
     },
     {
      "id": "seio",
      "nome": "Seio maxilar",
-     "det": "Sinusite odontogênica, comunicação e fístula buco-sinusal."
+     "det": "Sinusite odontogênica, comunicação e fístula buco-sinusal.",
+     "aula": "seio"
     }
    ],
    "curto": "Inf.",
@@ -110,12 +125,14 @@
     {
      "id": "atls",
      "nome": "Atendimento inicial ao traumatizado",
-     "det": "Protocolo ABCDE, via aérea e controle de hemorragia."
+     "det": "Protocolo ABCDE, via aérea e controle de hemorragia.",
+     "aula": "atls"
     },
     {
      "id": "dentoalveolar",
      "nome": "Trauma dentoalveolar",
-     "det": "Fraturas dentárias, luxações, avulsão e contenção."
+     "det": "Fraturas dentárias, luxações, avulsão e contenção.",
+     "aula": "dentoalveolar"
     },
     {
      "id": "fraturas-mandibula",
@@ -126,18 +143,20 @@
     {
      "id": "terco-medio",
      "nome": "Fraturas do terço médio",
-     "det": "Le Fort I, II e III, complexo zigomático, nasal e naso-órbito-etmoidal."
+     "det": "Le Fort I, II e III, complexo zigomático, nasal e naso-órbito-etmoidal.",
+     "aula": "terco-medio"
     },
     {
      "id": "orbita",
      "nome": "Fraturas de órbita",
-     "det": "Blow-out, diplopia, enoftalmia e indicação cirúrgica."
+     "det": "Blow-out, diplopia, enoftalmia e indicação cirúrgica.",
+     "aula": "orbita"
     },
     {
      "id": "fixacao",
      "nome": "Fixação interna e biomecânica",
      "det": "Miniplacas, placas de reconstrução, load-sharing e load-bearing.",
-     "aula": "fraturas-mandibula"
+     "aula": "fixacao"
     }
    ],
    "curto": "Trau.",
@@ -150,32 +169,38 @@
     {
      "id": "cistos",
      "nome": "Cistos dos maxilares",
-     "det": "Diagnóstico, marsupialização, descompressão e enucleação."
+     "det": "Diagnóstico, marsupialização, descompressão e enucleação.",
+     "aula": "cistos"
     },
     {
      "id": "tumores",
      "nome": "Tumores odontogênicos",
-     "det": "Ameloblastoma, mixoma e outros; margens de ressecção."
+     "det": "Ameloblastoma, mixoma e outros; margens de ressecção.",
+     "aula": "tumores"
     },
     {
      "id": "glandulas",
      "nome": "Glândulas salivares",
-     "det": "Sialolitíase, mucocele, rânula e tumores."
+     "det": "Sialolitíase, mucocele, rânula e tumores.",
+     "aula": "glandulas"
     },
     {
      "id": "atm",
      "nome": "ATM",
-     "det": "Disfunção temporomandibular, luxação e anquilose."
+     "det": "Disfunção temporomandibular, luxação e anquilose.",
+     "aula": "atm"
     },
     {
      "id": "ortognatica",
      "nome": "Deformidades dentofaciais",
-     "det": "Diagnóstico e princípios da cirurgia ortognática."
+     "det": "Diagnóstico e princípios da cirurgia ortognática.",
+     "aula": "ortognatica"
     },
     {
      "id": "implantes",
      "nome": "Implantodontia e enxertos",
-     "det": "Planejamento, enxertos ósseos e levantamento de seio."
+     "det": "Planejamento, enxertos ósseos e levantamento de seio.",
+     "aula": "implantes"
     }
    ],
    "curto": "Pat.",

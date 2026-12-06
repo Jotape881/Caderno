@@ -559,6 +559,19 @@ details.sec summary .sw{margin-right:8px}
 .tile.esc.nt .bd{background:#0F4A44 url(img/nebulosa.jpg) center/cover;border:1px solid rgba(255,255,255,.28);color:#fff;box-shadow:0 6px 14px rgba(8,40,36,.25),inset 0 1px 0 rgba(255,255,255,.25)}
 .tile.clr.nt .bd{background:rgba(255,255,255,.9);border:1px solid rgba(14,59,54,.12);color:#0F4A44;box-shadow:0 6px 14px rgba(8,40,36,.12)}
 .tile.nt .bd:hover{transform:translateY(-1px)}
+
+/* aulas: caso clínico, verdadeiro ou falso e capa por eixo */
+.caso{background:var(--surface2);border-left:4px solid var(--pri);border-radius:12px;padding:14px 16px;white-space:pre-line;line-height:1.55}
+.caso .ck{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--pri);margin-bottom:6px;white-space:normal}
+.caso .ck svg.i{width:15px;height:15px}
+.csq{font-weight:700;margin:14px 0 8px}
+.vfi{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;background:var(--surface)}
+.vfi.ok{border-color:var(--ok);background:var(--ok-soft)}.vfi.bad{border-color:var(--bad);background:var(--bad-soft)}
+.vfq{margin:0 0 8px;font-weight:600;line-height:1.45}
+.vfe{margin:8px 0 0;font-size:15px;line-height:1.5}
+.capa .fig.cfig{display:grid;place-items:center;align-content:center;gap:14px;border-radius:22px;color:#fff;text-align:center;border:1px solid rgba(255,255,255,.2);box-shadow:0 14px 30px rgba(8,40,36,.22)}
+.capa .fig.cfig svg.i{width:84px;height:84px;stroke-width:1.3}
+.capa .fig.cfig span{font-family:var(--font-display);font-size:26px;letter-spacing:.01em;padding:0 16px}
 </style>
 </head>
 <body data-cad="faculdade">
@@ -1627,8 +1640,14 @@ function bindTrilhaDash(m,cad){
   bindCentral(m,cad,()=>{const s=$("#trilha");if(s)s.scrollIntoView({behavior:"smooth",block:"start"});});
 }
 const focoHoje=cad=>{const ses=(S.pomo[hoje()]&&S.pomo[hoje()].sessoes)||[];return ses.filter(s=>MATS[cad].includes(s.materia)).reduce((a,s)=>a+(s.min||0),0);};
+function capaFig(a){const e=(S.res&&S.res.eixos||[]).find(x=>x.nome===a.eixo);
+  return `<div class="fig neb cfig" aria-hidden="true">${ic(e&&e.icone||"book")}<span>${esc(a.eixo)}</span></div>`;}
+function aulasOrdem(cad){const as=S.aulas.filter(a=>a.cad===cad&&a.tipo!=="simulado"&&a.tipo!=="prova");
+  const T=cad==="residencia"?S.res:cad==="concurso"?S.con:null;if(!T)return as;
+  const ord=T.eixos.flatMap(e=>e.temas.map(t=>t.id));const pos=a=>{const i=ord.indexOf(a.temaId);return i<0?999:i;};
+  return as.slice().sort((x,y)=>pos(x)-pos(y));}
 function aulaTile(cad,tt){
-  const as=S.aulas.filter(a=>a.cad===cad&&a.tipo!=="simulado"&&a.tipo!=="prova");
+  const all=aulasOrdem(cad);const pend=all.filter(a=>!aulaProgresso(a).concl);const as=(pend.length?pend:all);
   const rows=as.slice(0,2).map(a=>`<a href="#aula-${esc(a.id)}"><span>${esc(a.titulo)}</span>${ic("chev")}</a>`).join("");
   const a=as[0];const p=a?aulaProgresso(a):null;
   return tile({t:tt||"esc",ic:"play",titulo:"Aulas interativas",corpo:`<div class="lst">${rows||`<span class="ts" style="padding:6px 0">Nenhuma aula ainda. Peça uma ao Claude numa conversa.</span>`}<a href="#${cad}-erros"><span>Meus erros (${errosAbertos(cad)})</span>${ic("chev")}</a></div>
@@ -2081,7 +2100,14 @@ function aulaCard(a){const p=aulaProgresso(a);
   <div class="prog"><i style="width:${p.iniciada?Math.round((p.slide+1)/p.total*100):0}%"></i></div>
   <div class="row"><a class="btn small" href="#aula-${esc(a.id)}">${p.iniciada?(p.concl?"Rever":"Continuar"):"Começar"}</a>${p.resp?`<span class="pill ${p.ac/p.nq>=0.7?"ok":"warn"}">${p.ac}/${p.nq} no quiz</span>`:""}</div></div>`;}
 function vAulas(m){
-  const cad=cadAtual();const as=S.aulas.filter(a=>a.cad===cad&&a.tipo!=="simulado"&&a.tipo!=="prova");
+  const cad=cadAtual();const as=aulasOrdem(cad);
+  if(cad==="residencia"&&as.length>3){
+    const concl=as.filter(a=>aulaProgresso(a).concl).length;const prox=as.find(a=>!aulaProgresso(a).concl);
+    m.innerHTML=`<h1>Aulas interativas</h1><p class="sub">Uma aula para cada tema da trilha: slides para ler e explorar, casos clínicos, verdadeiro ou falso e 10 questões no final. O que você errar vai para Meus erros, com o slide para rever.</p>
+    <div class="note info"><b>${concl} de ${as.length} aulas concluídas.</b>${prox?` Próxima sugerida: <a class="link" href="#aula-${esc(prox.id)}">${esc(prox.titulo)}</a>.`:" Você terminou todas."}</div>
+    ${S.res.eixos.map(e=>{const xs=as.filter(a=>e.temas.some(t=>t.id===a.temaId));return xs.length?`<section class="secao"><div class="sh"><div style="flex:1;min-width:240px"><h2>${esc(e.nome)}</h2><p class="sub">${xs.filter(a=>aulaProgresso(a).concl).length} de ${xs.length} concluídas</p></div></div><div class="grid2">${xs.map(aulaCard).join("")}</div></section>`:"";}).join("")}`;
+    return;
+  }
   const ex=cad==="concurso"?"cria uma aula interativa sobre a Lei 8.080 no meu caderno de concurso":"cria uma aula interativa sobre fraturas do terço médio no meu caderno da residência";
   m.innerHTML=`<h1>Aulas interativas</h1><p class="sub">Cada aula tem slides com partes para tocar e explorar e termina com questões no estilo da prova. O que você errar vai para Meus erros, com o slide para rever.</p>
   ${as.length?`<div class="grid2">${as.map(aulaCard).join("")}</div>`:""}
@@ -2134,9 +2160,11 @@ function slideHTML(a,cur){
   if(cur.k==="fim")return isProva(a)?fimProvaHTML(a):fimHTML(a);
   if(cur.k==="q")return perguntaHTML(a,cur.q,cur.j);
   const s=cur.s;
-  if(s.t==="capa")return `<div class="capa"><div><div class="k">${esc(a.eixo)} · ${a.tempoMin} min · ${a.quiz.length} questões no final</div><h1>${esc(s.titulo)}</h1><p class="lead">${esc(s.sub)}</p><h3>Ao final, você vai conseguir:</h3><ol>${s.objetivos.map(o=>`<li>${esc(o)}</li>`).join("")}</ol><p class="nota" style="margin-top:14px">Troque de slide pelos botões, pelas setas do teclado ou deslizando para o lado.</p></div><div class="fig">${mandSVG({traco:true})}</div></div>`;
+  if(s.t==="capa")return `<div class="capa"><div><div class="k">${esc(a.eixo)} · ${a.tempoMin} min · ${a.quiz.length} questões no final</div><h1>${esc(s.titulo)}</h1><p class="lead">${esc(s.sub)}</p><h3>Ao final, você vai conseguir:</h3><ol>${s.objetivos.map(o=>`<li>${esc(o)}</li>`).join("")}</ol><p class="nota" style="margin-top:14px">Troque de slide pelos botões, pelas setas do teclado ou deslizando para o lado.</p></div>${a.id==="fraturas-mandibula"?`<div class="fig">${mandSVG({traco:true})}</div>`:capaFig(a)}</div>`;
   if(s.t==="intro"){const nd=a.quiz.filter(q=>q.tipo==="disc").length;return `<div class="capa"><div><div class="k">${isProva(a)?"Prova de treino · "+esc(a.fase)+" · "+tempoTxt(a.tempoMin):"Simulado · ~"+a.tempoMin+" min"} · ${a.quiz.length-nd?(a.quiz.length-nd)+" objetivas":""}${a.quiz.length-nd&&nd?" · ":""}${nd?nd+" dissertativas":""}</div><h1>${esc(isProva(a)?s.titulo.split(" · ")[0]:s.titulo)}</h1><p class="lead">${esc(s.sub)}</p><h3>Como funciona</h3><ul class="bl">${s.itens.map(o=>`<li>${esc(o)}</li>`).join("")}</ul><p class="nota" style="margin-top:14px">${isProva(a)?"Questões originais, escritas para o caderno no formato oficial desta fase. Faça num lugar calmo, sem consultar nada.":"Questões originais, escritas no estilo da banca. Faça com o cronômetro do Pomodoro e sem consultar nada: o que errar vai para Meus erros."}</p></div><div class="fig sim" aria-hidden="true">${ic("clip")}</div></div>`;}
   if(s.t==="texto")return `<h2>${esc(s.titulo)}</h2>`+s.blocos.map(blocoHTML).join("");
+  if(s.t==="caso")return `<h2>${esc(s.titulo)}</h2><div class="caso"><span class="ck">${ic("users")}Caso clínico</span>${esc(s.texto)}</div><p class="csq">${esc(s.pergunta)}</p><div>${s.opcoes.map((o,i)=>`<button class="alt" data-cs="${i}"><span class="l">${"ABCDE"[i]})</span><span>${esc(o[0])}</span></button>`).join("")}</div><div id="csfb" aria-live="polite"></div>`;
+  if(s.t==="vf")return `<h2>${esc(s.titulo)}</h2><p>${esc(s.texto||"Decida se cada frase é verdadeira ou falsa antes de ver a explicação.")}</p><div>${s.itens.map((x,i)=>`<div class="vfi" id="vfi${i}"><p class="vfq">${esc(x[0])}</p><div class="row" style="gap:8px"><button class="btn small ghost" data-vf="${i}" data-r="1">Verdadeira</button><button class="btn small ghost" data-vf="${i}" data-r="0">Falsa</button></div><p class="vfe hidden" aria-live="polite"></p></div>`).join("")}</div>`;
   if(s.t==="widget")return `<h2>${esc(s.titulo)}</h2><p>${esc(s.texto)}</p><div class="wbox" id="wbox"></div>${s.nota?`<p class="nota">${esc(s.nota)}</p>`:""}`;
   if(s.t==="revelar")return `<h2>${esc(s.titulo)}</h2><p>${esc(s.texto)}</p><div class="rvg">${s.cards.map((c,i)=>`<button class="rv" aria-expanded="false" data-rv="${i}"><span class="f">${esc(c[0])}</span><span class="b hidden">${esc(c[1])}</span><span class="hint">Toque para ver o que indica</span></button>`).join("")}</div><div class="row" style="margin-top:10px"><button class="link" id="rvAll">Mostrar todos</button></div>`;
   return "";
@@ -2205,6 +2233,16 @@ function bindSlide(a,cur,sl){
   if(cur.k==="s"){
     const s=cur.s;
     if(s.t==="widget"&&WIDGETS[s.w])WIDGETS[s.w]($("#wbox"));
+    if(s.t==="caso"){
+      sl.querySelectorAll("[data-cs]").forEach(b=>b.onclick=()=>{const i=+b.dataset.cs;const o=s.opcoes[i];
+        b.classList.remove("right","wrong");b.classList.add(o[1]?"right":"wrong");
+        $("#csfb").innerHTML=`<div class="fb ${o[1]?"ok":"bad"}"><b>${o[1]?"Boa conduta.":"Não é a melhor escolha."}</b> ${esc(o[2])}</div>`;});
+    }
+    if(s.t==="vf"){
+      sl.querySelectorAll("[data-vf]").forEach(b=>b.onclick=()=>{const i=+b.dataset.vf;const it=s.itens[i];const resp=b.dataset.r==="1";const ok=resp===!!it[1];
+        const box=$("#vfi"+i);box.classList.remove("ok","bad");box.classList.add(ok?"ok":"bad");
+        const e=box.querySelector(".vfe");e.classList.remove("hidden");e.innerHTML=`<b>${ok?"Certo.":"Não."}</b> A frase é ${it[1]?"verdadeira":"falsa"}. ${esc(it[2])}`;});
+    }
     if(s.t==="revelar"){
       const abrir=(b,v)=>{b.setAttribute("aria-expanded",String(v));b.querySelector(".b").classList.toggle("hidden",!v);};
       sl.querySelectorAll("[data-rv]").forEach(b=>b.onclick=()=>abrir(b,b.getAttribute("aria-expanded")!=="true"));
