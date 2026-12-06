@@ -1,14 +1,35 @@
-# Caderno de Estudos — PCD e Odontopediatria
+# Caderno de Estudos
 
-Caderno de estudos com cronograma, exercícios de fixação por tópico, simulados com gabarito comentado, resumos das aulas, registro de erros, evolução e Pomodoro.
+Painel de estudos de odontologia com três cadernos separados:
 
-- O progresso fica salvo no navegador de cada pessoa, em cada aparelho.
-- Para levar o progresso para outro aparelho: **Backup e configurações → Baixar backup** em um, e **Restaurar de um arquivo** no outro.
-- Limpar os dados do navegador ou usar aba anônima apaga o progresso. Baixe um backup de vez em quando.
+- **Faculdade**: PCD e Odontopediatria, com cronograma, simulados com gabarito comentado, fixação por aula, resumos, registro de erros, evolução e Pomodoro.
+- **Residência em CTBMF**: trilha de 27 temas com resumos, cronograma de 46 semanas para 2027, páginas da UFMG (Enare), UEL, UEM e UNESP, provas de treino no formato oficial de cada seleção, simulados por banca, aulas interativas e Minhas provas.
+- **Concurso**: trilha de temas para concurso público de cirurgião-dentista.
+
+## Onde o progresso fica salvo
+
+- **Dentro do Claude** (artefato): na conta, igual no celular e no computador.
+- **Aberto por aqui (GitHub Pages ou no computador)**: no navegador de cada aparelho. Limpar os dados do navegador ou usar aba anônima apaga o progresso. Para levar de um aparelho para outro: **Backup e ajustes → Baixar backup** em um e **Restaurar** no outro.
+
+Fora do Claude não funcionam a correção de dissertativas pelo Claude e o envio de arquivos em Minhas provas. A folha de respostas funciona.
 
 ## Arquivos
 
-- `index.html` — a página
-- `data/` — conteúdo (questões, simulados, resumos, cronograma e tópicos)
+```
+index.html          a página inteira
+data/               conteúdo em JSON
+  plano.json, fixacao.json, simulados.json, resumos.json, topicos.json   faculdade
+  residencia.json     trilha da residência
+  resumos-res.json    resumo de cada tema da residência
+  instituicoes.json   UFMG, UEL, UEM e UNESP: seleção, datas estimadas, bibliografia
+  cronograma-res.json cronograma de 2027
+  simulados-res.json  simulados curtos por banca
+  provas-treino.json  provas de treino no formato oficial
+  aulas.json          aulas interativas
+  concurso.json       trilha do concurso
+img/                texturas do visual
+```
 
-Para atualizar o conteúdo, substitua os arquivos da pasta `data/` pelos novos.
+Para abrir no computador, dentro desta pasta: `python3 -m http.server 8000` e acesse `http://localhost:8000`.
+
+As questões das provas de treino e dos simulados foram escritas para o caderno, no formato de cada seleção. Não são provas oficiais.

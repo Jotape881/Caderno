@@ -1,0 +1,214 @@
+[
+  {
+    "id": "fraturas-mandibula",
+    "cad": "residencia",
+    "materia": "CTBMF",
+    "eixo": "Trauma",
+    "tema": "Fraturas de mandíbula",
+    "temaId": "fraturas-mandibula",
+    "titulo": "Fraturas de mandíbula",
+    "sub": "Da anatomia ao tratamento, no nível da prova de residência.",
+    "tempoMin": 30,
+    "fontes": "Base: classificação de Dingman e Natvig, princípios de Champy, indicações de Zide e Kent (1983) e AO Surgery Reference. Confira os detalhes no livro adotado pela banca.",
+    "slides": [
+      {"t": "capa", "titulo": "Fraturas de mandíbula", "sub": "Da anatomia ao tratamento, no nível da prova de residência.",
+       "objetivos": ["Localizar e classificar uma fratura de mandíbula.", "Prever o deslocamento dos fragmentos pela ação dos músculos.", "Reconhecer os sinais clínicos e escolher o exame de imagem.", "Decidir entre tratamento fechado e aberto e onde colocar as placas."]},
+
+      {"t": "widget", "w": "regioes", "titulo": "Onde a mandíbula quebra",
+       "texto": "Toque em cada região do desenho, ou nos nomes abaixo dele, para ver os limites e por que ela é um ponto frágil.",
+       "nota": "Classificação anatômica de Dingman e Natvig. Os limites exatos de cada região variam um pouco entre os livros."},
+
+      {"t": "texto", "titulo": "Como classificar", "blocos": [
+        {"k": "p", "texto": "Na prova e no prontuário, descreva a fratura em três eixos: onde está, que tipo é e quantas são."},
+        {"k": "tabela", "titulo": "Pelo tipo", "linhas": [
+          ["Simples (fechada)", "Não se comunica com a boca nem com a pele."],
+          ["Composta (exposta)", "Comunica com a boca ou com a pele. Em área com dentes, a fratura costuma ser considerada exposta, porque o traço passa pelo alvéolo e pelo ligamento periodontal."],
+          ["Cominutiva", "Vários fragmentos no mesmo foco."],
+          ["Galho verde", "Uma cortical quebra e a outra só dobra. Típica de criança."],
+          ["Patológica", "O osso já estava enfraquecido por cisto, tumor, osteonecrose ou atrofia."]
+        ]},
+        {"k": "destaque", "texto": "Fratura exposta para a boca pede antibiótico: o foco fica contaminado pela microbiota oral."},
+        {"k": "lista", "titulo": "Pela quantidade", "itens": [
+          "Unilateral, bilateral ou múltipla.",
+          "Sempre procure a segunda fratura: um golpe no mento costuma fraturar também os dois côndilos, e um golpe lateral pode fraturar o côndilo do lado oposto."
+        ]}
+      ]},
+
+      {"t": "widget", "w": "deslocamento", "titulo": "Favorável ou desfavorável",
+       "texto": "Na fratura do ângulo, o masseter, o temporal e o pterigoideo medial puxam o fragmento posterior para cima. Troque a direção do traço e veja o que acontece.",
+       "nota": "Esta é a vista lateral (como na panorâmica): fala-se em fratura favorável ou desfavorável no sentido horizontal. Na vista oclusal, o pterigoideo medial puxa o fragmento posterior para medial; se o traço não trava esse movimento, a fratura é desfavorável no sentido vertical."},
+
+      {"t": "revelar", "titulo": "O que procurar no exame clínico", "texto": "Toque em cada achado para ver o que ele sugere.", "cards": [
+        ["Maloclusão de início recente", "É o sinal mais importante: o paciente relata que os dentes não encaixam mais como antes."],
+        ["Degrau no plano oclusal ou na base", "Indica fragmentos deslocados. Palpe a base da mandíbula dos dois lados e compare."],
+        ["Mobilidade entre dois segmentos", "Segure um lado com cada mão e movimente com cuidado. Mobilidade anormal confirma a fratura."],
+        ["Mordida aberta anterior", "Sugere fratura bilateral de côndilo: o ramo perde altura dos dois lados, os molares tocam primeiro e a frente fica aberta."],
+        ["Desvio da mandíbula ao abrir a boca", "Sugere fratura unilateral de côndilo: o mento desvia para o lado fraturado."],
+        ["Equimose no assoalho da boca", "Hematoma sublingual sugere fratura da mandíbula, em especial na região anterior."],
+        ["Parestesia do lábio inferior", "Lesão do nervo alveolar inferior ou do mentual, comum em fraturas de corpo e de ângulo. Registre antes de qualquer tratamento."],
+        ["Dor pré-auricular e limitação de abertura", "Aponta para o côndilo, mesmo quando o trauma foi no mento."]
+      ]},
+
+      {"t": "texto", "titulo": "Exames de imagem", "blocos": [
+        {"k": "tabela", "linhas": [
+          ["Panorâmica", "Boa triagem: mostra a mandíbula inteira numa imagem. Pode esconder fraturas da sínfise e o deslocamento medial do côndilo."],
+          ["PA de mandíbula", "Mostra o deslocamento medial ou lateral do corpo, do ângulo e do ramo."],
+          ["Towne reversa", "Incidência para os côndilos e o colo do côndilo."],
+          ["Tomografia computadorizada", "Padrão-ouro no trauma de face. Indispensável no côndilo, nas fraturas cominutivas e no planejamento cirúrgico."]
+        ]},
+        {"k": "destaque", "texto": "Regra prática: pelo menos duas incidências em planos diferentes. Uma imagem só pode esconder o deslocamento."}
+      ]},
+
+      {"t": "texto", "titulo": "Princípios do tratamento", "blocos": [
+        {"k": "lista", "itens": [
+          "Primeiro o paciente: via aérea, sangramento e outras lesões (ATLS) vêm antes da mandíbula.",
+          "O objetivo principal é devolver a oclusão do paciente. Por isso a referência da redução é a oclusão, e não só o encaixe dos fragmentos.",
+          "Os passos são reduzir (pôr no lugar), conter (fixar) e manter até consolidar, sempre controlando a infecção."
+        ]},
+        {"k": "tabela", "titulo": "Fechado ou aberto", "linhas": [
+          ["Tratamento fechado", "Fixação maxilomandibular (FMM) com barras de Erich ou parafusos de bloqueio, em geral por 4 a 6 semanas. Serve para fraturas sem deslocamento ou pouco deslocadas e para muitas fraturas de côndilo."],
+          ["Redução aberta e fixação interna (RAFI)", "Acesso cirúrgico, placas e parafusos. O paciente volta a abrir a boca logo após a cirurgia, sem semanas de bloqueio. Indicada em fraturas deslocadas, instáveis ou desfavoráveis."]
+        ]}
+      ]},
+
+      {"t": "widget", "w": "champy", "titulo": "Onde vão as placas",
+       "texto": "Quando o paciente morde, a borda superior da mandíbula sofre tração e a borda inferior sofre compressão. Ligue as camadas para ver a lógica de Champy.",
+       "nota": "Miniplacas nas linhas de Champy dividem a carga com o osso (load-sharing) e servem para fraturas simples, com bom contato ósseo. Fraturas cominutivas, com perda óssea ou em mandíbula atrófica pedem placa de reconstrução, que suporta toda a carga (load-bearing)."},
+
+      {"t": "texto", "titulo": "Fraturas do côndilo", "blocos": [
+        {"k": "p", "texto": "A maioria é tratada de forma fechada ou funcional: dieta, fisioterapia e, se preciso, bloqueio curto com elásticos guiando a oclusão. A cirurgia entra quando a oclusão não volta ou quando o deslocamento é grande."},
+        {"k": "lista", "titulo": "Indicações absolutas de cirurgia (Zide e Kent, 1983)", "itens": [
+          "Côndilo deslocado para a fossa craniana média.",
+          "Impossibilidade de obter oclusão adequada com redução fechada.",
+          "Deslocamento lateral extracapsular do côndilo.",
+          "Corpo estranho na articulação, como projétil de arma de fogo."
+        ]},
+        {"k": "destaque", "texto": "Em criança, prefira o tratamento conservador: o côndilo em crescimento remodela bem, e imobilização longa aumenta o risco de anquilose da ATM."}
+      ]},
+
+      {"t": "texto", "titulo": "Situações especiais", "blocos": [
+        {"k": "tabela", "titulo": "Dente na linha de fratura", "linhas": [
+          ["Manter", "Dente íntegro, sem mobilidade importante, que ajuda a guiar a redução e a oclusão."],
+          ["Remover", "Raiz fraturada, mobilidade grande, doença periodontal ou periapical avançada, ou dente que impede a redução."]
+        ]},
+        {"k": "lista", "titulo": "Outros cenários", "itens": [
+          "Mandíbula edêntula e atrófica: pouco osso e pouca vascularização. Costuma pedir placa de reconstrução (load-bearing).",
+          "Criança: os germes dentários ocupam boa parte do corpo da mandíbula. Cuidado com os parafusos e prefira o tratamento conservador sempre que possível.",
+          "Fratura exposta para a boca: antibiótico e boa higiene oral reduzem a infecção."
+        ]}
+      ]},
+
+      {"t": "texto", "titulo": "Complicações", "blocos": [
+        {"k": "tabela", "linhas": [
+          ["Infecção", "A mais comum. Mais frequente no ângulo, nas fraturas expostas e quando o tratamento atrasa."],
+          ["Má união", "O osso consolida em posição errada e o paciente fica com maloclusão."],
+          ["Não união (pseudoartrose)", "O osso não consolida e a mobilidade persiste. Ligada a infecção, fixação instável e pouco osso."],
+          ["Lesão nervosa", "Parestesia do nervo alveolar inferior ou do mentual; lesão do ramo marginal da mandíbula do nervo facial nos acessos externos."],
+          ["Anquilose da ATM", "Risco nas fraturas de côndilo, principalmente em crianças."]
+        ]}
+      ]}
+    ],
+    "quiz": [
+      {"id": "q1", "rever": 3,
+       "enunciado": "Paciente de 24 anos levou um soco no ângulo esquerdo da mandíbula. A panorâmica mostra um traço que começa no alvéolo do 38 e desce para trás até a borda inferior do ângulo. Sobre essa fratura, é correto afirmar:",
+       "alternativas": [
+         {"letra": "A", "texto": "É horizontalmente favorável, porque o masseter aproxima os fragmentos."},
+         {"letra": "B", "texto": "É horizontalmente desfavorável, porque os músculos elevadores deslocam o fragmento posterior para cima."},
+         {"letra": "C", "texto": "É verticalmente favorável, porque o pterigoideo lateral puxa o fragmento para lateral."},
+         {"letra": "D", "texto": "Não sofre ação muscular, por estar protegida entre o masseter e o pterigoideo medial."},
+         {"letra": "E", "texto": "Deve ser tratada obrigatoriamente com placa de reconstrução."}
+       ], "correta": "B",
+       "comentario": "Um traço que desce para trás não trava a subida do fragmento posterior, puxado pelo masseter, pelo temporal e pelo pterigoideo medial. Por isso a fratura é horizontalmente desfavorável."},
+      {"id": "q2", "rever": 4,
+       "enunciado": "Após queda com impacto no mento, o paciente apresenta mordida aberta anterior. A hipótese mais provável é:",
+       "alternativas": [
+         {"letra": "A", "texto": "Fratura isolada da sínfise."},
+         {"letra": "B", "texto": "Fratura bilateral de côndilo."},
+         {"letra": "C", "texto": "Fratura unilateral do processo coronoide."},
+         {"letra": "D", "texto": "Fratura do processo alveolar anterior."},
+         {"letra": "E", "texto": "Fratura isolada do ramo."}
+       ], "correta": "B",
+       "comentario": "O golpe no mento transmite a força aos côndilos. Com os dois fraturados, o ramo perde altura dos dois lados, os molares tocam primeiro e a frente fica aberta."},
+      {"id": "q3", "rever": 4,
+       "enunciado": "Após trauma, o paciente tem dor pré-auricular à direita, e a mandíbula desvia para a direita quando ele abre a boca. A suspeita principal é:",
+       "alternativas": [
+         {"letra": "A", "texto": "Fratura do côndilo esquerdo."},
+         {"letra": "B", "texto": "Fratura do côndilo direito."},
+         {"letra": "C", "texto": "Fratura do processo coronoide esquerdo."},
+         {"letra": "D", "texto": "Fratura do ângulo esquerdo."},
+         {"letra": "E", "texto": "Fratura da parassínfise direita."}
+       ], "correta": "B",
+       "comentario": "Na fratura unilateral do côndilo, o lado fraturado não consegue levar o côndilo à frente. O lado sadio avança sozinho e o mento desvia para o lado fraturado."},
+      {"id": "q4", "rever": 2,
+       "enunciado": "Fratura do corpo da mandíbula na região dos molares, sem ferida na pele, é classificada quanto ao tipo como:",
+       "alternativas": [
+         {"letra": "A", "texto": "Simples, porque a pele está íntegra."},
+         {"letra": "B", "texto": "Galho verde, porque atinge só uma cortical."},
+         {"letra": "C", "texto": "Composta (exposta), porque se comunica com a boca pelo alvéolo e pelo ligamento periodontal."},
+         {"letra": "D", "texto": "Patológica, porque envolve dentes."},
+         {"letra": "E", "texto": "Cominutiva, porque envolve raízes dentárias."}
+       ], "correta": "C",
+       "comentario": "Em área com dentes, o traço passa pelo alvéolo e abre caminho para a boca. Por isso a fratura é considerada exposta e pede antibiótico."},
+      {"id": "q5", "rever": 5,
+       "enunciado": "Qual exame é considerado padrão-ouro no trauma de face e indispensável na avaliação das fraturas de côndilo?",
+       "alternativas": [
+         {"letra": "A", "texto": "Radiografia panorâmica."},
+         {"letra": "B", "texto": "PA de mandíbula."},
+         {"letra": "C", "texto": "Towne reversa."},
+         {"letra": "D", "texto": "Tomografia computadorizada."},
+         {"letra": "E", "texto": "Radiografia periapical."}
+       ], "correta": "D",
+       "comentario": "A tomografia mostra o traço e o deslocamento nos três planos, sem sobreposição. A panorâmica é uma boa triagem, mas pode esconder o deslocamento medial do côndilo."},
+      {"id": "q6", "rever": 7,
+       "enunciado": "Pelos princípios de Champy, numa fratura simples do ângulo da mandíbula, a miniplaca deve ser colocada:",
+       "alternativas": [
+         {"letra": "A", "texto": "Na borda inferior, com parafusos bicorticais."},
+         {"letra": "B", "texto": "Na borda superior ou na linha oblíqua externa, com parafusos monocorticais."},
+         {"letra": "C", "texto": "Na face lingual do ângulo."},
+         {"letra": "D", "texto": "Sobre o forame mentual."},
+         {"letra": "E", "texto": "Em qualquer posição, desde que sejam duas placas."}
+       ], "correta": "B",
+       "comentario": "A borda superior é a zona de tração. A placa colocada ali neutraliza a tendência de a fratura abrir quando o paciente morde, e os parafusos monocorticais poupam raízes e nervo."},
+      {"id": "q7", "rever": 7,
+       "enunciado": "Por que a região entre os forames mentuais recebe duas miniplacas, segundo Champy?",
+       "alternativas": [
+         {"letra": "A", "texto": "Porque é a zona de maior compressão da mandíbula."},
+         {"letra": "B", "texto": "Porque ali atuam forças de torção."},
+         {"letra": "C", "texto": "Porque não há dentes nessa região."},
+         {"letra": "D", "texto": "Para desviar do nervo alveolar inferior, que passa acima dos ápices."},
+         {"letra": "E", "texto": "Porque a cortical é mais fina e não aceita uma placa só."}
+       ], "correta": "B",
+       "comentario": "Na região anterior, além de tração e compressão, a mandíbula sofre torção. Uma placa só não neutraliza essa rotação; por isso vão duas, uma perto dos ápices e outra perto da borda inferior."},
+      {"id": "q8", "rever": 8,
+       "enunciado": "É indicação absoluta de redução aberta na fratura de côndilo, segundo Zide e Kent:",
+       "alternativas": [
+         {"letra": "A", "texto": "Fratura intracapsular em criança de 6 anos."},
+         {"letra": "B", "texto": "Fratura do colo sem deslocamento."},
+         {"letra": "C", "texto": "Impossibilidade de obter oclusão adequada com redução fechada."},
+         {"letra": "D", "texto": "Fratura bilateral em paciente dentado com oclusão estável."},
+         {"letra": "E", "texto": "Qualquer fratura subcondilar."}
+       ], "correta": "C",
+       "comentario": "As indicações absolutas são côndilo na fossa craniana média, oclusão que não volta com redução fechada, deslocamento lateral extracapsular e corpo estranho na articulação."},
+      {"id": "q9", "rever": 9,
+       "enunciado": "Sobre um dente na linha de fratura da mandíbula, assinale a alternativa correta:",
+       "alternativas": [
+         {"letra": "A", "texto": "Deve ser sempre extraído, para evitar infecção."},
+         {"letra": "B", "texto": "Deve ser sempre mantido, para guiar a oclusão."},
+         {"letra": "C", "texto": "Deve ser mantido se estiver íntegro e ajudar na redução, e extraído se tiver raiz fraturada ou impedir a redução."},
+         {"letra": "D", "texto": "Só pode ser extraído depois que a fratura consolidar."},
+         {"letra": "E", "texto": "Obriga o tratamento fechado."}
+       ], "correta": "C",
+       "comentario": "A decisão é caso a caso. O dente íntegro ajuda a redução; o dente com raiz fraturada, muita mobilidade ou lesão avançada vira foco de infecção ou atrapalha a redução."},
+      {"id": "q10", "rever": 10,
+       "enunciado": "A complicação mais comum das fraturas de mandíbula é:",
+       "alternativas": [
+         {"letra": "A", "texto": "Anquilose da ATM."},
+         {"letra": "B", "texto": "Infecção."},
+         {"letra": "C", "texto": "Lesão do ramo marginal do nervo facial."},
+         {"letra": "D", "texto": "Não união."},
+         {"letra": "E", "texto": "Fratura da placa."}
+       ], "correta": "B",
+       "comentario": "A infecção é a mais comum, principalmente no ângulo, nas fraturas expostas e quando o tratamento atrasa. Ela também é a principal causa de não união."}
+    ]
+  }
+]

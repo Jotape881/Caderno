@@ -1,0 +1,700 @@
+{
+ "inicio": "2027-01-15",
+ "meta": "Meta: 15 a 20 horas por semana enquanto você ainda estiver na faculdade. Nas semanas de prova, metade disso e mais descanso.",
+ "fases": [
+  {
+   "id": "f1",
+   "nome": "Base",
+   "ini": "2027-01-15",
+   "fim": "2027-04-04",
+   "desc": "Anatomia, anestesia, farmacologia, avaliação do paciente, emergências e cirurgia oral. SUS uma vez por semana, por causa do Enare."
+  },
+  {
+   "id": "f2",
+   "nome": "Clínica cirúrgica",
+   "ini": "2027-04-05",
+   "fim": "2027-06-27",
+   "desc": "Infecções, trauma, patologia, ATM, ortognática e implantes. Odontologia geral duas vezes por semana, para o Enare."
+  },
+  {
+   "id": "f3",
+   "nome": "Reta final do Enare (UFMG)",
+   "ini": "2027-06-28",
+   "fim": "2027-09-12",
+   "desc": "Prova de treino do Enare cronometrada (feita e refeita), SUS intensivo e odontologia geral, sem largar a revisão de CTBMF."
+  },
+  {
+   "id": "f4",
+   "nome": "UEL",
+   "ini": "2027-09-13",
+   "fim": "2027-11-07",
+   "desc": "CTBMF em profundidade, discursivas, inglês técnico, currículo e entrevista."
+  },
+  {
+   "id": "f5",
+   "nome": "UEM",
+   "ini": "2027-11-08",
+   "fim": "2027-11-28",
+   "desc": "Casos clínicos com imagem, prova teórica e memorial."
+  },
+  {
+   "id": "f6",
+   "nome": "UNESP",
+   "ini": "2027-11-29",
+   "fim": "2027-12-05",
+   "desc": "Prova teste e dissertativas no estilo FOAr, questionário da entrevista."
+  }
+ ],
+ "semanas": [
+  {
+   "n": 1,
+   "ini": "2027-01-15",
+   "fim": "2027-01-24",
+   "fase": "f1",
+   "titulo": "Diagnóstico e anatomia I",
+   "temas": [
+    "anatomia"
+   ],
+   "tarefas": [
+    "Fazer o simulado do Enare/UFMG e o da UEL sem estudar antes, só para medir o ponto de partida",
+    "Ler os resumos de anatomia e anestesia no caderno (Ler resumo, na trilha)",
+    "Anatomia: ossos da face e músculos da mastigação"
+   ]
+  },
+  {
+   "n": 2,
+   "ini": "2027-01-25",
+   "fim": "2027-01-31",
+   "fase": "f1",
+   "titulo": "Anatomia II",
+   "temas": [
+    "anatomia"
+   ],
+   "tarefas": [
+    "Anatomia: nervos trigêmeo e facial, vascularização e espaços fasciais",
+    "SUS: Constituição Federal, arts. 196 a 200",
+    "Fazer 20 questões de anatomia"
+   ]
+  },
+  {
+   "n": 3,
+   "ini": "2027-02-01",
+   "fim": "2027-02-07",
+   "fase": "f1",
+   "titulo": "Anestesia local I",
+   "temas": [
+    "anestesia"
+   ],
+   "tarefas": [
+    "Técnicas anestésicas e bases farmacológicas",
+    "Doses máximas e cálculo por tubete (Malamed)",
+    "SUS: Lei 8.080, princípios e diretrizes"
+   ]
+  },
+  {
+   "n": 4,
+   "ini": "2027-02-08",
+   "fim": "2027-02-14",
+   "fase": "f1",
+   "titulo": "Anestesia II e farmacologia I",
+   "temas": [
+    "anestesia",
+    "farmaco"
+   ],
+   "tarefas": [
+    "Complicações locais e sistêmicas da anestesia",
+    "Analgésicos e anti-inflamatórios",
+    "SUS: Lei 8.080, organização, competências e financiamento"
+   ]
+  },
+  {
+   "n": 5,
+   "ini": "2027-02-15",
+   "fim": "2027-02-21",
+   "fase": "f1",
+   "titulo": "Farmacologia II",
+   "temas": [
+    "farmaco"
+   ],
+   "tarefas": [
+    "Antibióticos na odontologia e profilaxia de endocardite (AHA 2021)",
+    "Interações e prescrição em grávidas, idosos e pacientes com doença renal ou hepática",
+    "SUS: Lei 8.142 (conselhos e conferências)"
+   ]
+  },
+  {
+   "n": 6,
+   "ini": "2027-02-22",
+   "fim": "2027-02-28",
+   "fase": "f1",
+   "titulo": "Avaliação pré-operatória",
+   "temas": [
+    "preop"
+   ],
+   "tarefas": [
+    "Classificação ASA, hipertensos, diabéticos, anticoagulados e gestantes",
+    "Exames pré-operatórios e quando adiar o procedimento",
+    "SUS: Decreto 7.508/2011"
+   ]
+  },
+  {
+   "n": 7,
+   "ini": "2027-03-01",
+   "fim": "2027-03-07",
+   "fase": "f1",
+   "titulo": "Emergências médicas",
+   "temas": [
+    "emergencias"
+   ],
+   "tarefas": [
+    "Síncope, hipoglicemia, anafilaxia, crise hipertensiva, angina e convulsão",
+    "Suporte básico de vida e kit de emergência",
+    "SUS: PNAB e Política Nacional de Saúde Bucal (Lei 14.572/2023)"
+   ]
+  },
+  {
+   "n": 8,
+   "ini": "2027-03-08",
+   "fim": "2027-03-14",
+   "fase": "f1",
+   "titulo": "Princípios de cirurgia",
+   "temas": [
+    "principios"
+   ],
+   "tarefas": [
+    "Assepsia, instrumental, incisões, retalhos, suturas e hemostasia",
+    "Revisar todo o SUS visto até aqui",
+    "Refazer as 20 questões de SUS do simulado do Enare/UFMG"
+   ]
+  },
+  {
+   "n": 9,
+   "ini": "2027-03-15",
+   "fim": "2027-03-21",
+   "fase": "f1",
+   "titulo": "Exodontia e inclusos",
+   "temas": [
+    "exodontia",
+    "inclusos"
+   ],
+   "tarefas": [
+    "Técnicas via alveolar e não alveolar, indicações e contraindicações",
+    "Terceiros molares: classificações de Winter e de Pell e Gregory",
+    "Caninos inclusos"
+   ]
+  },
+  {
+   "n": 10,
+   "ini": "2027-03-22",
+   "fim": "2027-03-28",
+   "fase": "f1",
+   "titulo": "Complicações, pré-protética e biópsia",
+   "temas": [
+    "complic-exo",
+    "preprotetica",
+    "biopsia"
+   ],
+   "tarefas": [
+    "Alveolite, hemorragia, comunicação buco-sinusal, fraturas e lesão nervosa",
+    "Cirurgia pré-protética",
+    "Biópsia incisional e excisional"
+   ]
+  },
+  {
+   "n": 11,
+   "ini": "2027-03-29",
+   "fim": "2027-04-04",
+   "fase": "f1",
+   "titulo": "Revisão da fase 1",
+   "temas": [],
+   "tarefas": [
+    "Refazer o simulado da UEL e comparar com a primeira tentativa",
+    "Marcar Revisei na trilha os temas que você domina",
+    "Passar a limpo os erros em Meus erros"
+   ]
+  },
+  {
+   "n": 12,
+   "ini": "2027-04-05",
+   "fim": "2027-04-11",
+   "fase": "f2",
+   "titulo": "Infecções odontogênicas",
+   "temas": [
+    "infec-odonto"
+   ],
+   "tarefas": [
+    "Espaços fasciais, vias de disseminação, drenagem e antibioticoterapia",
+    "Odonto geral (Enare): periodontia, classificação 2018"
+   ]
+  },
+  {
+   "n": 13,
+   "ini": "2027-04-12",
+   "fim": "2027-04-18",
+   "fase": "f2",
+   "titulo": "Infecções graves e osteonecroses",
+   "temas": [
+    "ludwig",
+    "osteo"
+   ],
+   "tarefas": [
+    "Angina de Ludwig e manejo da via aérea",
+    "Osteomielite, osteorradionecrose e osteonecrose por medicamentos (estadiamento AAOMS)",
+    "Odonto geral (Enare): endodontia"
+   ]
+  },
+  {
+   "n": 14,
+   "ini": "2027-04-19",
+   "fim": "2027-04-25",
+   "fase": "f2",
+   "titulo": "Seio maxilar",
+   "temas": [
+    "seio"
+   ],
+   "tarefas": [
+    "Sinusite odontogênica, comunicação e fístula buco-sinusal, retalhos de fechamento",
+    "Odonto geral (Enare): dentística e materiais"
+   ]
+  },
+  {
+   "n": 15,
+   "ini": "2027-04-26",
+   "fim": "2027-05-02",
+   "fase": "f2",
+   "titulo": "Atendimento ao trauma",
+   "temas": [
+    "atls",
+    "dentoalveolar"
+   ],
+   "tarefas": [
+    "Protocolo ABCDE e via aérea no trauma de face",
+    "Trauma dentoalveolar: luxações, avulsão e tempos de contenção (IADT)",
+    "Odonto geral (Enare): odontopediatria"
+   ]
+  },
+  {
+   "n": 16,
+   "ini": "2027-05-03",
+   "fim": "2027-05-09",
+   "fase": "f2",
+   "titulo": "Fraturas de mandíbula",
+   "temas": [
+    "fraturas-mandibula",
+    "fixacao"
+   ],
+   "tarefas": [
+    "Fazer a aula interativa de fraturas de mandíbula até o fim",
+    "Fixação interna: Champy, load-sharing e load-bearing",
+    "Odonto geral (Enare): estomatologia e câncer bucal"
+   ]
+  },
+  {
+   "n": 17,
+   "ini": "2027-05-10",
+   "fim": "2027-05-16",
+   "fase": "f2",
+   "titulo": "Terço médio",
+   "temas": [
+    "terco-medio"
+   ],
+   "tarefas": [
+    "Le Fort I, II e III, complexo zigomático, nasal e naso-órbito-etmoidal",
+    "Odonto geral (Enare): radiologia, técnica de Clark"
+   ]
+  },
+  {
+   "n": 18,
+   "ini": "2027-05-17",
+   "fim": "2027-05-23",
+   "fase": "f2",
+   "titulo": "Órbita e acessos",
+   "temas": [
+    "orbita"
+   ],
+   "tarefas": [
+    "Fraturas de órbita: blow-out, diplopia, enoftalmia e indicação cirúrgica",
+    "Acessos cirúrgicos ao esqueleto facial",
+    "Odonto geral (Enare): biossegurança e segurança do paciente"
+   ],
+   "marco": "Edital do Enare costuma sair em maio"
+  },
+  {
+   "n": 19,
+   "ini": "2027-05-24",
+   "fim": "2027-05-30",
+   "fase": "f2",
+   "titulo": "Cistos dos maxilares",
+   "temas": [
+    "cistos"
+   ],
+   "tarefas": [
+    "Cistos odontogênicos e não odontogênicos, descompressão, marsupialização e enucleação",
+    "Odonto geral (Enare): prótese"
+   ]
+  },
+  {
+   "n": 20,
+   "ini": "2027-05-31",
+   "fim": "2027-06-06",
+   "fase": "f2",
+   "titulo": "Tumores e glândulas",
+   "temas": [
+    "tumores",
+    "glandulas"
+   ],
+   "tarefas": [
+    "Tumores odontogênicos e margens de ressecção",
+    "Glândulas salivares: sialolitíase, mucocele, rânula e tumores",
+    "Fazer as questões de SUS e odontologia geral do simulado do Enare/UFMG"
+   ]
+  },
+  {
+   "n": 21,
+   "ini": "2027-06-07",
+   "fim": "2027-06-13",
+   "fase": "f2",
+   "titulo": "ATM",
+   "temas": [
+    "atm"
+   ],
+   "tarefas": [
+    "Disfunção temporomandibular, luxação e anquilose"
+   ],
+   "marco": "Inscrições do Enare: junho a julho (estimado)"
+  },
+  {
+   "n": 22,
+   "ini": "2027-06-14",
+   "fim": "2027-06-20",
+   "fase": "f2",
+   "titulo": "Ortognática",
+   "temas": [
+    "ortognatica"
+   ],
+   "tarefas": [
+    "Diagnóstico das deformidades dentofaciais",
+    "Osteotomias: Le Fort I e sagital do ramo, complicações"
+   ]
+  },
+  {
+   "n": 23,
+   "ini": "2027-06-21",
+   "fim": "2027-06-27",
+   "fase": "f2",
+   "titulo": "Implantes e revisão da fase 2",
+   "temas": [
+    "implantes"
+   ],
+   "tarefas": [
+    "Implantodontia, enxertos e levantamento de seio",
+    "Fazer o simulado da UNESP (prova teste) e revisar os erros"
+   ]
+  },
+  {
+   "n": 24,
+   "ini": "2027-06-28",
+   "fim": "2027-07-04",
+   "fase": "f3",
+   "titulo": "Prova de treino do Enare",
+   "temas": [],
+   "tarefas": [
+    "Fazer a prova de treino do Enare (100 questões) em 5 horas, cronometrada, no caderno",
+    "Ler os comentários das que errou",
+    "Revisar SUS"
+   ]
+  },
+  {
+   "n": 25,
+   "ini": "2027-07-05",
+   "fim": "2027-07-11",
+   "fase": "f3",
+   "titulo": "Pontos fracos da prova 1",
+   "temas": [],
+   "tarefas": [
+    "Estudar os temas que você errou na prova de treino (resumos na trilha)",
+    "Revisar trauma de face"
+   ],
+   "marco": "Fim das inscrições do Enare: meados de julho (estimado)"
+  },
+  {
+   "n": 26,
+   "ini": "2027-07-12",
+   "fim": "2027-07-18",
+   "fase": "f3",
+   "titulo": "Odonto geral pelos erros",
+   "temas": [],
+   "tarefas": [
+    "Reler em Meus erros todas as questões do Enare que errou",
+    "Refazer os temas fracos de odontologia geral pelos resumos"
+   ]
+  },
+  {
+   "n": 27,
+   "ini": "2027-07-19",
+   "fim": "2027-07-25",
+   "fase": "f3",
+   "titulo": "SUS intensivo",
+   "temas": [],
+   "tarefas": [
+    "SUS completo: leis, decreto, políticas e segurança do paciente",
+    "Fazer 30 questões de SUS da FGV"
+   ],
+   "marco": "O edital da UEL costuma sair entre julho e agosto"
+  },
+  {
+   "n": 28,
+   "ini": "2027-07-26",
+   "fim": "2027-08-01",
+   "fase": "f3",
+   "titulo": "Odontologia geral",
+   "temas": [],
+   "tarefas": [
+    "Periodontia, endodontia e odontopediatria com questões",
+    "Pedir as cartas de apresentação para a UEL"
+   ]
+  },
+  {
+   "n": 29,
+   "ini": "2027-08-02",
+   "fim": "2027-08-08",
+   "fase": "f3",
+   "titulo": "Prova de treino do Enare de novo",
+   "temas": [],
+   "tarefas": [
+    "Refazer a prova de treino do Enare do zero, em 5 horas",
+    "Comparar a nota com a primeira vez e atualizar Meus erros"
+   ],
+   "marco": "Isenção e cotas da UEL: agosto (estimado)"
+  },
+  {
+   "n": 30,
+   "ini": "2027-08-09",
+   "fim": "2027-08-15",
+   "fase": "f3",
+   "titulo": "Farmacologia e emergências",
+   "temas": [
+    "farmaco",
+    "emergencias"
+   ],
+   "tarefas": [
+    "Revisão de farmacologia e emergências, que caem em todas as quatro provas"
+   ]
+  },
+  {
+   "n": 31,
+   "ini": "2027-08-16",
+   "fim": "2027-08-22",
+   "fase": "f3",
+   "titulo": "Simulado do Enare no caderno",
+   "temas": [],
+   "tarefas": [
+    "Refazer o simulado do Enare/UFMG e comparar com janeiro",
+    "Revisar todos os erros pendentes"
+   ]
+  },
+  {
+   "n": 32,
+   "ini": "2027-08-23",
+   "fim": "2027-08-29",
+   "fase": "f3",
+   "titulo": "Estomatologia e radiologia",
+   "temas": [],
+   "tarefas": [
+    "Lesões potencialmente malignas, câncer bucal e biópsia",
+    "Radiologia e tomografia"
+   ]
+  },
+  {
+   "n": 33,
+   "ini": "2027-08-30",
+   "fim": "2027-09-05",
+   "fase": "f3",
+   "titulo": "Revisão leve",
+   "temas": [],
+   "tarefas": [
+    "Revisão geral em ritmo leve",
+    "SUS uma última vez"
+   ]
+  },
+  {
+   "n": 34,
+   "ini": "2027-09-06",
+   "fim": "2027-09-12",
+   "fase": "f3",
+   "titulo": "Semana da prova do Enare",
+   "temas": [],
+   "tarefas": [
+    "Revisão leve e descanso",
+    "Conferir local, horário e documento"
+   ],
+   "marco": "Prova do Enare: meados de setembro (estimado)"
+  },
+  {
+   "n": 35,
+   "ini": "2027-09-13",
+   "fim": "2027-09-19",
+   "fase": "f4",
+   "titulo": "CTBMF a fundo: trauma",
+   "temas": [
+    "fraturas-mandibula",
+    "terco-medio",
+    "fixacao"
+   ],
+   "tarefas": [
+    "Conferir o gabarito do Enare",
+    "Trauma de face e fixação em profundidade (Fonseca e AO)",
+    "Inglês: ler um artigo da área"
+   ],
+   "marco": "Inscrições da UEL: setembro a outubro (estimado)"
+  },
+  {
+   "n": 36,
+   "ini": "2027-09-20",
+   "fim": "2027-09-26",
+   "fase": "f4",
+   "titulo": "Órbita, acessos e respostas da UEL",
+   "temas": [
+    "orbita"
+   ],
+   "tarefas": [
+    "Estudar as respostas esperadas da prova específica da UEL de 2023",
+    "Órbita e acessos cirúrgicos",
+    "Inglês: um artigo"
+   ]
+  },
+  {
+   "n": 37,
+   "ini": "2027-09-27",
+   "fim": "2027-10-03",
+   "fase": "f4",
+   "titulo": "Osteonecrose e ortognática",
+   "temas": [
+    "osteo",
+    "ortognatica"
+   ],
+   "tarefas": [
+    "Osteonecrose por medicamentos (Otto) e ortognática (Proffit e Posnick)",
+    "Inglês: um artigo"
+   ],
+   "marco": "Inscrições da UEM e da UNESP abrem em outubro (estimado)"
+  },
+  {
+   "n": 38,
+   "ini": "2027-10-04",
+   "fim": "2027-10-10",
+   "fase": "f4",
+   "titulo": "Simulado da UEL e discursivas",
+   "temas": [],
+   "tarefas": [
+    "Fazer a prova de treino da UEL: objetiva e específica, cada uma em 3 horas",
+    "Escrever duas discursivas à mão, com tempo",
+    "Enviar a inscrição da UEL"
+   ]
+  },
+  {
+   "n": 39,
+   "ini": "2027-10-11",
+   "fim": "2027-10-17",
+   "fase": "f4",
+   "titulo": "Patologia e imagem",
+   "temas": [
+    "cistos",
+    "tumores"
+   ],
+   "tarefas": [
+    "Cistos e tumores com foco em imagem e tomografia",
+    "Pedir isenção e fazer a inscrição da UEM"
+   ]
+  },
+  {
+   "n": 40,
+   "ini": "2027-10-18",
+   "fim": "2027-10-24",
+   "fase": "f4",
+   "titulo": "Revisão da trilha e entrevista",
+   "temas": [],
+   "tarefas": [
+    "Revisar todos os temas e marcar Revisei",
+    "Preparar a entrevista da UEL: por que CTBMF, por que a UEL, sua trajetória",
+    "Fazer a inscrição da UNESP"
+   ]
+  },
+  {
+   "n": 41,
+   "ini": "2027-10-25",
+   "fim": "2027-10-31",
+   "fase": "f4",
+   "titulo": "Provas de treino da UEM e da UNESP",
+   "temas": [],
+   "tarefas": [
+    "Fazer a prova de treino da UEM (1ª etapa) e a prova teste da UNESP, cronometradas",
+    "Conferir as inscrições da UEM e da UNESP antes de 31/10"
+   ]
+  },
+  {
+   "n": 42,
+   "ini": "2027-11-01",
+   "fim": "2027-11-07",
+   "fase": "f4",
+   "titulo": "Semana da prova da UEL",
+   "temas": [],
+   "tarefas": [
+    "Revisão leve e ensaio da entrevista",
+    "Conferir local da prova objetiva"
+   ],
+   "marco": "Provas da UEL: início de novembro (estimado)"
+  },
+  {
+   "n": 43,
+   "ini": "2027-11-08",
+   "fim": "2027-11-14",
+   "fase": "f5",
+   "titulo": "Casos clínicos e memorial",
+   "temas": [],
+   "tarefas": [
+    "Casos clínicos com imagem: descrever, diagnosticar e conduzir",
+    "Montar o roteiro do memorial da UEM"
+   ]
+  },
+  {
+   "n": 44,
+   "ini": "2027-11-15",
+   "fim": "2027-11-21",
+   "fase": "f5",
+   "titulo": "Simulado da UEM",
+   "temas": [],
+   "tarefas": [
+    "Fazer a 2ª etapa de treino da UEM (casos clínicos) e o simulado da UEM",
+    "Ensaiar o memorial com cronômetro"
+   ]
+  },
+  {
+   "n": 45,
+   "ini": "2027-11-22",
+   "fim": "2027-11-28",
+   "fase": "f5",
+   "titulo": "Semana da prova da UEM",
+   "temas": [],
+   "tarefas": [
+    "Revisão leve de casos clínicos",
+    "Ensaiar o memorial uma última vez"
+   ],
+   "marco": "Provas da UEM: final de novembro (estimado)"
+  },
+  {
+   "n": 46,
+   "ini": "2027-11-29",
+   "fim": "2027-12-05",
+   "fase": "f6",
+   "titulo": "Semana da prova da UNESP",
+   "temas": [],
+   "tarefas": [
+    "Responder e imprimir o questionário da entrevista",
+    "Fazer a prova escrita de treino da UNESP (5 temas, 3h30) e revisar o simulado da UNESP",
+    "Separar caneta azul ou preta"
+   ],
+   "marco": "Provas da UNESP: início de dezembro (estimado)"
+  }
+ ]
+}

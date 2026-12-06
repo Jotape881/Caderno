@@ -1,0 +1,333 @@
+[
+ {
+  "id": "sim-ufmg", "tipo": "simulado", "inst": "ufmg", "cad": "residencia", "materia": "CTBMF",
+  "titulo": "Simulado UFMG (Enare)", "sub": "Odontologia geral e SUS no estilo da FGV: 6 questões de competências gerais e 14 específicas.", "tempoMin": 60, "eixo": "Simulado",
+  "slides": [{"t": "intro", "titulo": "Simulado UFMG (Enare)", "sub": "A prova real tem 100 questões em 5 horas (3 minutos por questão). Aqui são 20, para fazer em cerca de 60 minutos.", "itens": ["Questões 1 a 6: competências gerais (SUS, políticas públicas e segurança do paciente).", "Questões 7 a 20: competências específicas de Odontologia, não só cirurgia.", "Marque a alternativa e leia o comentário. Os erros vão para Meus erros."]}],
+  "quiz": [
+   {"id": "g1", "tema": "Lei 8.080/1990", "enunciado": "De acordo com a Lei nº 8.080/1990, é princípio do Sistema Único de Saúde:", "alternativas": [
+     {"letra": "A", "texto": "A centralização da gestão na esfera federal."},
+     {"letra": "B", "texto": "A integralidade de assistência, entendida como o conjunto articulado e contínuo de ações e serviços preventivos e curativos, individuais e coletivos, em todos os níveis de complexidade."},
+     {"letra": "C", "texto": "A prioridade de atendimento a contribuintes da previdência social."},
+     {"letra": "D", "texto": "A participação obrigatória da iniciativa privada em todos os serviços."},
+     {"letra": "E", "texto": "A cobrança de taxa moderadora nos procedimentos de média complexidade."}], "correta": "B",
+    "comentario": "A integralidade está no art. 7º da Lei 8.080. A gestão é descentralizada, com direção única em cada esfera de governo, o acesso é universal e gratuito, e a iniciativa privada participa de forma complementar, quando a rede pública não é suficiente."},
+   {"id": "g2", "tema": "Lei 8.142/1990", "enunciado": "Sobre a participação da comunidade na gestão do SUS, prevista na Lei nº 8.142/1990, é correto afirmar:", "alternativas": [
+     {"letra": "A", "texto": "A Conferência de Saúde reúne-se a cada dois anos."},
+     {"letra": "B", "texto": "O Conselho de Saúde tem caráter consultivo e temporário."},
+     {"letra": "C", "texto": "A representação dos usuários nos conselhos e conferências é paritária em relação ao conjunto dos demais segmentos."},
+     {"letra": "D", "texto": "Os conselhos são formados apenas por gestores e prestadores de serviço."},
+     {"letra": "E", "texto": "A lei trata exclusivamente do financiamento hospitalar."}], "correta": "C",
+    "comentario": "Os usuários ocupam metade das vagas. A Conferência de Saúde ocorre a cada quatro anos, e o Conselho de Saúde é permanente e deliberativo, formado por governo, prestadores, profissionais de saúde e usuários."},
+   {"id": "g3", "tema": "Decreto 7.508/2011", "enunciado": "Segundo o Decreto nº 7.508/2011, são Portas de Entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde, EXCETO:", "alternativas": [
+     {"letra": "A", "texto": "Serviços de atenção primária."},
+     {"letra": "B", "texto": "Serviços de atenção de urgência e emergência."},
+     {"letra": "C", "texto": "Serviços de atenção psicossocial."},
+     {"letra": "D", "texto": "Serviços especiais de acesso aberto."},
+     {"letra": "E", "texto": "Serviços hospitalares eletivos de alta complexidade."}], "correta": "E",
+    "comentario": "O decreto lista quatro portas de entrada: atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto. A atenção hospitalar eletiva é acessada por referência a partir dessas portas."},
+   {"id": "g4", "tema": "Segurança do paciente", "enunciado": "No protocolo de cirurgia segura da OMS, a pausa cirúrgica (time out), em que a equipe confirma paciente, procedimento e lado a ser operado, deve ocorrer:", "alternativas": [
+     {"letra": "A", "texto": "Na admissão do paciente no hospital."},
+     {"letra": "B", "texto": "Antes da indução anestésica."},
+     {"letra": "C", "texto": "Antes da incisão cirúrgica."},
+     {"letra": "D", "texto": "Antes de o paciente sair da sala de cirurgia."},
+     {"letra": "E", "texto": "No momento da alta hospitalar."}], "correta": "C",
+    "comentario": "A lista de verificação tem três momentos: antes da indução anestésica (sign in), antes da incisão (time out) e antes de o paciente sair da sala (sign out)."},
+   {"id": "g5", "tema": "Política Nacional de Saúde Bucal", "enunciado": "A Lei nº 14.572/2023:", "alternativas": [
+     {"letra": "A", "texto": "Criou o Sistema Único de Saúde."},
+     {"letra": "B", "texto": "Instituiu a Política Nacional de Saúde Bucal no âmbito do SUS e incluiu a saúde bucal no campo de atuação do sistema."},
+     {"letra": "C", "texto": "Regulamentou as residências multiprofissionais em saúde."},
+     {"letra": "D", "texto": "Extinguiu as equipes de saúde bucal da Estratégia Saúde da Família."},
+     {"letra": "E", "texto": "Tornou a fluoretação da água obrigatória apenas nas capitais."}], "correta": "B",
+    "comentario": "A lei transformou o Brasil Sorridente em política de Estado, alterando a Lei 8.080 para incluir a saúde bucal. Tema obrigatório para provas de odontologia no SUS."},
+   {"id": "g6", "tema": "Segurança do paciente", "enunciado": "Entre os cinco momentos para a higiene das mãos definidos pela OMS, está:", "alternativas": [
+     {"letra": "A", "texto": "Somente após o contato com fluidos corporais."},
+     {"letra": "B", "texto": "Antes da realização de procedimento limpo ou asséptico."},
+     {"letra": "C", "texto": "Apenas ao final do turno de trabalho."},
+     {"letra": "D", "texto": "Somente quando as luvas estiverem rasgadas."},
+     {"letra": "E", "texto": "Apenas antes de atender pacientes em isolamento."}], "correta": "B",
+    "comentario": "Os cinco momentos são: antes de tocar o paciente, antes de procedimento limpo ou asséptico, após risco de exposição a fluidos, após tocar o paciente e após tocar superfícies próximas a ele."},
+   {"id": "e1", "tema": "Anestesia local", "enunciado": "Paciente adulto, 60 kg, saudável. Considerando a dose máxima de 7 mg/kg, qual o número máximo de tubetes de 1,8 mL de lidocaína 2% com epinefrina 1:100.000 que ele pode receber?", "alternativas": [
+     {"letra": "A", "texto": "5 tubetes."}, {"letra": "B", "texto": "8 tubetes."}, {"letra": "C", "texto": "11 tubetes."}, {"letra": "D", "texto": "14 tubetes."}, {"letra": "E", "texto": "20 tubetes."}], "correta": "C",
+    "comentario": "Lidocaína 2% tem 20 mg/mL, então cada tubete de 1,8 mL tem 36 mg. A dose máxima é 7 × 60 = 420 mg, e 420 ÷ 36 = 11,6. Arredonde para baixo: 11 tubetes."},
+   {"id": "e2", "tema": "Anestesia local", "enunciado": "O anestésico local mais associado à metemoglobinemia, que deve ser evitado em pacientes com essa condição, é:", "alternativas": [
+     {"letra": "A", "texto": "Lidocaína."}, {"letra": "B", "texto": "Mepivacaína."}, {"letra": "C", "texto": "Prilocaína."}, {"letra": "D", "texto": "Bupivacaína."}, {"letra": "E", "texto": "Procaína."}], "correta": "C",
+    "comentario": "O metabólito da prilocaína (ortotoluidina) oxida a hemoglobina e pode causar metemoglobinemia, sobretudo em doses altas ou em pacientes predispostos."},
+   {"id": "e3", "tema": "Farmacologia", "enunciado": "Pelas recomendações da American Heart Association (2021) para profilaxia de endocardite infecciosa, em adulto alérgico à penicilina, NÃO é mais recomendada:", "alternativas": [
+     {"letra": "A", "texto": "Azitromicina 500 mg."}, {"letra": "B", "texto": "Claritromicina 500 mg."}, {"letra": "C", "texto": "Doxiciclina 100 mg."}, {"letra": "D", "texto": "Clindamicina 600 mg."}, {"letra": "E", "texto": "Cefalexina 2 g, se não houver história de anafilaxia, angioedema ou urticária com penicilina."}], "correta": "D",
+    "comentario": "A AHA 2021 retirou a clindamicina por causa dos efeitos adversos (como colite por Clostridioides difficile). O esquema padrão continua sendo amoxicilina 2 g, 30 a 60 minutos antes."},
+   {"id": "e4", "tema": "Periodontia", "enunciado": "Na classificação das doenças periodontais de 2018, o grau (A, B ou C) da periodontite expressa:", "alternativas": [
+     {"letra": "A", "texto": "A extensão da doença, localizada ou generalizada."},
+     {"letra": "B", "texto": "A gravidade e a complexidade do tratamento."},
+     {"letra": "C", "texto": "A taxa de progressão e o risco de progressão futura."},
+     {"letra": "D", "texto": "Apenas o número de dentes perdidos."},
+     {"letra": "E", "texto": "A profundidade média de sondagem."}], "correta": "C",
+    "comentario": "O estágio (I a IV) mede gravidade e complexidade. O grau mede progressão, por evidência direta ou indireta, e é modificado por fatores de risco como tabagismo e diabetes."},
+   {"id": "e5", "tema": "Endodontia", "enunciado": "Dor espontânea e intensa, que se prolonga por minutos após a remoção do estímulo frio, é característica de:", "alternativas": [
+     {"letra": "A", "texto": "Pulpite reversível."}, {"letra": "B", "texto": "Pulpite irreversível sintomática."}, {"letra": "C", "texto": "Necrose pulpar."}, {"letra": "D", "texto": "Periodontite apical assintomática."}, {"letra": "E", "texto": "Polpa normal."}], "correta": "B",
+    "comentario": "Na pulpite reversível a dor é provocada e passa logo após o estímulo. Dor espontânea ou prolongada indica pulpite irreversível. Na necrose, o dente não responde ao frio."},
+   {"id": "e6", "tema": "Trauma dentoalveolar", "enunciado": "Incisivo central superior permanente, com ápice fechado, avulsionado há 20 minutos e mantido seco. A melhor conduta, se possível, é:", "alternativas": [
+     {"letra": "A", "texto": "Guardar o dente em água da torneira e encaminhar ao especialista."},
+     {"letra": "B", "texto": "Reimplantar o quanto antes, após lavar com soro sem tocar a raiz, e fazer contenção flexível por cerca de duas semanas."},
+     {"letra": "C", "texto": "Raspar o ligamento periodontal antes de reimplantar."},
+     {"letra": "D", "texto": "Reimplantar com contenção rígida por três meses."},
+     {"letra": "E", "texto": "Não reimplantar dentes com ápice fechado."}], "correta": "B",
+    "comentario": "Pelas diretrizes da IADT, o reimplante imediato é o melhor tratamento. Se não for possível, o dente vai em leite, soro, saliva ou solução balanceada de Hank, nunca em água. A contenção é flexível, por cerca de duas semanas."},
+   {"id": "e7", "tema": "Odontopediatria", "enunciado": "Criança de 3 anos com avulsão do incisivo central superior decíduo. A conduta é:", "alternativas": [
+     {"letra": "A", "texto": "Reimplantar e conter por quatro semanas."},
+     {"letra": "B", "texto": "Não reimplantar."},
+     {"letra": "C", "texto": "Reimplantar só se o tempo extra-alveolar for menor que uma hora."},
+     {"letra": "D", "texto": "Fazer pulpectomia e reimplantar."},
+     {"letra": "E", "texto": "Indicar implante imediato."}], "correta": "B",
+    "comentario": "Dente decíduo avulsionado não deve ser reimplantado, pelo risco de lesar o germe do permanente. Orientar a família e acompanhar."},
+   {"id": "e8", "tema": "Estomatologia e câncer bucal", "enunciado": "Sobre o carcinoma espinocelular de boca, é correto afirmar:", "alternativas": [
+     {"letra": "A", "texto": "A localização intraoral mais comum é o palato duro."},
+     {"letra": "B", "texto": "Tabaco e álcool têm efeito sinérgico sobre o risco."},
+     {"letra": "C", "texto": "A eritroplasia tem risco de transformação maligna menor que a leucoplasia."},
+     {"letra": "D", "texto": "O carcinoma de lábio inferior não tem relação com a radiação solar."},
+     {"letra": "E", "texto": "O diagnóstico definitivo é clínico, sem necessidade de biópsia."}], "correta": "B",
+    "comentario": "Os locais mais comuns são a borda lateral da língua e o assoalho bucal. A eritroplasia tem risco maior que a leucoplasia, o lábio inferior se relaciona à radiação ultravioleta e o diagnóstico exige biópsia."},
+   {"id": "e9", "tema": "Radiologia", "enunciado": "Na técnica de Clark, ao deslocar o tubo de raios X para distal, a imagem do canino incluso também se desloca para distal. O canino está:", "alternativas": [
+     {"letra": "A", "texto": "Por vestibular."},
+     {"letra": "B", "texto": "Por palatino."},
+     {"letra": "C", "texto": "No mesmo plano dos dentes vizinhos."},
+     {"letra": "D", "texto": "Em posição horizontal."},
+     {"letra": "E", "texto": "Em posição indeterminada: a técnica não informa vestibular ou palatino."}], "correta": "B",
+    "comentario": "Regra SLOB: o objeto que se move no mesmo sentido do tubo está por lingual ou palatino; o que se move no sentido oposto está por vestibular."},
+   {"id": "e10", "tema": "Biossegurança", "enunciado": "O método de escolha para esterilizar instrumental cirúrgico crítico e termorresistente no consultório é:", "alternativas": [
+     {"letra": "A", "texto": "Estufa de calor seco a 120 °C por 30 minutos."},
+     {"letra": "B", "texto": "Autoclave a vapor saturado sob pressão, monitorada por indicadores químicos e biológicos."},
+     {"letra": "C", "texto": "Imersão em glutaraldeído 2% por 10 minutos."},
+     {"letra": "D", "texto": "Fricção com álcool 70%."},
+     {"letra": "E", "texto": "Luz ultravioleta."}], "correta": "B",
+    "comentario": "A autoclave é o padrão. Glutaraldeído por 10 minutos é só desinfecção de alto nível, álcool 70% é desinfecção, e a estufa não é mais recomendada para instrumental odontológico."},
+   {"id": "e11", "tema": "Seio maxilar", "enunciado": "Após exodontia do 26, constata-se comunicação buco-sinusal de cerca de 2 mm, sem sinusite prévia. A conduta mais adequada é:", "alternativas": [
+     {"letra": "A", "texto": "Retalho palatino rotacionado imediatamente."},
+     {"letra": "B", "texto": "Favorecer o coágulo, suturar e orientar o paciente (não assoar o nariz, não fazer sucção, espirrar de boca aberta), com acompanhamento."},
+     {"letra": "C", "texto": "Curetagem do seio maxilar e drenagem."},
+     {"letra": "D", "texto": "Enxerto obrigatório de bola de Bichat."},
+     {"letra": "E", "texto": "Deixar o alvéolo aberto para drenagem."}], "correta": "B",
+    "comentario": "Comunicações de até cerca de 2 mm costumam fechar com o coágulo e cuidados. De 2 a 6 mm, sutura em X e cuidados; acima de 7 mm, fechamento com retalho."},
+   {"id": "e12", "tema": "Infecções odontogênicas", "enunciado": "Infecção de um segundo molar inferior que perfura a cortical lingual abaixo da inserção do músculo milo-hióideo dissemina-se primeiro para o espaço:", "alternativas": [
+     {"letra": "A", "texto": "Sublingual."}, {"letra": "B", "texto": "Submandibular."}, {"letra": "C", "texto": "Bucal."}, {"letra": "D", "texto": "Canino."}, {"letra": "E", "texto": "Temporal superficial."}], "correta": "B",
+    "comentario": "Os ápices dos segundos e terceiros molares inferiores ficam abaixo da linha milo-hióidea, por isso a infecção vai para o espaço submandibular. Pré-molares e primeiro molar drenam para o sublingual."},
+   {"id": "e13", "tema": "Emergências médicas", "enunciado": "Paciente diabético em uso de insulina fica pálido, sudoreico, trêmulo e confuso durante o atendimento, mas está consciente e consegue engolir. A primeira conduta é:", "alternativas": [
+     {"letra": "A", "texto": "Aplicar insulina regular."},
+     {"letra": "B", "texto": "Interromper o procedimento e oferecer 15 a 20 g de carboidrato de absorção rápida por via oral."},
+     {"letra": "C", "texto": "Aplicar adrenalina intramuscular."},
+     {"letra": "D", "texto": "Dar nitrato sublingual."},
+     {"letra": "E", "texto": "Deitar o paciente e aguardar sem intervir."}], "correta": "B",
+    "comentario": "O quadro é de hipoglicemia. Com o paciente consciente, açúcar por via oral resolve; se ele perder a consciência, glicose endovenosa ou glucagon e chamar o serviço de emergência."},
+   {"id": "e14", "tema": "Emergências médicas", "enunciado": "Na anafilaxia em adulto no consultório, o fármaco de primeira escolha e a via de administração são:", "alternativas": [
+     {"letra": "A", "texto": "Anti-histamínico por via oral."},
+     {"letra": "B", "texto": "Corticoide endovenoso."},
+     {"letra": "C", "texto": "Adrenalina 1 mg/mL, 0,3 a 0,5 mg por via intramuscular, de preferência na face anterolateral da coxa."},
+     {"letra": "D", "texto": "Adrenalina 1 mg endovenosa em bolus."},
+     {"letra": "E", "texto": "Diazepam intramuscular."}], "correta": "C",
+    "comentario": "A adrenalina intramuscular é a primeira e mais importante medida e pode ser repetida a cada 5 a 15 minutos. Anti-histamínico e corticoide são complementares e não substituem a adrenalina."}
+  ]
+ },
+ {
+  "id": "sim-uel", "tipo": "simulado", "inst": "uel", "cad": "residencia", "materia": "CTBMF",
+  "titulo": "Simulado UEL", "sub": "12 objetivas de CTBMF e 2 dissertativas, uma delas com texto técnico em inglês, como na prova específica.", "tempoMin": 90, "eixo": "Simulado",
+  "slides": [{"t": "intro", "titulo": "Simulado UEL", "sub": "Bibliografia ampla e atual: trauma, órbita, osteonecrose, ortognática, acessos e patologia.", "itens": ["Questões 1 a 12: objetivas, como na prova objetiva (peso 3).", "Questões 13 e 14: dissertativas, como na prova específica (peso 4). Escreva sua resposta antes de ver a esperada.", "A questão 14 tem um texto em inglês: responda em português."]}],
+  "quiz": [
+   {"id": "l1", "tema": "Fraturas do terço médio", "enunciado": "A fratura Le Fort II caracteriza-se por traço que passa:", "alternativas": [
+     {"letra": "A", "texto": "Horizontalmente acima dos ápices dentários, separando o processo alveolar e o palato."},
+     {"letra": "B", "texto": "Pelos ossos nasais, processo frontal da maxila, assoalho e rebordo infraorbitário e pilar zigomaticomaxilar, com forma piramidal."},
+     {"letra": "C", "texto": "Pelas suturas frontozigomática e frontonasal e pelo arco zigomático, separando a face do crânio."},
+     {"letra": "D", "texto": "Apenas pelo arco zigomático."},
+     {"letra": "E", "texto": "Pela sínfise mandibular."}], "correta": "B",
+    "comentario": "A é Le Fort I (horizontal) e C é Le Fort III (disjunção craniofacial). A Le Fort II é piramidal e passa pela órbita, por isso pode cursar com parestesia infraorbitária e alterações oculares."},
+   {"id": "l2", "tema": "Fraturas de órbita", "enunciado": "Criança de 10 anos, após trauma orbitário, tem pouca equimose, limitação importante do olhar para cima e náuseas, vômitos e bradicardia ao movimentar o olho. A hipótese e a conduta são:", "alternativas": [
+     {"letra": "A", "texto": "Fratura nasal; tratamento conservador."},
+     {"letra": "B", "texto": "Fratura do assoalho em alçapão com encarceramento do músculo reto inferior; cirurgia de urgência."},
+     {"letra": "C", "texto": "Fratura Le Fort I; bloqueio maxilomandibular."},
+     {"letra": "D", "texto": "Contusão simples; compressa fria e alta."},
+     {"letra": "E", "texto": "Fratura do zigomático; redução eletiva em três semanas."}], "correta": "B",
+    "comentario": "É a chamada fratura em alçapão de olho branco, típica de criança: o osso elástico prende o músculo. O reflexo oculocardíaco e o risco de isquemia muscular tornam a liberação cirúrgica urgente."},
+   {"id": "l3", "tema": "Osteomielite e osteonecroses", "enunciado": "Pela AAOMS (2022), paciente em uso de bisfosfonato com osso necrótico exposto na mandíbula, dor e sinais de infecção, sem fratura nem fístula extraoral, está no estágio:", "alternativas": [
+     {"letra": "A", "texto": "0."}, {"letra": "B", "texto": "1."}, {"letra": "C", "texto": "2."}, {"letra": "D", "texto": "3."}, {"letra": "E", "texto": "Não é osteonecrose por medicamentos, porque há infecção."}], "correta": "C",
+    "comentario": "Estágio 1: osso exposto sem sintomas nem infecção. Estágio 2: osso exposto com dor e infecção. Estágio 3: além disso, fratura patológica, fístula extraoral, comunicação com seio ou nariz, ou osteólise até a borda inferior."},
+   {"id": "l4", "tema": "Deformidades dentofaciais", "enunciado": "A complicação neurossensorial mais frequente após osteotomia sagital bilateral do ramo mandibular envolve o nervo:", "alternativas": [
+     {"letra": "A", "texto": "Facial, ramo marginal da mandíbula."}, {"letra": "B", "texto": "Alveolar inferior."}, {"letra": "C", "texto": "Lingual."}, {"letra": "D", "texto": "Infraorbitário."}, {"letra": "E", "texto": "Auriculotemporal."}], "correta": "B",
+    "comentario": "O traço da osteotomia passa ao lado do canal mandibular, e a parestesia de lábio inferior e mento é a complicação mais relatada."},
+   {"id": "l5", "tema": "Fixação interna e biomecânica", "enunciado": "Fratura cominutiva do corpo mandibular em paciente edêntulo com mandíbula atrófica é mais bem tratada com:", "alternativas": [
+     {"letra": "A", "texto": "Uma miniplaca na linha de Champy."},
+     {"letra": "B", "texto": "Fixação maxilomandibular isolada por seis semanas."},
+     {"letra": "C", "texto": "Placa de reconstrução com fixação do tipo load-bearing."},
+     {"letra": "D", "texto": "Fio de aço transósseo."},
+     {"letra": "E", "texto": "Dieta e tratamento conservador."}], "correta": "C",
+    "comentario": "Pouco osso, fragmentos múltiplos e vascularização pobre não permitem dividir carga com o osso. A placa de reconstrução assume toda a carga (load-bearing)."},
+   {"id": "l6", "tema": "Fixação interna e biomecânica", "enunciado": "No acesso submandibular à mandíbula, a incisão é feita cerca de 1,5 a 2 cm abaixo da borda inferior, e a dissecção é cuidadosa no plano da fáscia cervical profunda para proteger:", "alternativas": [
+     {"letra": "A", "texto": "O nervo lingual."}, {"letra": "B", "texto": "O ramo marginal da mandíbula do nervo facial."}, {"letra": "C", "texto": "O nervo hipoglosso."}, {"letra": "D", "texto": "A artéria lingual."}, {"letra": "E", "texto": "O ducto submandibular."}], "correta": "B",
+    "comentario": "O ramo marginal corre junto à borda inferior da mandíbula. Lesioná-lo causa assimetria do lábio inferior ao sorrir."},
+   {"id": "l7", "tema": "ATM", "enunciado": "Na luxação anterior aguda e bilateral da ATM, a manobra de redução consiste em:", "alternativas": [
+     {"letra": "A", "texto": "Tracionar a mandíbula para a frente e para cima."},
+     {"letra": "B", "texto": "Pressionar os molares inferiores para baixo e, em seguida, levar a mandíbula para trás e para cima."},
+     {"letra": "C", "texto": "Imobilizar imediatamente, sem reduzir."},
+     {"letra": "D", "texto": "Infiltrar corticoide antes de qualquer manobra."},
+     {"letra": "E", "texto": "Indicar cirurgia aberta como primeira opção."}], "correta": "B",
+    "comentario": "A pressão para baixo desencaixa o côndilo da eminência articular, e o movimento para trás o devolve à fossa. Relaxamento muscular e anestesia ajudam nos casos difíceis."},
+   {"id": "l8", "tema": "Tumores odontogênicos", "enunciado": "Sobre o ameloblastoma convencional (sólido ou multicístico), é correto afirmar:", "alternativas": [
+     {"letra": "A", "texto": "Predomina na maxila anterior de crianças."},
+     {"letra": "B", "texto": "O tratamento de escolha é a curetagem simples."},
+     {"letra": "C", "texto": "Costuma ser radiolúcido multilocular na região posterior da mandíbula, e a ressecção com margem de segurança é indicada."},
+     {"letra": "D", "texto": "Não recidiva."},
+     {"letra": "E", "texto": "É sempre maligno."}], "correta": "C",
+    "comentario": "É localmente agressivo e infiltra o osso além do limite radiográfico, por isso a curetagem tem alta recidiva. A ressecção costuma usar margem de 1 a 1,5 cm."},
+   {"id": "l9", "tema": "Cistos dos maxilares", "enunciado": "Múltiplos ceratocistos odontogênicos em paciente jovem, com carcinomas basocelulares e calcificação da foice do cérebro, sugerem:", "alternativas": [
+     {"letra": "A", "texto": "Síndrome de Gardner."}, {"letra": "B", "texto": "Síndrome do carcinoma nevoide basocelular (Gorlin-Goltz)."}, {"letra": "C", "texto": "Displasia cleidocraniana."}, {"letra": "D", "texto": "Síndrome de McCune-Albright."}, {"letra": "E", "texto": "Querubismo."}], "correta": "B",
+    "comentario": "Gardner cursa com osteomas, dentes supranumerários e polipose intestinal. McCune-Albright, com displasia fibrosa poliostótica e manchas café com leite."},
+   {"id": "l10", "tema": "Dentes inclusos", "enunciado": "Terceiro molar inferior com a face oclusal abaixo da linha cervical do segundo molar e com metade da coroa dentro do ramo é classificado, por Pell e Gregory, como:", "alternativas": [
+     {"letra": "A", "texto": "Classe I, posição A."}, {"letra": "B", "texto": "Classe II, posição C."}, {"letra": "C", "texto": "Classe III, posição B."}, {"letra": "D", "texto": "Classe I, posição C."}, {"letra": "E", "texto": "Classe III, posição A."}], "correta": "B",
+    "comentario": "A classe (I, II, III) mede a relação com o ramo; a posição (A, B, C), a profundidade em relação ao segundo molar. Posição C é abaixo da linha cervical; classe II, parte da coroa dentro do ramo."},
+   {"id": "l11", "tema": "Avaliação pré-operatória", "enunciado": "Paciente em uso de varfarina, com INR de 2,5 na véspera, precisa de duas exodontias simples. A conduta mais aceita é:", "alternativas": [
+     {"letra": "A", "texto": "Suspender a varfarina por sete dias por conta própria."},
+     {"letra": "B", "texto": "Operar sem suspender, com medidas hemostáticas locais (sutura, esponja hemostática, ácido tranexâmico tópico)."},
+     {"letra": "C", "texto": "Trocar a varfarina por AAS."},
+     {"letra": "D", "texto": "Contraindicar qualquer exodontia."},
+     {"letra": "E", "texto": "Aplicar vitamina K endovenosa antes."}], "correta": "B",
+    "comentario": "Com INR na faixa terapêutica, exodontias simples são feitas sem suspender o anticoagulante, com hemostasia local. Suspender expõe o paciente a trombose e é decisão do médico."},
+   {"id": "l12", "tema": "Angina de Ludwig e infecções graves", "enunciado": "A angina de Ludwig é definida como:", "alternativas": [
+     {"letra": "A", "texto": "Abscesso periapical localizado."},
+     {"letra": "B", "texto": "Celulite bilateral dos espaços submandibular, sublingual e submentoniano, com risco de obstrução da via aérea."},
+     {"letra": "C", "texto": "Infecção restrita ao espaço canino."},
+     {"letra": "D", "texto": "Sinusite maxilar de origem dentária."},
+     {"letra": "E", "texto": "Osteomielite da sínfise."}], "correta": "B",
+    "comentario": "A elevação do assoalho e da língua ameaça a via aérea. A prioridade é garantir a via aérea, depois antibiótico endovenoso e drenagem."},
+   {"id": "l13", "tipo": "disc", "tema": "Fraturas de mandíbula", "enunciado": "Homem de 28 anos, vítima de agressão, apresenta maloclusão, degrau na região de parassínfise direita, dor pré-auricular esquerda e desvio do mento para a esquerda na abertura.\na) Quais fraturas você suspeita?\nb) Quais exames de imagem você pede?\nc) Descreva a conduta para cada fratura.",
+    "pontos": ["Fratura de parassínfise direita", "Fratura de côndilo esquerdo (o mento desvia para o lado fraturado)", "Tomografia computadorizada como exame de escolha (panorâmica, PA e Towne reversa como alternativas)", "Parassínfise deslocada: redução aberta e fixação interna, com duas miniplacas (zona de tensão e de compressão) ou placa mais robusta", "Restabelecer a oclusão com bloqueio maxilomandibular durante a cirurgia", "Côndilo: tratamento fechado ou funcional se a oclusão for reprodutível; cirurgia se houver indicação de Zide e Kent", "Antibiótico (fratura em área dentada é exposta), analgesia e acompanhamento da oclusão"],
+    "resposta": "Suspeita-se de fratura de parassínfise direita e de côndilo esquerdo: o desvio do mento para a esquerda indica fratura do côndilo desse lado, e o trauma anterior ou lateral costuma fraturar o côndilo do lado oposto. O exame de escolha é a tomografia computadorizada. Na parassínfise deslocada, faz-se redução aberta e fixação interna, com duas miniplacas (uma perto dos ápices, outra perto da borda inferior, por causa da torção na região anterior) ou placa mais robusta, guiando a redução pela oclusão com bloqueio transoperatório. No côndilo, sem indicação absoluta de cirurgia, o tratamento é fechado ou funcional, com elásticos e fisioterapia. Como a fratura em área dentada é exposta, prescreve-se antibiótico, além de analgesia e acompanhamento da oclusão."},
+   {"id": "l14", "tipo": "disc", "tema": "Osteomielite e osteonecroses", "enunciado": "Leia o texto (redigido para este simulado) e responda em português.\n\n\"Medication-related osteonecrosis of the jaw (MRONJ) is diagnosed when three conditions are present: current or previous treatment with antiresorptive or antiangiogenic agents; exposed bone, or bone that can be probed through a fistula, in the maxillofacial region persisting for more than eight weeks; and no history of radiation therapy to the jaws or obvious metastatic disease to the jaws. In stage 1, patients have exposed necrotic bone but no symptoms or signs of infection. Management at this stage is usually conservative, with antimicrobial mouth rinses, regular follow-up and patient education. Surgical treatment may also be considered, especially when the disease persists or progresses despite conservative care.\"\n\na) Quais são os três critérios para o diagnóstico?\nb) Qual a conduta no estágio 1?\nc) Traduza a última frase.",
+    "pontos": ["Uso atual ou prévio de antirreabsortivo ou antiangiogênico", "Osso exposto, ou sondável por fístula, na região maxilofacial por mais de oito semanas", "Sem radioterapia nos maxilares nem metástase evidente nos maxilares", "Estágio 1: osso necrótico exposto sem sintomas nem infecção", "Conduta conservadora: bochecho antimicrobiano, acompanhamento regular e orientação ao paciente", "Tradução: o tratamento cirúrgico também pode ser considerado, especialmente quando a doença persiste ou progride apesar do tratamento conservador"],
+    "resposta": "a) Uso atual ou prévio de antirreabsortivos ou antiangiogênicos; osso exposto, ou que pode ser sondado por uma fístula, na região maxilofacial, persistindo por mais de oito semanas; e ausência de radioterapia nos maxilares ou de metástase evidente nos maxilares. b) No estágio 1 há osso necrótico exposto sem sintomas ou sinais de infecção; a conduta costuma ser conservadora, com bochechos antimicrobianos, acompanhamento regular e orientação ao paciente. c) \"O tratamento cirúrgico também pode ser considerado, especialmente quando a doença persiste ou progride apesar do tratamento conservador.\""}
+  ]
+ },
+ {
+  "id": "sim-uem", "tipo": "simulado", "inst": "uem", "cad": "residencia", "materia": "CTBMF",
+  "titulo": "Simulado UEM", "sub": "10 objetivas de cirurgia e 2 casos clínicos descritos como numa projeção, para resposta escrita.", "tempoMin": 75, "eixo": "Simulado",
+  "slides": [{"t": "intro", "titulo": "Simulado UEM", "sub": "A UEM cobra raciocínio sobre casos: imagem, hipótese e conduta.", "itens": ["Questões 1 a 10: objetivas, como a 1ª etapa.", "Questões 11 e 12: casos clínicos, como a prova teórica. Escreva antes de ver a resposta esperada.", "Depois, use os pontos da resposta esperada para treinar a apresentação oral do memorial."]}],
+  "quiz": [
+   {"id": "m1", "tema": "Dentes inclusos", "enunciado": "Na mandíbula, a inclinação de terceiro molar incluso de maior dificuldade de remoção, pela classificação de Winter, é a:", "alternativas": [
+     {"letra": "A", "texto": "Mesioangular."}, {"letra": "B", "texto": "Vertical."}, {"letra": "C", "texto": "Distoangular."}, {"letra": "D", "texto": "Horizontal."}, {"letra": "E", "texto": "Todas têm a mesma dificuldade."}], "correta": "C",
+    "comentario": "Na mandíbula, o distoangular tem o trajeto de saída voltado para o ramo, o que exige mais osteotomia. A mesioangular é a mais comum e a mais fácil. Na maxila, a relação se inverte."},
+   {"id": "m2", "tema": "Complicações em exodontia", "enunciado": "No terceiro dia após a exodontia do 38, o paciente volta com dor intensa irradiada para o ouvido, alvéolo vazio com osso exposto e odor fétido. Diagnóstico e conduta:", "alternativas": [
+     {"letra": "A", "texto": "Infecção do espaço pterigomandibular; drenagem extraoral."},
+     {"letra": "B", "texto": "Alveolite (osteíte alveolar); irrigação suave, curativo alveolar e analgesia, sem curetagem agressiva."},
+     {"letra": "C", "texto": "Fratura de mandíbula; bloqueio maxilomandibular."},
+     {"letra": "D", "texto": "Dor esperada do pós-operatório; nenhuma conduta."},
+     {"letra": "E", "texto": "Osteomielite; ressecção óssea."}], "correta": "B",
+    "comentario": "A alveolite é a perda do coágulo, não uma infecção. Curetar o alvéolo expõe mais osso e piora a dor; o curativo é trocado até a dor ceder."},
+   {"id": "m3", "tema": "Infecções odontogênicas", "enunciado": "Celulite no espaço canino, com apagamento do sulco nasolabial e edema da pálpebra inferior, costuma ter origem em:", "alternativas": [
+     {"letra": "A", "texto": "Incisivo central inferior."}, {"letra": "B", "texto": "Canino superior."}, {"letra": "C", "texto": "Terceiro molar inferior."}, {"letra": "D", "texto": "Segundo pré-molar inferior."}, {"letra": "E", "texto": "Primeiro molar inferior."}], "correta": "B",
+    "comentario": "A raiz longa do canino superior tem o ápice acima da inserção muscular. A disseminação pela veia angular pode, raramente, chegar ao seio cavernoso."},
+   {"id": "m4", "tema": "Cistos dos maxilares", "enunciado": "Lesão radiolúcida unilocular, bem delimitada, envolvendo a coroa de um terceiro molar incluso e inserida na junção amelocementária. A hipótese mais provável é:", "alternativas": [
+     {"letra": "A", "texto": "Cisto radicular."}, {"letra": "B", "texto": "Cisto dentígero."}, {"letra": "C", "texto": "Cisto ósseo simples."}, {"letra": "D", "texto": "Lesão central de células gigantes."}, {"letra": "E", "texto": "Cisto do ducto nasopalatino."}], "correta": "B",
+    "comentario": "O cisto dentígero envolve a coroa de dente não erupcionado, preso na junção amelocementária. Ceratocisto e ameloblastoma unicístico entram no diagnóstico diferencial."},
+   {"id": "m5", "tema": "Cistos dos maxilares", "enunciado": "O cisto odontogênico mais comum é o:", "alternativas": [
+     {"letra": "A", "texto": "Dentígero."}, {"letra": "B", "texto": "Radicular (periapical)."}, {"letra": "C", "texto": "Ceratocisto."}, {"letra": "D", "texto": "Periodontal lateral."}, {"letra": "E", "texto": "Odontogênico glandular."}], "correta": "B",
+    "comentario": "O cisto radicular é inflamatório e nasce de dente com necrose pulpar. O dentígero é o cisto de desenvolvimento mais comum."},
+   {"id": "m6", "tema": "Fraturas do terço médio", "enunciado": "Paciente com fratura do complexo zigomático apresenta limitação de abertura bucal. A causa mais provável é:", "alternativas": [
+     {"letra": "A", "texto": "Lesão do nervo facial."},
+     {"letra": "B", "texto": "Impacto do arco ou do corpo do zigomático deslocado sobre o processo coronoide."},
+     {"letra": "C", "texto": "Luxação da ATM obrigatoriamente associada."},
+     {"letra": "D", "texto": "Edema do palato."},
+     {"letra": "E", "texto": "Fratura de côndilo sempre associada."}], "correta": "B",
+    "comentario": "O arco afundado bloqueia o caminho do coronoide. Trismo por impacto é uma das indicações de redução."},
+   {"id": "m7", "tema": "Fraturas do terço médio", "enunciado": "Hipoestesia de lábio superior, asa do nariz e pálpebra inferior após trauma facial indica lesão do nervo:", "alternativas": [
+     {"letra": "A", "texto": "Alveolar inferior."}, {"letra": "B", "texto": "Infraorbitário."}, {"letra": "C", "texto": "Bucal."}, {"letra": "D", "texto": "Mentual."}, {"letra": "E", "texto": "Supraorbitário."}], "correta": "B",
+    "comentario": "O nervo infraorbitário sai pelo forame infraorbitário e é atingido em fraturas do zigomático, do assoalho da órbita e Le Fort II."},
+   {"id": "m8", "tema": "Osteomielite e osteonecroses", "enunciado": "Aspecto radiográfico de roído de traça, com sequestro ósseo na mandíbula, após infecção dentária, sugere:", "alternativas": [
+     {"letra": "A", "texto": "Displasia fibrosa."}, {"letra": "B", "texto": "Osteomielite supurativa."}, {"letra": "C", "texto": "Ameloblastoma."}, {"letra": "D", "texto": "Cementoblastoma."}, {"letra": "E", "texto": "Osteoma."}], "correta": "B",
+    "comentario": "Destruição irregular com fragmentos de osso necrótico (sequestros) é típica da osteomielite. Lesões malignas também podem dar padrão de roído de traça, por isso a biópsia ajuda nos casos atípicos."},
+   {"id": "m9", "tema": "Biópsias", "enunciado": "Lesão nodular de 6 mm, bem delimitada e de aspecto benigno no lábio inferior, compatível com mucocele. A conduta é:", "alternativas": [
+     {"letra": "A", "texto": "Biópsia incisional."},
+     {"letra": "B", "texto": "Biópsia excisional, incluindo as glândulas salivares menores adjacentes."},
+     {"letra": "C", "texto": "Punção aspirativa por agulha fina obrigatória."},
+     {"letra": "D", "texto": "Apenas citologia esfoliativa."},
+     {"letra": "E", "texto": "Somente observação."}], "correta": "B",
+    "comentario": "Lesões pequenas e de aspecto benigno são removidas por inteiro (excisional), o que diagnostica e trata. Remover as glândulas menores adjacentes reduz a recidiva da mucocele."},
+   {"id": "m10", "tema": "Complicações em exodontia", "enunciado": "Sangramento persistente no alvéolo após exodontia, em paciente sem coagulopatia. A primeira medida é:", "alternativas": [
+     {"letra": "A", "texto": "Prescrever vitamina K."},
+     {"letra": "B", "texto": "Compressão com gaze por 30 minutos e, se persistir, anestesia, revisão do alvéolo, agente hemostático e sutura."},
+     {"letra": "C", "texto": "Encaminhar para transfusão."},
+     {"letra": "D", "texto": "Orientar bochechos vigorosos."},
+     {"letra": "E", "texto": "Aplicar calor local."}], "correta": "B",
+    "comentario": "A maioria dos sangramentos é local e responde à compressão. Se não ceder, procura-se a fonte e usa-se esponja hemostática, sutura e, se preciso, ácido tranexâmico tópico."},
+   {"id": "m11", "tipo": "disc", "tema": "Tumores odontogênicos", "enunciado": "Projeção de caso: panorâmica de mulher de 25 anos mostra lesão radiolúcida multilocular extensa no corpo e no ramo mandibular esquerdo, com reabsorção das raízes dos molares e expansão das corticais.\na) Cite três hipóteses diagnósticas.\nb) Quais exames e procedimentos confirmam o diagnóstico?\nc) Se a biópsia confirmar ameloblastoma convencional, qual o tratamento?",
+    "pontos": ["Hipóteses: ameloblastoma, ceratocisto odontogênico, mixoma odontogênico, lesão central de células gigantes", "Tomografia para extensão e corticais", "Punção aspirativa antes da biópsia, para afastar lesão vascular", "Biópsia incisional para o diagnóstico", "Ameloblastoma convencional: ressecção (marginal ou segmentar) com margem de 1 a 1,5 cm", "Reconstrução (placa de reconstrução e/ou enxerto) e acompanhamento por muitos anos"],
+    "resposta": "a) Ameloblastoma, ceratocisto odontogênico e mixoma odontogênico; a lesão central de células gigantes também entra no diferencial. b) Tomografia computadorizada para avaliar extensão, corticais e relação com o canal, punção aspirativa para afastar lesão vascular e biópsia incisional para o diagnóstico histopatológico. c) Ressecção com margem de segurança de 1 a 1,5 cm, marginal ou segmentar conforme a extensão, com reconstrução (placa e/ou enxerto ósseo) e acompanhamento por muitos anos, pela possibilidade de recidiva tardia."},
+   {"id": "m12", "tipo": "disc", "tema": "Angina de Ludwig e infecções graves", "enunciado": "Projeção de caso: homem de 40 anos com aumento de volume submandibular bilateral, elevação do assoalho bucal e da língua, disfagia, sialorreia e voz abafada há dois dias, com dor no 37.\na) Qual o diagnóstico?\nb) Liste as prioridades da conduta, em ordem.",
+    "pontos": ["Angina de Ludwig", "1º: avaliar e garantir a via aérea (intubação por fibroscopia ou via aérea cirúrgica, se necessário)", "Internação e antibiótico endovenoso empírico de amplo espectro, cobrindo anaeróbios", "Tomografia de pescoço com contraste para mapear os espaços", "Drenagem cirúrgica ampla e remoção da causa (exodontia do 37)", "Hidratação, controle glicêmico e monitoramento"],
+    "resposta": "a) Angina de Ludwig: celulite bilateral dos espaços submandibular, sublingual e submentoniano, de origem no 37. b) Primeiro, a via aérea: avaliar e garanti-la, com intubação por fibroscopia ou via aérea cirúrgica se necessário. Depois, internação com antibiótico endovenoso empírico de amplo espectro cobrindo anaeróbios, tomografia de pescoço com contraste, drenagem cirúrgica ampla dos espaços com remoção da causa (exodontia do 37) e suporte clínico, com hidratação, controle glicêmico e monitoramento."}
+  ]
+ },
+ {
+  "id": "sim-unesp", "tipo": "simulado", "inst": "unesp", "cad": "residencia", "materia": "CTBMF",
+  "titulo": "Simulado UNESP (FOAr)", "sub": "12 testes de múltipla escolha, como a prova teste, e 3 dissertativas, como a prova escrita.", "tempoMin": 120, "eixo": "Simulado",
+  "slides": [{"t": "intro", "titulo": "Simulado UNESP (FOAr)", "sub": "Na prova real, é preciso acertar 60% dos testes para ter a escrita corrigida. A escrita vale metade da nota final.", "itens": ["Questões 1 a 12: testes. Meta: pelo menos 8 acertos (60% seriam 7,2).", "Questões 13 a 15: dissertativas. Escreva à mão em papel, com tempo, e depois digite os pontos principais aqui.", "Na correção, a FOAr avalia lógica do raciocínio, linguagem, quantidade e qualidade das informações."]}],
+  "quiz": [
+   {"id": "p1", "tema": "Fraturas do terço médio", "enunciado": "A disjunção craniofacial (Le Fort III) envolve:", "alternativas": [
+     {"letra": "A", "texto": "A sutura palatina mediana."},
+     {"letra": "B", "texto": "As suturas frontozigomática e frontonasal e o arco zigomático, separando o terço médio da base do crânio."},
+     {"letra": "C", "texto": "Apenas os ossos nasais."},
+     {"letra": "D", "texto": "O rebordo alveolar acima dos ápices."},
+     {"letra": "E", "texto": "A sínfise e os côndilos."}], "correta": "B",
+    "comentario": "Na Le Fort III todo o terço médio se solta do crânio: face alongada e achatada, mobilidade de toda a face média e risco de fístula liquórica."},
+   {"id": "p2", "tema": "Fraturas do terço médio", "enunciado": "Após fratura Le Fort II, o paciente tem secreção nasal clara que aumenta ao inclinar a cabeça para a frente e forma um duplo halo no lençol. Isso sugere:", "alternativas": [
+     {"letra": "A", "texto": "Sinusite aguda."}, {"letra": "B", "texto": "Fístula liquórica (rinoliquorreia)."}, {"letra": "C", "texto": "Rinite alérgica."}, {"letra": "D", "texto": "Epistaxe posterior."}, {"letra": "E", "texto": "Lesão do ducto lacrimal."}], "correta": "B",
+    "comentario": "O sinal do duplo halo sugere líquor misturado a sangue. A confirmação é feita pela dosagem de beta-2-transferrina, e o caso exige avaliação da neurocirurgia."},
+   {"id": "p3", "tema": "Anestesia local", "enunciado": "O anestésico local disponível em tubetes na maior concentração, de 4%, é a:", "alternativas": [
+     {"letra": "A", "texto": "Lidocaína."}, {"letra": "B", "texto": "Articaína."}, {"letra": "C", "texto": "Mepivacaína."}, {"letra": "D", "texto": "Bupivacaína."}, {"letra": "E", "texto": "Prilocaína."}], "correta": "B",
+    "comentario": "Articaína a 4% (72 mg por tubete), lidocaína a 2%, mepivacaína a 2% ou 3%, prilocaína a 3% e bupivacaína a 0,5%."},
+   {"id": "p4", "tema": "Anestesia local", "enunciado": "Para pacientes com doença cardiovascular controlada, a dose máxima de epinefrina recomendada por consulta (Malamed) é de cerca de:", "alternativas": [
+     {"letra": "A", "texto": "0,004 mg."}, {"letra": "B", "texto": "0,04 mg."}, {"letra": "C", "texto": "0,4 mg."}, {"letra": "D", "texto": "2 mg."}, {"letra": "E", "texto": "Não há limite."}], "correta": "B",
+    "comentario": "0,04 mg equivalem a pouco mais de dois tubetes de 1,8 mL com epinefrina 1:100.000 (cada um tem 0,018 mg). Em adulto saudável, o limite é de 0,2 mg."},
+   {"id": "p5", "tema": "Avaliação pré-operatória", "enunciado": "Paciente assintomático chega com pressão arterial de 185/115 mmHg, confirmada em nova aferição, para exodontia eletiva. A conduta é:", "alternativas": [
+     {"letra": "A", "texto": "Operar usando anestésico sem vasoconstritor."},
+     {"letra": "B", "texto": "Adiar o procedimento eletivo e encaminhar para avaliação médica."},
+     {"letra": "C", "texto": "Dar captopril sublingual e operar em seguida."},
+     {"letra": "D", "texto": "Operar sob sedação com óxido nitroso."},
+     {"letra": "E", "texto": "Operar e medir a pressão depois."}], "correta": "B",
+    "comentario": "A partir de 180/110 mmHg, o tratamento eletivo é adiado. Baixar a pressão rapidamente com medicação sublingual não é recomendado."},
+   {"id": "p6", "tema": "Avaliação pré-operatória", "enunciado": "Paciente com diabetes tipo 2 controlado com metformina, sem complicações, é classificado como ASA:", "alternativas": [
+     {"letra": "A", "texto": "I."}, {"letra": "B", "texto": "II."}, {"letra": "C", "texto": "III."}, {"letra": "D", "texto": "IV."}, {"letra": "E", "texto": "V."}], "correta": "B",
+    "comentario": "ASA II é doença sistêmica leve e controlada, sem limitação funcional. Diabetes mal controlado ou com complicações passa para ASA III."},
+   {"id": "p7", "tema": "Emergências médicas", "enunciado": "A emergência médica mais comum no consultório odontológico é:", "alternativas": [
+     {"letra": "A", "texto": "Infarto agudo do miocárdio."}, {"letra": "B", "texto": "Síncope vasovagal."}, {"letra": "C", "texto": "Anafilaxia."}, {"letra": "D", "texto": "Crise convulsiva."}, {"letra": "E", "texto": "Hipoglicemia."}], "correta": "B",
+    "comentario": "A síncope vasovagal, ligada a medo e dor, é a mais frequente. A conduta é posição supina com as pernas elevadas, afrouxar roupas e oxigênio."},
+   {"id": "p8", "tema": "Fraturas de mandíbula", "enunciado": "Criança de 7 anos com fratura de côndilo e oclusão preservada. A conduta mais indicada é:", "alternativas": [
+     {"letra": "A", "texto": "Redução aberta e fixação com miniplacas."},
+     {"letra": "B", "texto": "Tratamento conservador ou funcional, com dieta, fisioterapia e acompanhamento."},
+     {"letra": "C", "texto": "Bloqueio maxilomandibular rígido por oito semanas."},
+     {"letra": "D", "texto": "Condilectomia."},
+     {"letra": "E", "texto": "Alta sem retorno."}], "correta": "B",
+    "comentario": "O côndilo em crescimento remodela bem. Imobilização longa aumenta o risco de anquilose, e o acompanhamento detecta alterações de crescimento."},
+   {"id": "p9", "tema": "Tumores odontogênicos", "enunciado": "Lesão radiolúcida com calcificações em flocos, envolvendo canino superior incluso em adolescente de 16 anos do sexo feminino, sugere:", "alternativas": [
+     {"letra": "A", "texto": "Ameloblastoma."}, {"letra": "B", "texto": "Tumor odontogênico adenomatoide."}, {"letra": "C", "texto": "Cisto radicular."}, {"letra": "D", "texto": "Mixoma."}, {"letra": "E", "texto": "Osteossarcoma."}], "correta": "B",
+    "comentario": "Maxila anterior, mulher jovem, canino incluso e calcificações: perfil típico do tumor odontogênico adenomatoide, tratado por enucleação, com recidiva rara."},
+   {"id": "p10", "tema": "Glândulas salivares", "enunciado": "A glândula salivar mais acometida por sialolitíase é a:", "alternativas": [
+     {"letra": "A", "texto": "Parótida."}, {"letra": "B", "texto": "Submandibular."}, {"letra": "C", "texto": "Sublingual."}, {"letra": "D", "texto": "Glândula salivar menor do palato."}, {"letra": "E", "texto": "Glândula de von Ebner."}], "correta": "B",
+    "comentario": "Saliva mais viscosa e rica em mucina e ducto longo, com trajeto ascendente, favorecem a formação de cálculos na submandibular."},
+   {"id": "p11", "tema": "Seio maxilar", "enunciado": "Comunicação buco-sinusal de cerca de 8 mm identificada durante a exodontia. A conduta é:", "alternativas": [
+     {"letra": "A", "texto": "Apenas orientar o paciente."},
+     {"letra": "B", "texto": "Fechamento imediato com retalho (vestibular de avanço, de bola de Bichat ou palatino) e orientações."},
+     {"letra": "C", "texto": "Deixar aberta para drenar."},
+     {"letra": "D", "texto": "Curetar o seio maxilar."},
+     {"letra": "E", "texto": "Antibiótico, sem fechamento."}], "correta": "B",
+    "comentario": "Comunicações grandes não fecham sozinhas e evoluem para fístula. Fecham-se com retalho no mesmo ato, com descongestionante e cuidados nasais."},
+   {"id": "p12", "tema": "Implantodontia e enxertos", "enunciado": "Sítio doador intraoral de enxerto ósseo em bloco acessado pela linha oblíqua externa:", "alternativas": [
+     {"letra": "A", "texto": "Sínfise mentual."}, {"letra": "B", "texto": "Ramo mandibular."}, {"letra": "C", "texto": "Palato."}, {"letra": "D", "texto": "Túber da maxila."}, {"letra": "E", "texto": "Processo coronoide."}], "correta": "B",
+    "comentario": "O ramo fornece bloco cortical com menos queixas pós-operatórias que a sínfise. O cuidado principal é o canal mandibular."},
+   {"id": "p13", "tipo": "disc", "tema": "Dentes inclusos", "enunciado": "Disserte sobre a remoção de terceiros molares inferiores inclusos: indicações, classificações, avaliação por imagem e complicações.",
+    "pontos": ["Indicações: pericoronarite de repetição, cárie ou reabsorção do segundo molar, cistos ou tumores, motivo ortodôntico ou ortognático, dor", "Classificações de Winter (angulação) e de Pell e Gregory (classe e posição)", "Sinais de proximidade com o canal na panorâmica (escurecimento da raiz, interrupção da linha branca do canal, desvio do canal)", "Tomografia quando há sinais de proximidade", "Complicações: parestesia do alveolar inferior ou do lingual, alveolite, hemorragia, trismo, infecção, fratura da mandíbula, lesão do segundo molar", "Coronectomia como alternativa quando o risco ao nervo é alto"],
+    "resposta": "As principais indicações são pericoronarite de repetição, cárie ou reabsorção do segundo molar, cistos ou tumores associados, motivos ortodônticos ou ortognáticos e dor. O planejamento usa as classificações de Winter (mesioangular, vertical, distoangular, horizontal) e de Pell e Gregory (classe I a III, pela relação com o ramo; posição A a C, pela profundidade). Na panorâmica, sinais como escurecimento da raiz, interrupção da linha branca do canal e desvio do canal indicam proximidade com o nervo e pedem tomografia. As complicações incluem parestesia do nervo alveolar inferior ou do lingual, alveolite, hemorragia, trismo, infecção, fratura da mandíbula e lesão do segundo molar; quando o risco ao nervo é alto, a coronectomia é uma alternativa."},
+   {"id": "p14", "tipo": "disc", "tema": "Fraturas do terço médio", "enunciado": "Disserte sobre as fraturas do complexo zigomático: diagnóstico clínico e por imagem, indicações de tratamento e princípios de redução e fixação.",
+    "pontos": ["Sinais: aplainamento malar, degrau no rebordo infraorbitário, equimose periorbitária e hemorragia subconjuntival", "Parestesia infraorbitária, diplopia, enoftalmia e trismo", "Tomografia computadorizada (cortes axiais e coronais) como exame de escolha", "Indicação: deslocamento com deformidade ou alteração funcional (diplopia, trismo, encarceramento); sem deslocamento, conservador", "Redução: acesso de Gillies (arco), acesso intraoral ou gancho", "Fixação em um a três pontos: frontozigomática, rebordo infraorbitário, pilar zigomaticomaxilar", "Avaliar e reconstruir o assoalho da órbita quando necessário"],
+    "resposta": "Clinicamente, há aplainamento malar, degrau no rebordo infraorbitário, equimose periorbitária, hemorragia subconjuntival, parestesia infraorbitária e, conforme o caso, diplopia, enoftalmia e trismo. A tomografia computadorizada, em cortes axiais e coronais, é o exame de escolha. O tratamento é indicado quando há deslocamento com deformidade ou alteração funcional; fraturas sem deslocamento são acompanhadas. A redução pode ser feita pelo acesso de Gillies (no arco), por acesso intraoral ou com gancho, e a fixação com miniplacas em um a três pontos (sutura frontozigomática, rebordo infraorbitário e pilar zigomaticomaxilar), sempre avaliando o assoalho da órbita e reconstruindo-o se necessário."},
+   {"id": "p15", "tipo": "disc", "tema": "Emergências médicas", "enunciado": "Disserte sobre o manejo da anafilaxia no consultório odontológico.",
+    "pontos": ["Reconhecer: urticária, angioedema, broncoespasmo, hipotensão", "Interromper o agente e chamar ajuda (SAMU 192)", "Adrenalina intramuscular 0,3 a 0,5 mg (1 mg/mL) na coxa, repetível a cada 5 a 15 minutos", "Posicionar o paciente, oxigênio e manter a via aérea", "Suporte básico de vida se houver parada", "Anti-histamínico e corticoide só como complemento", "Encaminhar e observar pelo risco de reação bifásica"],
+    "resposta": "O diagnóstico é clínico: urticária, angioedema, broncoespasmo e hipotensão após exposição a um alérgeno. Interrompe-se o agente, chama-se ajuda (SAMU, 192) e aplica-se adrenalina intramuscular, 0,3 a 0,5 mg da solução de 1 mg/mL, na face anterolateral da coxa, repetindo a cada 5 a 15 minutos se necessário. O paciente é posicionado (deitado com pernas elevadas, ou sentado se houver dificuldade respiratória), recebe oxigênio e tem a via aérea mantida; havendo parada, inicia-se o suporte básico de vida. Anti-histamínico e corticoide são complementares e não substituem a adrenalina. O paciente deve ser encaminhado e observado, pelo risco de reação bifásica."}
+  ]
+ }
+]

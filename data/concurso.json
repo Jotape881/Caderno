@@ -1,0 +1,182 @@
+{
+ "alvo": "Cirurgião-dentista. Trilha base, a ajustar quando você escolher o edital.",
+ "trilhaNota": "Estes são os blocos que mais aparecem em concursos para cirurgião-dentista. O edital é quem manda: quando escolher o concurso, a trilha é refeita com as matérias e o peso de cada uma.",
+ "eixos": [
+  {
+   "id": "sus",
+   "nome": "SUS e legislação",
+   "temas": [
+    {
+     "id": "cf",
+     "nome": "Constituição Federal, arts. 196 a 200",
+     "det": "Saúde como direito de todos e dever do Estado; diretrizes e competências do SUS."
+    },
+    {
+     "id": "l8080",
+     "nome": "Lei 8.080/1990",
+     "det": "Princípios, organização, competências e financiamento do SUS."
+    },
+    {
+     "id": "l8142",
+     "nome": "Lei 8.142/1990",
+     "det": "Participação da comunidade: conselhos e conferências de saúde."
+    },
+    {
+     "id": "d7508",
+     "nome": "Decreto 7.508/2011",
+     "det": "Regiões de saúde, redes de atenção e contrato organizativo."
+    },
+    {
+     "id": "pnab",
+     "nome": "Política Nacional de Atenção Básica",
+     "det": "Estratégia Saúde da Família e o lugar da equipe de saúde bucal."
+    },
+    {
+     "id": "pnsb",
+     "nome": "Política Nacional de Saúde Bucal",
+     "det": "Brasil Sorridente e a Lei 14.572/2023, que incluiu a saúde bucal na Lei 8.080."
+    }
+   ],
+   "curto": "SUS",
+   "icone": "scale"
+  },
+  {
+   "id": "coletiva",
+   "nome": "Saúde bucal coletiva",
+   "temas": [
+    {
+     "id": "indices",
+     "nome": "Epidemiologia e índices",
+     "det": "CPO-D, ceo-d, índice periodontal comunitário e índice de Dean."
+    },
+    {
+     "id": "sbbrasil",
+     "nome": "Levantamentos SB Brasil",
+     "det": "O que os levantamentos nacionais de saúde bucal mostram."
+    },
+    {
+     "id": "fluor",
+     "nome": "Fluoretos",
+     "det": "Fluoretação das águas, dentifrícios, flúor tópico e fluorose."
+    },
+    {
+     "id": "promocao",
+     "nome": "Promoção e educação em saúde",
+     "det": "Ações coletivas, escovação supervisionada e grupos prioritários."
+    },
+    {
+     "id": "processo",
+     "nome": "Processo de trabalho na ESF",
+     "det": "Território, acolhimento, visita domiciliar, papel do ASB e do TSB."
+    }
+   ],
+   "curto": "Col.",
+   "icone": "users"
+  },
+  {
+   "id": "especificos",
+   "nome": "Conhecimentos específicos",
+   "temas": [
+    {
+     "id": "cario",
+     "nome": "Cariologia e dentística",
+     "det": "Etiologia da cárie, risco, materiais restauradores."
+    },
+    {
+     "id": "perio",
+     "nome": "Periodontia",
+     "det": "Classificação das doenças periodontais, diagnóstico e tratamento básico."
+    },
+    {
+     "id": "endo",
+     "nome": "Endodontia",
+     "det": "Diagnóstico pulpar e periapical, urgências e tratamento."
+    },
+    {
+     "id": "cirurgia",
+     "nome": "Cirurgia e anestesia",
+     "det": "Exodontia, anestesia local e complicações.",
+     "link": {
+      "view": "residencia",
+      "rotulo": "Trilha da Residência"
+     }
+    },
+    {
+     "id": "estomato",
+     "nome": "Estomatologia e câncer bucal",
+     "det": "Lesões potencialmente malignas, diagnóstico precoce e biópsia."
+    },
+    {
+     "id": "odontoped",
+     "nome": "Odontopediatria",
+     "det": "Manejo, cárie na infância, traumatismo e maloclusão.",
+     "link": {
+      "view": "resumos",
+      "materia": "Odontopediatria",
+      "rotulo": "Resumos da faculdade"
+     }
+    },
+    {
+     "id": "pcd",
+     "nome": "Pacientes com necessidades especiais",
+     "det": "Condições sistêmicas, deficiências e adaptações do atendimento.",
+     "link": {
+      "view": "resumos",
+      "materia": "PCD",
+      "rotulo": "Resumos da faculdade"
+     }
+    },
+    {
+     "id": "farmaco-c",
+     "nome": "Farmacologia e emergências",
+     "det": "Prescrição, interações e emergências no consultório."
+    },
+    {
+     "id": "bioseg",
+     "nome": "Biossegurança",
+     "det": "Controle de infecção, esterilização e descarte de resíduos."
+    },
+    {
+     "id": "radio",
+     "nome": "Radiologia",
+     "det": "Técnicas, interpretação e proteção radiológica."
+    },
+    {
+     "id": "protese",
+     "nome": "Prótese",
+     "det": "Prótese total e parcial removível, princípios de planejamento."
+    },
+    {
+     "id": "etica",
+     "nome": "Ética e legislação odontológica",
+     "det": "Código de Ética Odontológica, prontuário e sigilo."
+    }
+   ],
+   "curto": "Clín.",
+   "icone": "dent"
+  },
+  {
+   "id": "gerais",
+   "nome": "Conhecimentos gerais (conforme o edital)",
+   "temas": [
+    {
+     "id": "port",
+     "nome": "Língua portuguesa",
+     "det": "Interpretação de texto, gramática e redação oficial."
+    },
+    {
+     "id": "rlm",
+     "nome": "Raciocínio lógico",
+     "det": "Só se o edital cobrar."
+    },
+    {
+     "id": "info",
+     "nome": "Informática",
+     "det": "Só se o edital cobrar."
+    }
+   ],
+   "curto": "Ger.",
+   "icone": "book"
+  }
+ ]
+}

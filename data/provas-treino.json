@@ -1,0 +1,5801 @@
+[
+{
+"id": "pt-ufmg",
+"tipo": "prova",
+"inst": "ufmg",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino do Enare · Odontologia",
+"sub": "100 questões no formato do Enare: 20 de competências gerais (SUS) e 80 de Odontologia.",
+"fase": "Etapa única",
+"tempoMin": 300,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino do Enare · Odontologia",
+"sub": "100 questões no formato do Enare: 20 de competências gerais (SUS) e 80 de Odontologia.",
+"itens": [
+"Questões 1 a 20: SUS, políticas públicas e segurança do paciente. Questões 21 a 100: toda a odontologia.",
+"Tempo: 5 horas, como no Enare. Treine também o preenchimento do cartão: marque e siga em frente.",
+"Nenhum gabarito aparece antes de você entregar: é como no dia da prova.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador.",
+"Ao entregar, você vê a nota, o gabarito comentado de cada questão, e os erros vão para Meus erros."
+]
+}
+],
+"quiz": [
+{
+"id": "q1",
+"tema": "SUS: princípios e diretrizes",
+"enunciado": "De acordo com a Lei nº 8.080/1990, entre os itens abaixo, aquele que corresponde a uma diretriz organizativa do SUS, e não a um princípio doutrinário, é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "integralidade de assistência, entendida como conjunto articulado de ações preventivas e curativas."
+},
+{
+"letra": "B",
+"texto": "preservação da autonomia das pessoas na defesa de sua integridade física e moral."
+},
+{
+"letra": "C",
+"texto": "universalidade de acesso aos serviços de saúde em todos os níveis de assistência."
+},
+{
+"letra": "D",
+"texto": "descentralização político-administrativa, com direção única em cada esfera de governo."
+},
+{
+"letra": "E",
+"texto": "igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie."
+}
+],
+"correta": "D",
+"comentario": "Universalidade, integralidade e equidade/igualdade são os princípios doutrinários. Descentralização com direção única, regionalização, hierarquização e participação da comunidade são diretrizes organizativas."
+},
+{
+"id": "q2",
+"tema": "SUS: controle social",
+"enunciado": "Segundo a Lei nº 8.142/1990, as Conferências de Saúde:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "substituem os Conselhos de Saúde nos municípios com menos de 20 mil habitantes."
+},
+{
+"letra": "B",
+"texto": "são convocadas exclusivamente pelo Conselho Nacional de Saúde, sem participação do Poder Executivo."
+},
+{
+"letra": "C",
+"texto": "têm composição definida apenas por gestores e prestadores de serviço."
+},
+{
+"letra": "D",
+"texto": "reúnem-se a cada quatro anos, com representação dos vários segmentos sociais, para avaliar a situação de saúde e propor diretrizes para a política de saúde."
+},
+{
+"letra": "E",
+"texto": "reúnem-se a cada dois anos e têm caráter deliberativo sobre o orçamento da saúde."
+}
+],
+"correta": "D",
+"comentario": "As conferências ocorrem a cada quatro anos, convocadas pelo Executivo ou, extraordinariamente, por ela própria ou pelo conselho. Os conselhos é que têm caráter permanente e deliberativo."
+},
+{
+"id": "q3",
+"tema": "SUS: controle social",
+"enunciado": "Na composição dos Conselhos de Saúde, conforme a legislação e as resoluções do Conselho Nacional de Saúde, a representação dos usuários deve ser:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "de um terço das vagas, igual às de trabalhadores e de gestores."
+},
+{
+"letra": "B",
+"texto": "livremente definida por cada município."
+},
+{
+"letra": "C",
+"texto": "minoritária, para garantir a participação técnica dos gestores."
+},
+{
+"letra": "D",
+"texto": "de 25% das vagas, igual à dos trabalhadores de saúde."
+},
+{
+"letra": "E",
+"texto": "paritária em relação ao conjunto dos demais segmentos, ou seja, 50% das vagas."
+}
+],
+"correta": "E",
+"comentario": "Usuários ocupam 50% das vagas; os outros 50% se dividem entre trabalhadores de saúde (25%) e gestores e prestadores (25%)."
+},
+{
+"id": "q4",
+"tema": "SUS: Decreto 7.508/2011",
+"enunciado": "Pelo Decreto nº 7.508/2011, para ser instituída, uma Região de Saúde deve conter, no mínimo, ações e serviços de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "atenção primária; urgência e emergência; atenção psicossocial; atenção ambulatorial especializada e hospitalar; e vigilância em saúde."
+},
+{
+"letra": "B",
+"texto": "urgência e emergência e atenção domiciliar apenas."
+},
+{
+"letra": "C",
+"texto": "atenção primária e atenção hospitalar de alta complexidade apenas."
+},
+{
+"letra": "D",
+"texto": "atenção primária, saúde bucal especializada e transplantes."
+},
+{
+"letra": "E",
+"texto": "vigilância sanitária e assistência farmacêutica apenas."
+}
+],
+"correta": "A",
+"comentario": "O decreto lista exatamente esses cinco grupos de ações e serviços como conteúdo mínimo de uma Região de Saúde."
+},
+{
+"id": "q5",
+"tema": "SUS: Decreto 7.508/2011",
+"enunciado": "Ainda segundo o Decreto nº 7.508/2011, são Portas de Entrada às ações e serviços de saúde nas Redes de Atenção à Saúde os serviços:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "privados conveniados ao SUS, por meio de regulação."
+},
+{
+"letra": "B",
+"texto": "exclusivamente de atenção primária."
+},
+{
+"letra": "C",
+"texto": "de atenção ambulatorial especializada e de reabilitação."
+},
+{
+"letra": "D",
+"texto": "de atenção primária, de atenção de urgência e emergência, de atenção psicossocial e os especiais de acesso aberto."
+},
+{
+"letra": "E",
+"texto": "de atenção hospitalar eletiva e de diagnóstico por imagem."
+}
+],
+"correta": "D",
+"comentario": "As portas de entrada são atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto."
+},
+{
+"id": "q6",
+"tema": "SUS: Decreto 7.508/2011",
+"enunciado": "O acordo de colaboração firmado entre entes federativos para organizar e integrar as ações e serviços de saúde na rede regionalizada e hierarquizada, com definição de responsabilidades, indicadores, metas e recursos, denomina-se:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Comissão Intergestores Regional."
+},
+{
+"letra": "B",
+"texto": "Plano Diretor de Regionalização."
+},
+{
+"letra": "C",
+"texto": "Relação Nacional de Ações e Serviços de Saúde (RENASES)."
+},
+{
+"letra": "D",
+"texto": "Contrato Organizativo da Ação Pública da Saúde (COAP)."
+},
+{
+"letra": "E",
+"texto": "Programação Pactuada e Integrada."
+}
+],
+"correta": "D",
+"comentario": "O COAP é o acordo previsto no Decreto 7.508 para organizar a rede de atenção entre os entes federativos."
+},
+{
+"id": "q7",
+"tema": "Atenção primária",
+"enunciado": "Na Política Nacional de Atenção Básica, a equipe de Saúde Bucal na modalidade II é composta por:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "técnico em saúde bucal e agente comunitário de saúde."
+},
+{
+"letra": "B",
+"texto": "dois cirurgiões-dentistas e um técnico em prótese dentária."
+},
+{
+"letra": "C",
+"texto": "cirurgião-dentista, médico e enfermeiro."
+},
+{
+"letra": "D",
+"texto": "cirurgião-dentista e auxiliar em saúde bucal apenas."
+},
+{
+"letra": "E",
+"texto": "cirurgião-dentista, técnico em saúde bucal e auxiliar ou técnico em saúde bucal."
+}
+],
+"correta": "E",
+"comentario": "Modalidade I: CD + ASB ou TSB. Modalidade II: CD + TSB + ASB ou TSB."
+},
+{
+"id": "q8",
+"tema": "Atenção primária",
+"enunciado": "Entre os atributos essenciais da atenção primária descritos por Starfield, aquele que se refere ao acompanhamento do usuário pela mesma equipe ao longo do tempo, com vínculo e relação de confiança, é a:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "longitudinalidade."
+},
+{
+"letra": "B",
+"texto": "competência cultural."
+},
+{
+"letra": "C",
+"texto": "coordenação do cuidado."
+},
+{
+"letra": "D",
+"texto": "integralidade."
+},
+{
+"letra": "E",
+"texto": "orientação comunitária."
+}
+],
+"correta": "A",
+"comentario": "Longitudinalidade é a fonte regular de cuidado ao longo do tempo. Orientação familiar, comunitária e competência cultural são atributos derivados."
+},
+{
+"id": "q9",
+"tema": "Saúde bucal no SUS",
+"enunciado": "A Lei nº 14.572/2023:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "tornou obrigatória a fluoretação das águas de abastecimento público."
+},
+{
+"letra": "B",
+"texto": "regulamentou a profissão de técnico em saúde bucal."
+},
+{
+"letra": "C",
+"texto": "extinguiu o Programa Brasil Sorridente."
+},
+{
+"letra": "D",
+"texto": "criou os Centros de Especialidades Odontológicas."
+},
+{
+"letra": "E",
+"texto": "instituiu a Política Nacional de Saúde Bucal no âmbito do SUS e incluiu a saúde bucal no campo de atuação do SUS na Lei nº 8.080/1990."
+}
+],
+"correta": "E",
+"comentario": "A lei de 2023 transformou a Política Nacional de Saúde Bucal (Brasil Sorridente) em política de Estado e alterou a Lei 8.080. A fluoretação é da Lei 6.050/1974."
+},
+{
+"id": "q10",
+"tema": "Segurança do paciente",
+"enunciado": "São protocolos básicos do Programa Nacional de Segurança do Paciente, EXCETO:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "identificação do paciente."
+},
+{
+"letra": "B",
+"texto": "prática de higiene das mãos."
+},
+{
+"letra": "C",
+"texto": "prevenção de quedas e de lesões por pressão."
+},
+{
+"letra": "D",
+"texto": "auditoria financeira das contas hospitalares."
+},
+{
+"letra": "E",
+"texto": "cirurgia segura."
+}
+],
+"correta": "D",
+"comentario": "Os protocolos são identificação, comunicação efetiva, segurança na prescrição e uso de medicamentos, cirurgia segura, higiene das mãos e prevenção de quedas e lesões por pressão."
+},
+{
+"id": "q11",
+"tema": "Segurança do paciente",
+"enunciado": "Pela classificação internacional de segurança do paciente da OMS, um incidente que atingiu o paciente, mas não lhe causou dano, é chamado de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "incidente sem dano."
+},
+{
+"letra": "B",
+"texto": "near miss (quase erro)."
+},
+{
+"letra": "C",
+"texto": "evento sentinela."
+},
+{
+"letra": "D",
+"texto": "evento adverso."
+},
+{
+"letra": "E",
+"texto": "circunstância notificável."
+}
+],
+"correta": "A",
+"comentario": "Near miss não chega ao paciente; incidente sem dano chega, mas não causa dano; evento adverso causa dano."
+},
+{
+"id": "q12",
+"tema": "Segurança do paciente",
+"enunciado": "São momentos para a higiene das mãos segundo a OMS, EXCETO:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "após risco de exposição a fluidos corporais."
+},
+{
+"letra": "B",
+"texto": "após tocar superfícies próximas ao paciente."
+},
+{
+"letra": "C",
+"texto": "antes de tocar o paciente."
+},
+{
+"letra": "D",
+"texto": "antes de realizar procedimento limpo ou asséptico."
+},
+{
+"letra": "E",
+"texto": "antes de entrar no prédio da unidade de saúde."
+}
+],
+"correta": "E",
+"comentario": "Os cinco momentos são: antes de tocar o paciente, antes de procedimento asséptico, após risco de exposição a fluidos, após tocar o paciente e após tocar superfícies próximas a ele."
+},
+{
+"id": "q13",
+"tema": "Segurança do paciente",
+"enunciado": "Pela RDC nº 36/2013 da Anvisa, os serviços de saúde devem constituir:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Núcleo de Segurança do Paciente."
+},
+{
+"letra": "B",
+"texto": "Conselho Gestor Local."
+},
+{
+"letra": "C",
+"texto": "Comitê de Investimentos em Saúde."
+},
+{
+"letra": "D",
+"texto": "Ouvidoria Municipal do SUS."
+},
+{
+"letra": "E",
+"texto": "Comissão de Ética Odontológica."
+}
+],
+"correta": "A",
+"comentario": "A RDC 36/2013 institui ações de segurança do paciente e exige o Núcleo de Segurança do Paciente, responsável pelo plano de segurança e pela notificação de eventos adversos."
+},
+{
+"id": "q14",
+"tema": "Financiamento do SUS",
+"enunciado": "Segundo a Lei Complementar nº 141/2012, os municípios devem aplicar anualmente em ações e serviços públicos de saúde, no mínimo:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "10% da receita de impostos."
+},
+{
+"letra": "B",
+"texto": "12% da arrecadação de impostos e transferências."
+},
+{
+"letra": "C",
+"texto": "15% da arrecadação de impostos e transferências constitucionais."
+},
+{
+"letra": "D",
+"texto": "18% da receita corrente líquida."
+},
+{
+"letra": "E",
+"texto": "25% da receita de impostos."
+}
+],
+"correta": "C",
+"comentario": "Municípios aplicam no mínimo 15% e estados no mínimo 12%."
+},
+{
+"id": "q15",
+"tema": "Epidemiologia",
+"enunciado": "Em um levantamento feito em um único momento, 180 de 1.200 adolescentes examinados apresentavam gengivite. Esse dado expressa:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "a letalidade da doença."
+},
+{
+"letra": "B",
+"texto": "a incidência de gengivite, de 15%."
+},
+{
+"letra": "C",
+"texto": "a taxa de ataque, de 1,5%."
+},
+{
+"letra": "D",
+"texto": "a prevalência de gengivite, de 15%."
+},
+{
+"letra": "E",
+"texto": "o risco relativo de gengivite."
+}
+],
+"correta": "D",
+"comentario": "Prevalência é a proporção de casos existentes num momento (180/1.200 = 15%). Incidência exige acompanhar casos novos ao longo do tempo."
+},
+{
+"id": "q16",
+"tema": "Vigilância em saúde",
+"enunciado": "A notificação compulsória imediata de doenças, agravos e eventos de saúde pública deve ser feita em até:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "24 horas a partir do conhecimento da ocorrência."
+},
+{
+"letra": "B",
+"texto": "48 horas."
+},
+{
+"letra": "C",
+"texto": "72 horas."
+},
+{
+"letra": "D",
+"texto": "7 dias."
+},
+{
+"letra": "E",
+"texto": "30 dias."
+}
+],
+"correta": "A",
+"comentario": "Notificação imediata: até 24 horas. As semanais seguem o prazo de até sete dias."
+},
+{
+"id": "q17",
+"tema": "Redes de Atenção à Saúde",
+"enunciado": "Nas Redes de Atenção à Saúde, a atenção primária ocupa o papel de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "serviço complementar, acionado após a atenção especializada."
+},
+{
+"letra": "B",
+"texto": "centro de comunicação, ordenadora da rede e coordenadora do cuidado."
+},
+{
+"letra": "C",
+"texto": "nível de menor importância, voltado só à triagem."
+},
+{
+"letra": "D",
+"texto": "ponto de atenção subordinado ao hospital de referência."
+},
+{
+"letra": "E",
+"texto": "porta de entrada exclusiva para urgências hospitalares."
+}
+],
+"correta": "B",
+"comentario": "A Portaria 4.279/2010 coloca a APS como centro de comunicação da rede, ordenadora e coordenadora do cuidado."
+},
+{
+"id": "q18",
+"tema": "Política Nacional de Humanização",
+"enunciado": "Na Política Nacional de Humanização, o acolhimento é entendido como:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "uma etapa administrativa de agendamento de consultas."
+},
+{
+"letra": "B",
+"texto": "a atividade exclusiva do recepcionista."
+},
+{
+"letra": "C",
+"texto": "o atendimento por ordem de chegada."
+},
+{
+"letra": "D",
+"texto": "um espaço físico na entrada da unidade onde se faz a triagem."
+},
+{
+"letra": "E",
+"texto": "uma postura ética de escuta qualificada e responsabilização pelo usuário, que pode incluir a avaliação e classificação de risco."
+}
+],
+"correta": "E",
+"comentario": "Acolhimento não é local nem triagem: é postura e prática de escuta, vínculo e resolução, presente em todos os momentos do cuidado."
+},
+{
+"id": "q19",
+"tema": "Promoção e prevenção",
+"enunciado": "Evitar intervenções desnecessárias, proteger o paciente do excesso de medicalização e de procedimentos com mais risco que benefício corresponde à prevenção:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "primordial."
+},
+{
+"letra": "B",
+"texto": "primária."
+},
+{
+"letra": "C",
+"texto": "secundária."
+},
+{
+"letra": "D",
+"texto": "terciária."
+},
+{
+"letra": "E",
+"texto": "quaternária."
+}
+],
+"correta": "E",
+"comentario": "A prevenção quaternária, proposta por Jamoulle, protege contra a iatrogenia e o excesso de intervenção."
+},
+{
+"id": "q20",
+"tema": "Ética odontológica",
+"enunciado": "De acordo com o Código de Ética Odontológica, constitui infração ética:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "deixar de esclarecer adequadamente os propósitos, riscos, custos e alternativas do tratamento."
+},
+{
+"letra": "B",
+"texto": "revelar fato sigiloso por dever legal."
+},
+{
+"letra": "C",
+"texto": "recusar-se a atender paciente que não seja de urgência, encaminhando-o a outro profissional."
+},
+{
+"letra": "D",
+"texto": "participar de campanhas educativas de saúde."
+},
+{
+"letra": "E",
+"texto": "manter prontuário atualizado e guardado."
+}
+],
+"correta": "A",
+"comentario": "O paciente tem direito a ser informado sobre propósitos, riscos, custos e alternativas. Revelar segredo por dever legal ou justa causa não é infração."
+},
+{
+"id": "q21",
+"tema": "Saúde bucal coletiva",
+"enunciado": "Sobre o índice CPO-D, é correto afirmar que:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "conta superfícies e não dentes."
+},
+{
+"letra": "B",
+"texto": "inclui dentes extraídos por indicação ortodôntica."
+},
+{
+"letra": "C",
+"texto": "soma, por indivíduo, os dentes permanentes cariados, perdidos por cárie e obturados."
+},
+{
+"letra": "D",
+"texto": "mede a gravidade da doença periodontal."
+},
+{
+"letra": "E",
+"texto": "é usado para a dentição decídua e inclui dentes esfoliados."
+}
+],
+"correta": "C",
+"comentario": "CPO-D conta dentes permanentes cariados, perdidos e obturados. Para dentes decíduos usa-se o ceo-d; para superfícies, o CPO-S."
+},
+{
+"id": "q22",
+"tema": "Saúde bucal coletiva",
+"enunciado": "No levantamento SB Brasil 2010, o CPO-D médio aos 12 anos foi de aproximadamente 2,1. Pela classificação da OMS, esse valor corresponde a prevalência de cárie:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "muito baixa."
+},
+{
+"letra": "B",
+"texto": "baixa."
+},
+{
+"letra": "C",
+"texto": "moderada."
+},
+{
+"letra": "D",
+"texto": "alta."
+},
+{
+"letra": "E",
+"texto": "muito alta."
+}
+],
+"correta": "B",
+"comentario": "OMS: muito baixa até 1,1; baixa de 1,2 a 2,6; moderada de 2,7 a 4,4; alta de 4,5 a 6,5; muito alta acima de 6,6."
+},
+{
+"id": "q23",
+"tema": "Saúde bucal coletiva",
+"enunciado": "Sobre os Centros de Especialidades Odontológicas (CEO), é correto afirmar que:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ortodontia e implantodontia fazem parte das especialidades mínimas obrigatórias."
+},
+{
+"letra": "B",
+"texto": "devem oferecer, no mínimo, diagnóstico bucal com ênfase no câncer de boca, periodontia especializada, cirurgia oral menor, endodontia e atendimento a pacientes com necessidades especiais."
+},
+{
+"letra": "C",
+"texto": "funcionam como porta de entrada, sem necessidade de referência da atenção básica."
+},
+{
+"letra": "D",
+"texto": "substituem os laboratórios regionais de prótese dentária."
+},
+{
+"letra": "E",
+"texto": "o CEO tipo I tem no mínimo 7 cadeiras odontológicas."
+}
+],
+"correta": "B",
+"comentario": "Tipo I tem 3 cadeiras, tipo II de 4 a 6 e tipo III 7 ou mais. O acesso é referenciado pela atenção básica."
+},
+{
+"id": "q24",
+"tema": "Saúde bucal coletiva",
+"enunciado": "A fluoretação das águas de abastecimento público no Brasil:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "usa concentração fixa de 1,5 mg/L em todo o país."
+},
+{
+"letra": "B",
+"texto": "é facultativa e depende de decisão de cada consumidor."
+},
+{
+"letra": "C",
+"texto": "foi substituída pelo uso de dentifrício fluoretado."
+},
+{
+"letra": "D",
+"texto": "é obrigatória onde há estação de tratamento de água, conforme a Lei nº 6.050/1974."
+},
+{
+"letra": "E",
+"texto": "é contraindicada em regiões de clima quente."
+}
+],
+"correta": "D",
+"comentario": "A Lei 6.050/1974 obriga a fluoretação onde há ETA. A concentração ideal varia com a temperatura média local, em torno de 0,6 a 0,8 mg/L."
+},
+{
+"id": "q25",
+"tema": "Saúde bucal coletiva",
+"enunciado": "Um adolescente apresenta manchas brancas opacas em forma de linhas finas, cobrindo menos de 25% da superfície vestibular dos dentes, sem perda de estrutura. Pelo índice de Dean, a fluorose é classificada como:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "moderada."
+},
+{
+"letra": "B",
+"texto": "severa."
+},
+{
+"letra": "C",
+"texto": "normal."
+},
+{
+"letra": "D",
+"texto": "questionável."
+},
+{
+"letra": "E",
+"texto": "muito leve."
+}
+],
+"correta": "E",
+"comentario": "Muito leve: áreas opacas pequenas, cobrindo menos de 25% da superfície. Leve vai até 50%; moderada atinge toda a superfície com desgaste e manchas marrons."
+},
+{
+"id": "q26",
+"tema": "Saúde bucal coletiva",
+"enunciado": "Na concentração de flúor dos produtos de uso odontológico, o verniz de fluoreto de sódio a 5% contém aproximadamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "1.100 ppm de flúor."
+},
+{
+"letra": "B",
+"texto": "5.000 ppm de flúor."
+},
+{
+"letra": "C",
+"texto": "9.000 ppm de flúor."
+},
+{
+"letra": "D",
+"texto": "12.300 ppm de flúor."
+},
+{
+"letra": "E",
+"texto": "22.600 ppm de flúor."
+}
+],
+"correta": "E",
+"comentario": "Verniz de NaF 5%: 22.600 ppm. Gel de flúor fosfato acidulado 1,23%: 12.300 ppm. Dentifrícios convencionais: 1.000 a 1.500 ppm."
+},
+{
+"id": "q27",
+"tema": "Saúde bucal coletiva",
+"enunciado": "Na organização da demanda em saúde bucal na atenção básica, a avaliação de risco de cárie e de necessidades permite:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "restringir o atendimento a crianças em idade escolar."
+},
+{
+"letra": "B",
+"texto": "atender apenas por ordem de chegada."
+},
+{
+"letra": "C",
+"texto": "priorizar o acesso de quem tem maior risco e necessidade, como estratégia de equidade."
+},
+{
+"letra": "D",
+"texto": "encaminhar todos os casos ao CEO."
+},
+{
+"letra": "E",
+"texto": "eliminar as ações coletivas de educação em saúde."
+}
+],
+"correta": "C",
+"comentario": "Classificar risco é aplicação do princípio da equidade: dar mais a quem precisa mais."
+},
+{
+"id": "q28",
+"tema": "Saúde bucal coletiva",
+"enunciado": "O Laboratório Regional de Prótese Dentária (LRPD), na Política Nacional de Saúde Bucal, tem a função de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "esterilizar instrumentais das unidades básicas."
+},
+{
+"letra": "B",
+"texto": "produzir próteses totais, parciais removíveis e, conforme a habilitação, outras próteses para usuários do SUS."
+},
+{
+"letra": "C",
+"texto": "realizar exames anatomopatológicos de biópsias bucais."
+},
+{
+"letra": "D",
+"texto": "fabricar implantes osseointegráveis."
+},
+{
+"letra": "E",
+"texto": "distribuir kits de higiene bucal."
+}
+],
+"correta": "B",
+"comentario": "O LRPD amplia a oferta de reabilitação protética no SUS."
+},
+{
+"id": "q29",
+"tema": "Biossegurança",
+"enunciado": "Pela classificação de Spaulding, um espelho clínico, que entra em contato com mucosa íntegra, é artigo:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "crítico, podendo ser apenas desinfetado."
+},
+{
+"letra": "B",
+"texto": "não crítico, exigindo apenas limpeza."
+},
+{
+"letra": "C",
+"texto": "não crítico, exigindo desinfecção de baixo nível."
+},
+{
+"letra": "D",
+"texto": "semicrítico, exigindo esterilização ou, no mínimo, desinfecção de alto nível."
+},
+{
+"letra": "E",
+"texto": "crítico, exigindo esterilização."
+}
+],
+"correta": "D",
+"comentario": "Semicrítico: contato com mucosa íntegra. Em odontologia, recomenda-se esterilizar os semicríticos termorresistentes."
+},
+{
+"id": "q30",
+"tema": "Biossegurança",
+"enunciado": "O indicador biológico adequado para monitorar a esterilização em autoclave a vapor contém esporos de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "Geobacillus stearothermophilus."
+},
+{
+"letra": "B",
+"texto": "Bacillus atrophaeus."
+},
+{
+"letra": "C",
+"texto": "Escherichia coli."
+},
+{
+"letra": "D",
+"texto": "Staphylococcus aureus."
+},
+{
+"letra": "E",
+"texto": "Clostridium tetani."
+}
+],
+"correta": "A",
+"comentario": "Geobacillus stearothermophilus para vapor; Bacillus atrophaeus para calor seco e óxido de etileno."
+},
+{
+"id": "q31",
+"tema": "Biossegurança",
+"enunciado": "Pela RDC nº 222/2018, os resíduos de amálgama e os fixadores e reveladores radiográficos pertencem ao grupo:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "B, resíduos químicos."
+},
+{
+"letra": "B",
+"texto": "C, rejeitos radioativos."
+},
+{
+"letra": "C",
+"texto": "E, perfurocortantes."
+},
+{
+"letra": "D",
+"texto": "D, resíduos comuns."
+},
+{
+"letra": "E",
+"texto": "A, resíduos infectantes."
+}
+],
+"correta": "A",
+"comentario": "Grupo B são os químicos, incluindo mercúrio do amálgama e líquidos de processamento radiográfico."
+},
+{
+"id": "q32",
+"tema": "Biossegurança",
+"enunciado": "Após acidente com agulha contaminada com sangue de paciente com sorologia desconhecida, a profilaxia pós-exposição ao HIV, quando indicada, deve ser iniciada:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "apenas se o profissional não for vacinado contra hepatite B."
+},
+{
+"letra": "B",
+"texto": "só após o resultado da sorologia do paciente-fonte, que leva até 30 dias."
+},
+{
+"letra": "C",
+"texto": "idealmente nas primeiras 2 horas, com limite de 72 horas."
+},
+{
+"letra": "D",
+"texto": "em até 7 dias."
+},
+{
+"letra": "E",
+"texto": "após 6 meses, se a sorologia do profissional ficar positiva."
+}
+],
+"correta": "C",
+"comentario": "A PEP deve começar o quanto antes, idealmente em até 2 horas, e não é indicada após 72 horas."
+},
+{
+"id": "q33",
+"tema": "Biossegurança",
+"enunciado": "Após o acidente perfurocortante, a primeira conduta local recomendada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "espremer o local para extravasar sangue."
+},
+{
+"letra": "B",
+"texto": "lavar abundantemente com água e sabão."
+},
+{
+"letra": "C",
+"texto": "aplicar hipoclorito de sódio sobre o ferimento."
+},
+{
+"letra": "D",
+"texto": "aplicar éter ou álcool iodado em gaze oclusiva."
+},
+{
+"letra": "E",
+"texto": "fazer incisão para drenagem."
+}
+],
+"correta": "B",
+"comentario": "Lavar com água e sabão. Espremer, usar cáusticos ou fazer incisões aumenta a área exposta."
+},
+{
+"id": "q34",
+"tema": "Biossegurança",
+"enunciado": "Sobre o processamento de artigos em autoclave, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o indicador químico externo comprova que o artigo está estéril."
+},
+{
+"letra": "B",
+"texto": "artigos úmidos podem ser armazenados normalmente."
+},
+{
+"letra": "C",
+"texto": "a limpeza prévia é dispensável, pois o vapor remove a matéria orgânica."
+},
+{
+"letra": "D",
+"texto": "a matéria orgânica residual protege os microrganismos e compromete a esterilização; por isso a limpeza é a etapa inicial obrigatória."
+},
+{
+"letra": "E",
+"texto": "as embalagens devem ser abertas logo após o ciclo, ainda úmidas."
+}
+],
+"correta": "D",
+"comentario": "Sem limpeza não há esterilização confiável. O indicador externo só mostra que o pacote passou pelo processo."
+},
+{
+"id": "q35",
+"tema": "Cariologia",
+"enunciado": "Em lesão cariosa profunda em dente permanente vital, sem sintomas de pulpite irreversível, a abordagem atualmente recomendada para evitar exposição pulpar é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "pulpectomia imediata."
+},
+{
+"letra": "B",
+"texto": "apenas aplicação de verniz fluoretado, sem restauração."
+},
+{
+"letra": "C",
+"texto": "exodontia, pela proximidade com a polpa."
+},
+{
+"letra": "D",
+"texto": "remoção total da dentina cariada até dentina dura, mesmo com exposição."
+},
+{
+"letra": "E",
+"texto": "remoção seletiva, mantendo dentina amolecida na parede pulpar e removendo totalmente a das paredes circundantes, seguida de restauração bem selada."
+}
+],
+"correta": "E",
+"comentario": "A remoção seletiva preserva a polpa; o selamento adequado paralisa a lesão."
+},
+{
+"id": "q36",
+"tema": "Dentística",
+"enunciado": "O cimento de ionômero de vidro tem como características:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "adesão micromecânica exclusiva, sem liberação de flúor."
+},
+{
+"letra": "B",
+"texto": "necessidade obrigatória de condicionamento com ácido fosfórico 37% por 30 segundos."
+},
+{
+"letra": "C",
+"texto": "adesão química à estrutura dental e liberação e recarga de flúor."
+},
+{
+"letra": "D",
+"texto": "contração de polimerização maior que a da resina composta."
+},
+{
+"letra": "E",
+"texto": "resistência ao desgaste superior à da resina composta."
+}
+],
+"correta": "C",
+"comentario": "O ionômero se une quimicamente ao cálcio do dente e libera e recarrega flúor."
+},
+{
+"id": "q37",
+"tema": "Dentística",
+"enunciado": "O fator de configuração cavitária (fator C) é a razão entre as superfícies aderidas e as não aderidas da restauração. O maior fator C, com maior estresse de contração, ocorre em cavidade:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "restauração de borda incisal."
+},
+{
+"letra": "B",
+"texto": "classe I oclusal."
+},
+{
+"letra": "C",
+"texto": "classe IV."
+},
+{
+"letra": "D",
+"texto": "classe V rasa."
+},
+{
+"letra": "E",
+"texto": "faceta direta."
+}
+],
+"correta": "B",
+"comentario": "Uma classe I tem cinco paredes aderidas e uma livre (fator C = 5). Inserção incremental reduz o estresse."
+},
+{
+"id": "q38",
+"tema": "Dentística",
+"enunciado": "Na técnica adesiva com condicionamento ácido total, os tempos usuais de aplicação do ácido fosfórico 37% são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "60 segundos em esmalte e 60 em dentina."
+},
+{
+"letra": "B",
+"texto": "30 segundos em esmalte e 15 segundos em dentina."
+},
+{
+"letra": "C",
+"texto": "15 segundos em esmalte e 30 em dentina."
+},
+{
+"letra": "D",
+"texto": "5 segundos em ambos."
+},
+{
+"letra": "E",
+"texto": "120 segundos em esmalte."
+}
+],
+"correta": "B",
+"comentario": "Esmalte suporta condicionamento mais longo; na dentina, excesso desmineraliza além do que o adesivo infiltra."
+},
+{
+"id": "q39",
+"tema": "Dentística",
+"enunciado": "No clareamento caseiro supervisionado, o agente mais utilizado é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ácido fosfórico a 37%."
+},
+{
+"letra": "B",
+"texto": "peróxido de hidrogênio a 35%."
+},
+{
+"letra": "C",
+"texto": "perborato de sódio com água."
+},
+{
+"letra": "D",
+"texto": "hipoclorito de sódio a 2,5%."
+},
+{
+"letra": "E",
+"texto": "peróxido de carbamida a 10% a 16%."
+}
+],
+"correta": "E",
+"comentario": "O peróxido de hidrogênio a 35% é usado no consultório; o perborato, no clareamento interno de dentes desvitalizados."
+},
+{
+"id": "q40",
+"tema": "Endodontia",
+"enunciado": "Paciente relata dor provocada pelo frio, aguda, que desaparece segundos após a remoção do estímulo. Não há dor espontânea. O diagnóstico pulpar mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "pulpite reversível."
+},
+{
+"letra": "B",
+"texto": "abscesso apical agudo."
+},
+{
+"letra": "C",
+"texto": "periodontite apical sintomática."
+},
+{
+"letra": "D",
+"texto": "necrose pulpar."
+},
+{
+"letra": "E",
+"texto": "pulpite irreversível sintomática."
+}
+],
+"correta": "A",
+"comentario": "Dor provocada, curta, que cessa ao remover o estímulo, indica pulpite reversível. Dor espontânea e persistente indica irreversível."
+},
+{
+"id": "q41",
+"tema": "Endodontia",
+"enunciado": "Durante a irrigação com hipoclorito de sódio, o paciente sente dor súbita e intensa, seguida de edema e equimose na face. A conduta adequada inclui:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "injetar mais hipoclorito diluído para neutralizar."
+},
+{
+"letra": "B",
+"texto": "extrair o dente imediatamente."
+},
+{
+"letra": "C",
+"texto": "continuar o preparo e prescrever apenas analgésico."
+},
+{
+"letra": "D",
+"texto": "interromper, irrigar com soro fisiológico, aplicar compressas frias nas primeiras horas, controlar dor e edema e acompanhar o paciente."
+},
+{
+"letra": "E",
+"texto": "aplicar calor imediatamente e fazer incisão de drenagem."
+}
+],
+"correta": "D",
+"comentario": "É o acidente por extravasamento periapical de hipoclorito. Gelo nas primeiras horas, analgesia e, conforme o caso, corticoide e antibiótico."
+},
+{
+"id": "q42",
+"tema": "Endodontia",
+"enunciado": "O agregado trióxido mineral (MTA) é indicado em:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "clareamento interno."
+},
+{
+"letra": "B",
+"texto": "moldagem de preparos."
+},
+{
+"letra": "C",
+"texto": "irrigação de canais."
+},
+{
+"letra": "D",
+"texto": "cimentação de coroas metalocerâmicas."
+},
+{
+"letra": "E",
+"texto": "selamento de perfurações, apicificação e proteção pulpar direta."
+}
+],
+"correta": "E",
+"comentario": "O MTA é biocompatível e induz reparo em perfurações, ápices abertos e capeamentos."
+},
+{
+"id": "q43",
+"tema": "Endodontia",
+"enunciado": "Dente com necrose pulpar apresenta dor intensa, edema localizado e flutuante no fundo de vestíbulo, sem sinais sistêmicos. A conduta de urgência mais adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "restauração provisória sem abertura."
+},
+{
+"letra": "B",
+"texto": "aplicação de calor externo."
+},
+{
+"letra": "C",
+"texto": "drenagem (via canal e/ou incisão do ponto flutuante) e, se possível, início do tratamento endodôntico."
+},
+{
+"letra": "D",
+"texto": "apenas antibiótico, sem intervenção local."
+},
+{
+"letra": "E",
+"texto": "pulpotomia."
+}
+],
+"correta": "C",
+"comentario": "Abscesso apical agudo com flutuação pede drenagem. Antibiótico é adjuvante quando há disseminação ou sinais sistêmicos."
+},
+{
+"id": "q44",
+"tema": "Traumatismo dentário",
+"enunciado": "Um dente permanente com rizogênese completa foi avulsionado há 20 minutos e está guardado no leite. A conduta recomendada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "armazenar em água e encaminhar no dia seguinte."
+},
+{
+"letra": "B",
+"texto": "reimplantar e manter contenção rígida por 6 meses."
+},
+{
+"letra": "C",
+"texto": "raspar a superfície radicular antes do reimplante."
+},
+{
+"letra": "D",
+"texto": "lavar com soro, reimplantar, contenção flexível por cerca de 2 semanas e planejar tratamento endodôntico."
+},
+{
+"letra": "E",
+"texto": "não reimplantar, por risco de anquilose."
+}
+],
+"correta": "D",
+"comentario": "Com tempo extra-alveolar curto e meio adequado, reimplanta-se com contenção flexível; em ápice fechado, a endodontia começa em até duas semanas."
+},
+{
+"id": "q45",
+"tema": "Endodontia",
+"enunciado": "O comprimento real de trabalho em endodontia é estabelecido, na maioria das técnicas, a aproximadamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "3 mm além do ápice radiográfico."
+},
+{
+"letra": "B",
+"texto": "no ápice radiográfico exato, sempre."
+},
+{
+"letra": "C",
+"texto": "0,5 a 1 mm aquém do ápice radiográfico (próximo ao limite CDC)."
+},
+{
+"letra": "D",
+"texto": "5 mm aquém do ápice."
+},
+{
+"letra": "E",
+"texto": "na metade do comprimento da raiz."
+}
+],
+"correta": "C",
+"comentario": "O limite apical de trabalho fica próximo à junção cemento-dentina-canal, em média 0,5 a 1 mm aquém do ápice radiográfico."
+},
+{
+"id": "q46",
+"tema": "Periodontia",
+"enunciado": "Pela classificação das doenças periodontais de 2017, um paciente com perda de inserção interproximal de 5 mm no pior sítio, perda óssea até o terço médio da raiz e sem perda dentária por periodontite está no estágio:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "I."
+},
+{
+"letra": "B",
+"texto": "II."
+},
+{
+"letra": "C",
+"texto": "III."
+},
+{
+"letra": "D",
+"texto": "IV."
+},
+{
+"letra": "E",
+"texto": "não é possível estadiar sem o grau."
+}
+],
+"correta": "C",
+"comentario": "Estágio I: 1 a 2 mm; II: 3 a 4 mm; III: 5 mm ou mais (com até 4 dentes perdidos por periodontite); IV: além disso, 5 ou mais dentes perdidos e necessidade de reabilitação complexa."
+},
+{
+"id": "q47",
+"tema": "Periodontia",
+"enunciado": "Na classificação de 2017, um fumante de 15 cigarros por dia com periodontite deve ter o grau:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "A."
+},
+{
+"letra": "B",
+"texto": "B."
+},
+{
+"letra": "C",
+"texto": "C, por ser fator modificador de alto risco."
+},
+{
+"letra": "D",
+"texto": "não se gradua periodontite em fumantes."
+},
+{
+"letra": "E",
+"texto": "B, independentemente do número de cigarros."
+}
+],
+"correta": "C",
+"comentario": "Tabagismo de 10 ou mais cigarros por dia e HbA1c de 7% ou mais levam ao grau C."
+},
+{
+"id": "q48",
+"tema": "Periodontia",
+"enunciado": "A gengivite induzida por biofilme caracteriza-se por:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "inflamação gengival reversível, sem perda de inserção."
+},
+{
+"letra": "B",
+"texto": "mobilidade dentária acentuada."
+},
+{
+"letra": "C",
+"texto": "necrose das papilas interdentais."
+},
+{
+"letra": "D",
+"texto": "ocorrência exclusiva em diabéticos."
+},
+{
+"letra": "E",
+"texto": "perda de inserção clínica e reabsorção óssea."
+}
+],
+"correta": "A",
+"comentario": "Removido o biofilme, a gengivite regride. Perda de inserção caracteriza periodontite."
+},
+{
+"id": "q49",
+"tema": "Periodontia",
+"enunciado": "Paciente jovem, estressado e fumante, apresenta dor gengival intensa, papilas \"em saca-bocado\" com necrose, sangramento espontâneo e halitose. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "hiperplasia medicamentosa."
+},
+{
+"letra": "B",
+"texto": "doença periodontal necrosante (gengivite necrosante)."
+},
+{
+"letra": "C",
+"texto": "gengivite induzida por biofilme."
+},
+{
+"letra": "D",
+"texto": "líquen plano erosivo."
+},
+{
+"letra": "E",
+"texto": "gengivoestomatite herpética primária."
+}
+],
+"correta": "B",
+"comentario": "A tríade dor, necrose papilar e sangramento define a doença necrosante. Tratamento: debridamento, bochechos e, com sinais sistêmicos, metronidazol."
+},
+{
+"id": "q50",
+"tema": "Periodontia",
+"enunciado": "A relação entre diabetes mellitus e periodontite é descrita como:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "unidirecional: só o diabetes piora a periodontite."
+},
+{
+"letra": "B",
+"texto": "bidirecional: o diabetes descompensado agrava a periodontite, e o tratamento periodontal pode contribuir para melhorar o controle glicêmico."
+},
+{
+"letra": "C",
+"texto": "restrita ao diabetes tipo 1."
+},
+{
+"letra": "D",
+"texto": "inexistente."
+},
+{
+"letra": "E",
+"texto": "favorável: o diabetes protege contra perda óssea."
+}
+],
+"correta": "B",
+"comentario": "A relação é bidirecional e está na base do cuidado integrado ao paciente diabético."
+},
+{
+"id": "q51",
+"tema": "Periodontia",
+"enunciado": "Ao redor de implantes, a presença de sangramento e/ou supuração à sondagem associada a perda óssea progressiva além da remodelação inicial caracteriza:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "gengivite descamativa."
+},
+{
+"letra": "B",
+"texto": "mucosite peri-implantar."
+},
+{
+"letra": "C",
+"texto": "hiperplasia fibrosa inflamatória."
+},
+{
+"letra": "D",
+"texto": "peri-implantite."
+},
+{
+"letra": "E",
+"texto": "osseointegração normal."
+}
+],
+"correta": "D",
+"comentario": "Mucosite peri-implantar é inflamação sem perda óssea e é reversível; peri-implantite envolve perda óssea."
+},
+{
+"id": "q52",
+"tema": "Periodontia",
+"enunciado": "Para recobrimento de recessão gengival unitária sem perda de inserção interproximal (tipo RT1 de Cairo), a técnica considerada padrão-ouro é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "enxerto gengival livre isolado."
+},
+{
+"letra": "B",
+"texto": "gengivectomia."
+},
+{
+"letra": "C",
+"texto": "raspagem subgengival apenas."
+},
+{
+"letra": "D",
+"texto": "cunha distal."
+},
+{
+"letra": "E",
+"texto": "retalho posicionado coronalmente associado a enxerto de tecido conjuntivo subepitelial."
+}
+],
+"correta": "E",
+"comentario": "O enxerto de conjuntivo com retalho coronal tem a maior previsibilidade de recobrimento em RT1."
+},
+{
+"id": "q53",
+"tema": "Materiais dentários",
+"enunciado": "Sobre a resina composta, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "não sofre contração de polimerização."
+},
+{
+"letra": "B",
+"texto": "deve ser fotoativada por no máximo 2 segundos por camada."
+},
+{
+"letra": "C",
+"texto": "a inserção incremental, em camadas de até cerca de 2 mm, ajuda a reduzir o estresse de contração e garante polimerização adequada."
+},
+{
+"letra": "D",
+"texto": "libera flúor em quantidade maior que o ionômero de vidro."
+},
+{
+"letra": "E",
+"texto": "dispensa sistema adesivo em qualquer situação."
+}
+],
+"correta": "C",
+"comentario": "Camadas de até 2 mm permitem a passagem da luz e reduzem o estresse de contração."
+},
+{
+"id": "q54",
+"tema": "Materiais dentários",
+"enunciado": "O hidróxido de cálcio, usado como capeador e medicação intracanal, deve sua ação antimicrobiana e indutora de tecido mineralizado principalmente a:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "alto pH, em torno de 12,5, com liberação de íons hidroxila e cálcio."
+},
+{
+"letra": "B",
+"texto": "baixo pH, em torno de 3."
+},
+{
+"letra": "C",
+"texto": "presença de eugenol."
+},
+{
+"letra": "D",
+"texto": "adesão química à dentina."
+},
+{
+"letra": "E",
+"texto": "liberação de íons fluoreto."
+}
+],
+"correta": "A",
+"comentario": "O pH elevado é bactericida e estimula a formação de ponte de dentina."
+},
+{
+"id": "q55",
+"tema": "Dentística",
+"enunciado": "O eugenol, presente no cimento de óxido de zinco e eugenol, deve ser evitado sob restaurações de resina composta porque:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "provoca necrose pulpar imediata."
+},
+{
+"letra": "B",
+"texto": "inibe a polimerização da resina e prejudica a adesão."
+},
+{
+"letra": "C",
+"texto": "aumenta a microdureza da resina."
+},
+{
+"letra": "D",
+"texto": "acelera a presa do adesivo."
+},
+{
+"letra": "E",
+"texto": "mancha a dentina de forma permanente."
+}
+],
+"correta": "B",
+"comentario": "O eugenol é um inibidor de polimerização de radicais livres."
+},
+{
+"id": "q56",
+"tema": "Prótese",
+"enunciado": "Pela classificação de Kennedy, um arco parcialmente desdentado com áreas desdentadas posteriores bilaterais, sem dentes posteriores a elas, é classe:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "I."
+},
+{
+"letra": "B",
+"texto": "II."
+},
+{
+"letra": "C",
+"texto": "III."
+},
+{
+"letra": "D",
+"texto": "IV."
+},
+{
+"letra": "E",
+"texto": "V."
+}
+],
+"correta": "A",
+"comentario": "Classe I: extremidade livre bilateral. II: extremidade livre unilateral. III: espaço intercalado posterior. IV: espaço anterior que cruza a linha média."
+},
+{
+"id": "q57",
+"tema": "Prótese",
+"enunciado": "Na confecção de prótese total, a dimensão vertical de oclusão (DVO) pode ser estimada subtraindo da dimensão vertical de repouso o espaço funcional livre, que mede em média:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "0,5 mm."
+},
+{
+"letra": "B",
+"texto": "2 a 4 mm."
+},
+{
+"letra": "C",
+"texto": "6 a 8 mm."
+},
+{
+"letra": "D",
+"texto": "10 mm."
+},
+{
+"letra": "E",
+"texto": "15 mm."
+}
+],
+"correta": "B",
+"comentario": "O espaço funcional livre é em média de 2 a 4 mm. DVO aumentada causa dor e cansaço muscular; diminuída, aspecto envelhecido e queilite angular."
+},
+{
+"id": "q58",
+"tema": "Prótese",
+"enunciado": "Na prótese parcial removível, o componente que une as partes da prótese de um lado do arco ao outro é o:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "conector menor."
+},
+{
+"letra": "B",
+"texto": "retentor indireto."
+},
+{
+"letra": "C",
+"texto": "apoio oclusal."
+},
+{
+"letra": "D",
+"texto": "grampo de retenção."
+},
+{
+"letra": "E",
+"texto": "conector maior."
+}
+],
+"correta": "E",
+"comentario": "O conector maior une as bases dos dois lados; os conectores menores ligam apoios e grampos ao conector maior."
+},
+{
+"id": "q59",
+"tema": "Prótese",
+"enunciado": "Um paciente usuário de prótese total apresenta lesão fibrosa, em pregas, no fundo de vestíbulo, junto à borda da prótese mal adaptada. O diagnóstico e a conduta mais adequados são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "carcinoma verrucoso; radioterapia."
+},
+{
+"letra": "B",
+"texto": "épulis fissurada maligna; mandibulectomia."
+},
+{
+"letra": "C",
+"texto": "papiloma; laser de baixa potência."
+},
+{
+"letra": "D",
+"texto": "hiperplasia fibrosa inflamatória; ajuste ou substituição da prótese e excisão cirúrgica da lesão."
+},
+{
+"letra": "E",
+"texto": "candidíase atrófica; antifúngico apenas."
+}
+],
+"correta": "D",
+"comentario": "A hiperplasia fibrosa inflamatória (épulis fissurada) é reativa à borda da prótese. Remove-se a causa e a lesão, com exame histopatológico."
+},
+{
+"id": "q60",
+"tema": "Disfunção temporomandibular",
+"enunciado": "Paciente relata estalido na ATM ao abrir e ao fechar a boca, com abertura normal e desvio que se corrige após o estalido. O quadro sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "deslocamento de disco com redução."
+},
+{
+"letra": "B",
+"texto": "anquilose fibrosa."
+},
+{
+"letra": "C",
+"texto": "deslocamento de disco sem redução."
+},
+{
+"letra": "D",
+"texto": "luxação mandibular."
+},
+{
+"letra": "E",
+"texto": "fratura do côndilo."
+}
+],
+"correta": "A",
+"comentario": "O estalido recíproco com desvio corrigido indica que o disco volta à posição. Sem redução, há limitação de abertura e desvio para o lado afetado."
+},
+{
+"id": "q61",
+"tema": "Odontopediatria",
+"enunciado": "Os primeiros dentes decíduos a irromper, em geral por volta dos 6 meses de idade, são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "os incisivos laterais superiores."
+},
+{
+"letra": "B",
+"texto": "os segundos molares inferiores."
+},
+{
+"letra": "C",
+"texto": "os incisivos centrais inferiores."
+},
+{
+"letra": "D",
+"texto": "os primeiros molares superiores."
+},
+{
+"letra": "E",
+"texto": "os caninos inferiores."
+}
+],
+"correta": "C",
+"comentario": "Os incisivos centrais inferiores decíduos irrompem por volta dos 6 meses. Na permanente, o primeiro molar e os incisivos centrais inferiores irrompem por volta dos 6 anos."
+},
+{
+"id": "q62",
+"tema": "Odontopediatria",
+"enunciado": "Criança de 3 anos sofreu intrusão de incisivo central superior decíduo. A radiografia mostra o ápice deslocado para vestibular, longe do germe do permanente. A conduta mais indicada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "tracionamento ortodôntico."
+},
+{
+"letra": "B",
+"texto": "reposicionamento cirúrgico com contenção rígida."
+},
+{
+"letra": "C",
+"texto": "pulpectomia imediata."
+},
+{
+"letra": "D",
+"texto": "aguardar a reerupção espontânea, com acompanhamento clínico e radiográfico."
+},
+{
+"letra": "E",
+"texto": "extração imediata."
+}
+],
+"correta": "D",
+"comentario": "Com o ápice deslocado para vestibular, aguarda-se a reerupção. Se o ápice estiver deslocado em direção ao germe, indica-se a extração."
+},
+{
+"id": "q63",
+"tema": "Odontopediatria",
+"enunciado": "A técnica de manejo comportamental em que o profissional explica o procedimento, demonstra-o e só então o executa é chamada de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "dessensibilização sistemática com sedação."
+},
+{
+"letra": "B",
+"texto": "reforço negativo."
+},
+{
+"letra": "C",
+"texto": "estabilização protetora."
+},
+{
+"letra": "D",
+"texto": "controle de voz."
+},
+{
+"letra": "E",
+"texto": "dizer-mostrar-fazer."
+}
+],
+"correta": "E",
+"comentario": "Dizer-mostrar-fazer é a técnica básica de comunicação em odontopediatria."
+},
+{
+"id": "q64",
+"tema": "Odontopediatria",
+"enunciado": "Criança de 8 anos apresenta primeiros molares permanentes com opacidades demarcadas amarelo-acastanhadas, fratura pós-eruptiva do esmalte e sensibilidade, além de opacidades nos incisivos permanentes. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "dentinogênese imperfeita."
+},
+{
+"letra": "B",
+"texto": "hipoplasia de Turner."
+},
+{
+"letra": "C",
+"texto": "hipomineralização molar-incisivo."
+},
+{
+"letra": "D",
+"texto": "fluorose dentária."
+},
+{
+"letra": "E",
+"texto": "amelogênese imperfeita."
+}
+],
+"correta": "C",
+"comentario": "A HMI afeta primeiros molares permanentes, muitas vezes com incisivos, com opacidades demarcadas e fraturas pós-eruptivas."
+},
+{
+"id": "q65",
+"tema": "Odontopediatria",
+"enunciado": "A cárie precoce da infância é definida pela presença de uma ou mais superfícies cariadas, perdidas por cárie ou restauradas em dentes decíduos de crianças com idade:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "até 2 anos."
+},
+{
+"letra": "B",
+"texto": "até 3 anos."
+},
+{
+"letra": "C",
+"texto": "menor que 6 anos (até 71 meses)."
+},
+{
+"letra": "D",
+"texto": "até 10 anos."
+},
+{
+"letra": "E",
+"texto": "entre 6 e 12 anos."
+}
+],
+"correta": "C",
+"comentario": "A definição usada pela Academia Americana de Odontopediatria considera crianças de até 71 meses."
+},
+{
+"id": "q66",
+"tema": "Ortodontia",
+"enunciado": "Pela classificação de Angle, na Classe II a cúspide mesiovestibular do primeiro molar superior permanente oclui:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "em topo a topo com o canino inferior."
+},
+{
+"letra": "B",
+"texto": "mesialmente ao sulco vestibular do primeiro molar inferior, ou seja, o molar inferior está em posição distal."
+},
+{
+"letra": "C",
+"texto": "sobre o segundo pré-molar inferior, sempre em mordida cruzada."
+},
+{
+"letra": "D",
+"texto": "no sulco vestibular do primeiro molar inferior."
+},
+{
+"letra": "E",
+"texto": "distalmente ao sulco vestibular do primeiro molar inferior."
+}
+],
+"correta": "B",
+"comentario": "Na Classe I a cúspide oclui no sulco; na Classe II o molar inferior está distal; na Classe III, mesial."
+},
+{
+"id": "q67",
+"tema": "Ortodontia",
+"enunciado": "Criança na dentição mista com mordida cruzada posterior unilateral funcional, por atresia maxilar com desvio mandibular, deve receber preferencialmente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "correção precoce, com expansão da maxila e eliminação de interferências."
+},
+{
+"letra": "B",
+"texto": "cirurgia ortognática precoce."
+},
+{
+"letra": "C",
+"texto": "tratamento apenas após o fim do crescimento."
+},
+{
+"letra": "D",
+"texto": "extração seriada."
+},
+{
+"letra": "E",
+"texto": "placa de mordida anterior."
+}
+],
+"correta": "A",
+"comentario": "A correção precoce evita assimetria esquelética e alterações de crescimento."
+},
+{
+"id": "q68",
+"tema": "Radiologia",
+"enunciado": "Na técnica radiográfica periapical do paralelismo, em comparação com a da bissetriz:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "usa-se menor distância foco-objeto."
+},
+{
+"letra": "B",
+"texto": "há maior distorção da imagem."
+},
+{
+"letra": "C",
+"texto": "o feixe incide perpendicularmente à bissetriz do ângulo entre dente e filme."
+},
+{
+"letra": "D",
+"texto": "o filme fica paralelo ao longo eixo do dente e o feixe incide perpendicularmente a ambos, com menor distorção."
+},
+{
+"letra": "E",
+"texto": "não é necessário posicionador."
+}
+],
+"correta": "D",
+"comentario": "O paralelismo reproduz melhor as dimensões; a bissetriz tende a encurtar ou alongar a imagem."
+},
+{
+"id": "q69",
+"tema": "Radiologia",
+"enunciado": "Sobre os efeitos biológicos da radiação ionizante, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "doses baixas, como as de radiografias intraorais, não têm nenhum risco teórico."
+},
+{
+"letra": "B",
+"texto": "o princípio ALARA dispensa a justificativa do exame."
+},
+{
+"letra": "C",
+"texto": "efeitos determinísticos, como a catarata, têm limiar de dose e sua gravidade aumenta com a dose."
+},
+{
+"letra": "D",
+"texto": "a carcinogênese é um efeito determinístico."
+},
+{
+"letra": "E",
+"texto": "efeitos estocásticos têm limiar de dose bem definido."
+}
+],
+"correta": "C",
+"comentario": "Efeitos estocásticos (câncer, efeitos hereditários) não têm limiar: a probabilidade cresce com a dose. Por isso se justifica e otimiza cada exposição."
+},
+{
+"id": "q70",
+"tema": "Radiologia",
+"enunciado": "Na radiografia panorâmica, são sinais de íntima relação entre a raiz do terceiro molar inferior e o canal mandibular, que indicam tomografia, EXCETO:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "raiz distante 5 mm acima do canal, com cortical íntegra."
+},
+{
+"letra": "B",
+"texto": "estreitamento da raiz."
+},
+{
+"letra": "C",
+"texto": "desvio do canal."
+},
+{
+"letra": "D",
+"texto": "escurecimento da raiz sobre o canal."
+},
+{
+"letra": "E",
+"texto": "interrupção da linha radiopaca do canal."
+}
+],
+"correta": "A",
+"comentario": "Os sinais de Rood e Shehab incluem escurecimento da raiz, interrupção da cortical e desvio ou estreitamento do canal."
+},
+{
+"id": "q71",
+"tema": "Radiologia",
+"enunciado": "Um cisto dentígero aparece, tipicamente, nas radiografias como:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "radiolucidez periapical de dente com polpa vital."
+},
+{
+"letra": "B",
+"texto": "imagem multilocular em \"bolhas de sabão\" sem relação com dentes."
+},
+{
+"letra": "C",
+"texto": "imagem em \"raios de sol\"."
+},
+{
+"letra": "D",
+"texto": "radiopacidade difusa em \"vidro fosco\"."
+},
+{
+"letra": "E",
+"texto": "radiolucidez unilocular bem definida ao redor da coroa de dente incluso, inserida na junção amelocementária."
+}
+],
+"correta": "E",
+"comentario": "O cisto dentígero envolve a coroa do dente incluso e se insere no colo."
+},
+{
+"id": "q72",
+"tema": "Estomatologia",
+"enunciado": "O carcinoma espinocelular de boca ocorre mais frequentemente, na cavidade oral propriamente dita, em:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "palato duro e gengiva inserida."
+},
+{
+"letra": "B",
+"texto": "borda lateral posterior da língua e assoalho bucal."
+},
+{
+"letra": "C",
+"texto": "palato mole exclusivamente."
+},
+{
+"letra": "D",
+"texto": "mucosa jugal anterior."
+},
+{
+"letra": "E",
+"texto": "dorso da língua."
+}
+],
+"correta": "B",
+"comentario": "Borda lateral da língua e assoalho bucal são os sítios intraorais mais comuns. Tabaco e álcool são os principais fatores de risco."
+},
+{
+"id": "q73",
+"tema": "Estomatologia",
+"enunciado": "Entre as desordens orais potencialmente malignas, a que tem maior risco de transformação maligna é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "eritroplasia."
+},
+{
+"letra": "B",
+"texto": "leucoedema."
+},
+{
+"letra": "C",
+"texto": "leucoplasia homogênea."
+},
+{
+"letra": "D",
+"texto": "líquen plano reticular."
+},
+{
+"letra": "E",
+"texto": "linha alba."
+}
+],
+"correta": "A",
+"comentario": "A eritroplasia mostra, em grande parte das biópsias, displasia grave, carcinoma in situ ou carcinoma invasivo."
+},
+{
+"id": "q74",
+"tema": "Estomatologia",
+"enunciado": "Sobre a leucoplasia oral, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "desaparece sempre ao se raspar."
+},
+{
+"letra": "B",
+"texto": "é um diagnóstico histopatológico."
+},
+{
+"letra": "C",
+"texto": "não tem relação com tabagismo."
+},
+{
+"letra": "D",
+"texto": "é sempre maligna."
+},
+{
+"letra": "E",
+"texto": "é um termo clínico para placa branca que não pode ser caracterizada como outra doença; a biópsia é necessária para avaliar displasia."
+}
+],
+"correta": "E",
+"comentario": "Leucoplasia é diagnóstico clínico de exclusão. Placa removível à raspagem sugere candidíase pseudomembranosa."
+},
+{
+"id": "q75",
+"tema": "Estomatologia",
+"enunciado": "Homem de 55 anos, agricultor, apresenta lábio inferior ressecado, descamativo, com perda de nitidez do limite entre vermelhão e pele. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "mucocele."
+},
+{
+"letra": "B",
+"texto": "queilite angular."
+},
+{
+"letra": "C",
+"texto": "granuloma piogênico."
+},
+{
+"letra": "D",
+"texto": "queilite actínica."
+},
+{
+"letra": "E",
+"texto": "herpes labial recorrente."
+}
+],
+"correta": "D",
+"comentario": "A queilite actínica decorre da exposição solar crônica e é potencialmente maligna."
+},
+{
+"id": "q76",
+"tema": "Estomatologia",
+"enunciado": "Lesão branca, bilateral, em mucosa jugal, com estrias entrelaçadas (estrias de Wickham), assintomática, é compatível com:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "leucoplasia verrucosa proliferativa."
+},
+{
+"letra": "B",
+"texto": "morsicatio buccarum."
+},
+{
+"letra": "C",
+"texto": "líquen plano reticular."
+},
+{
+"letra": "D",
+"texto": "candidíase pseudomembranosa."
+},
+{
+"letra": "E",
+"texto": "linha alba."
+}
+],
+"correta": "C",
+"comentario": "A forma reticular do líquen plano é a mais comum. A forma erosiva sintomática é tratada com corticoide tópico."
+},
+{
+"id": "q77",
+"tema": "Estomatologia",
+"enunciado": "Criança apresenta nódulo mole, translúcido e azulado no lábio inferior, que aumenta e diminui de tamanho, após mordida no local. O diagnóstico e o tratamento mais adequados são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fibroma; laser de baixa potência."
+},
+{
+"letra": "B",
+"texto": "mucocele; excisão da lesão com as glândulas salivares menores adjacentes."
+},
+{
+"letra": "C",
+"texto": "rânula; marsupialização."
+},
+{
+"letra": "D",
+"texto": "lipoma; observação."
+},
+{
+"letra": "E",
+"texto": "hemangioma; escleroterapia."
+}
+],
+"correta": "B",
+"comentario": "Mucocele é extravasamento de muco por trauma do ducto, típica do lábio inferior. No assoalho bucal, recebe o nome de rânula."
+},
+{
+"id": "q78",
+"tema": "Estomatologia",
+"enunciado": "Gestante no segundo trimestre apresenta nódulo vermelho, pediculado, que sangra facilmente, na papila entre incisivos. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "hemangioma congênito."
+},
+{
+"letra": "B",
+"texto": "carcinoma espinocelular."
+},
+{
+"letra": "C",
+"texto": "granuloma piogênico (\"tumor gravídico\")."
+},
+{
+"letra": "D",
+"texto": "lesão periférica de células gigantes."
+},
+{
+"letra": "E",
+"texto": "fibroma ossificante periférico."
+}
+],
+"correta": "C",
+"comentario": "O granuloma piogênico é reativo, favorecido por hormônios e biofilme. Pode regredir após o parto; persiste, faz-se excisão."
+},
+{
+"id": "q79",
+"tema": "Estomatologia",
+"enunciado": "Sobre a estomatite aftosa recorrente, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "acomete principalmente mucosa queratinizada, como gengiva inserida e palato duro."
+},
+{
+"letra": "B",
+"texto": "evolui para carcinoma."
+},
+{
+"letra": "C",
+"texto": "é causada pelo HSV-1."
+},
+{
+"letra": "D",
+"texto": "é precedida por vesículas agrupadas."
+},
+{
+"letra": "E",
+"texto": "manifesta-se como úlceras dolorosas recorrentes, sem vesículas prévias, em mucosa não queratinizada."
+}
+],
+"correta": "E",
+"comentario": "Herpes recorrente intraoral atinge mucosa queratinizada e começa com vesículas; afta atinge mucosa não queratinizada."
+},
+{
+"id": "q80",
+"tema": "Estomatologia",
+"enunciado": "Na biópsia de lesão suspeita de malignidade, extensa, em borda de língua, deve-se preferir:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "observação por 6 meses."
+},
+{
+"letra": "B",
+"texto": "cauterização antes da biópsia."
+},
+{
+"letra": "C",
+"texto": "citologia esfoliativa como diagnóstico definitivo."
+},
+{
+"letra": "D",
+"texto": "biópsia incisional de área representativa, evitando áreas necróticas."
+},
+{
+"letra": "E",
+"texto": "biópsia excisional com margem mínima."
+}
+],
+"correta": "D",
+"comentario": "Em lesões grandes ou suspeitas, a biópsia incisional define o diagnóstico antes do tratamento definitivo."
+},
+{
+"id": "q81",
+"tema": "Farmacologia",
+"enunciado": "A dose máxima recomendada de lidocaína a 2% com epinefrina para adultos saudáveis é de 7 mg/kg, sem ultrapassar 500 mg. Cada tubete de 1,8 mL contém:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "18 mg de lidocaína."
+},
+{
+"letra": "B",
+"texto": "36 mg de lidocaína."
+},
+{
+"letra": "C",
+"texto": "54 mg de lidocaína."
+},
+{
+"letra": "D",
+"texto": "72 mg de lidocaína."
+},
+{
+"letra": "E",
+"texto": "20 mg de lidocaína."
+}
+],
+"correta": "B",
+"comentario": "2% = 20 mg/mL; 20 × 1,8 = 36 mg por tubete."
+},
+{
+"id": "q82",
+"tema": "Farmacologia",
+"enunciado": "Em paciente cardiopata, recomenda-se limitar a dose de epinefrina por sessão a cerca de 0,04 mg. Usando anestésico com epinefrina 1:100.000, isso corresponde a aproximadamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "meio tubete."
+},
+{
+"letra": "B",
+"texto": "2 tubetes."
+},
+{
+"letra": "C",
+"texto": "4 tubetes."
+},
+{
+"letra": "D",
+"texto": "6 tubetes."
+},
+{
+"letra": "E",
+"texto": "8 tubetes."
+}
+],
+"correta": "B",
+"comentario": "1:100.000 = 0,01 mg/mL; um tubete de 1,8 mL tem 0,018 mg. 0,04 mg ≈ 2 tubetes."
+},
+{
+"id": "q83",
+"tema": "Farmacologia",
+"enunciado": "Para profilaxia antibiótica da endocardite infecciosa em adulto de alto risco, não alérgico, o regime recomendado é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "amoxicilina 2 g por via oral, dose única, 30 a 60 minutos antes do procedimento."
+},
+{
+"letra": "B",
+"texto": "não há indicação de profilaxia em nenhum caso."
+},
+{
+"letra": "C",
+"texto": "metronidazol 400 mg, 1 hora antes."
+},
+{
+"letra": "D",
+"texto": "azitromicina 2 g após o procedimento."
+},
+{
+"letra": "E",
+"texto": "amoxicilina 500 mg, 8 em 8 horas, por 7 dias após o procedimento."
+}
+],
+"correta": "A",
+"comentario": "Dose única pré-operatória. Em pacientes alérgicos, há alternativas como azitromicina ou claritromicina 500 mg."
+},
+{
+"id": "q84",
+"tema": "Farmacologia",
+"enunciado": "Para analgesia em gestante, o medicamento de primeira escolha e o que deve ser evitado, especialmente no terceiro trimestre, são, respectivamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ibuprofeno; paracetamol."
+},
+{
+"letra": "B",
+"texto": "paracetamol; anti-inflamatórios não esteroides."
+},
+{
+"letra": "C",
+"texto": "dipirona; amoxicilina."
+},
+{
+"letra": "D",
+"texto": "nimesulida; dipirona."
+},
+{
+"letra": "E",
+"texto": "ácido acetilsalicílico; paracetamol."
+}
+],
+"correta": "B",
+"comentario": "AINEs no terceiro trimestre podem causar fechamento precoce do ducto arterioso e oligoâmnio."
+},
+{
+"id": "q85",
+"tema": "Farmacologia",
+"enunciado": "Paciente em uso de varfarina vai receber antibiótico. O antimicrobiano que mais exige cautela, por potencializar o efeito anticoagulante, é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "amoxicilina em dose única."
+},
+{
+"letra": "B",
+"texto": "cefalexina tópica."
+},
+{
+"letra": "C",
+"texto": "penicilina V em dose única."
+},
+{
+"letra": "D",
+"texto": "clorexidina em bochecho."
+},
+{
+"letra": "E",
+"texto": "metronidazol."
+}
+],
+"correta": "E",
+"comentario": "O metronidazol inibe o metabolismo da varfarina e eleva o INR."
+},
+{
+"id": "q86",
+"tema": "Emergências médicas",
+"enunciado": "Durante a anestesia, paciente apresenta urticária generalizada, broncoespasmo, hipotensão e edema de lábios. Após acionar o serviço de emergência, a droga de primeira escolha e a via são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "prometazina por via oral."
+},
+{
+"letra": "B",
+"texto": "hidrocortisona intravenosa como única medida."
+},
+{
+"letra": "C",
+"texto": "nitroglicerina sublingual."
+},
+{
+"letra": "D",
+"texto": "epinefrina 1:1.000, 0,3 a 0,5 mg por via intramuscular no vasto lateral da coxa, em adulto."
+},
+{
+"letra": "E",
+"texto": "diazepam por via retal."
+}
+],
+"correta": "D",
+"comentario": "Anafilaxia: epinefrina IM é a primeira droga. Anti-histamínicos e corticoides são complementares."
+},
+{
+"id": "q87",
+"tema": "Emergências médicas",
+"enunciado": "Paciente diabético em uso de insulina, que não se alimentou, fica pálido, sudoreico, confuso, mas consciente e capaz de engolir. A conduta imediata é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "oferecer 15 a 20 g de carboidrato de absorção rápida por via oral."
+},
+{
+"letra": "B",
+"texto": "administrar epinefrina."
+},
+{
+"letra": "C",
+"texto": "colocar em posição sentada e aguardar."
+},
+{
+"letra": "D",
+"texto": "aplicar insulina."
+},
+{
+"letra": "E",
+"texto": "oferecer água e liberar o paciente."
+}
+],
+"correta": "A",
+"comentario": "Hipoglicemia em paciente consciente: açúcar via oral. Inconsciente: glicose IV ou glucagon IM e acionar o socorro."
+},
+{
+"id": "q88",
+"tema": "Emergências médicas",
+"enunciado": "Paciente com angina estável relata dor precordial em aperto durante o atendimento. A conduta inicial adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "colocar em posição de Trendelenburg e prosseguir."
+},
+{
+"letra": "B",
+"texto": "interromper o procedimento, manter o paciente sentado ou semideitado e administrar nitroglicerina sublingual, se disponível e se a pressão permitir."
+},
+{
+"letra": "C",
+"texto": "oferecer café para elevar a pressão."
+},
+{
+"letra": "D",
+"texto": "aplicar mais anestésico com vasoconstritor."
+},
+{
+"letra": "E",
+"texto": "administrar epinefrina IM."
+}
+],
+"correta": "B",
+"comentario": "Se a dor não cede com as doses de nitrato, suspeita-se de infarto e aciona-se o serviço de emergência."
+},
+{
+"id": "q89",
+"tema": "Emergências médicas",
+"enunciado": "O tipo mais comum de perda de consciência no consultório odontológico e a posição recomendada são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "infarto; posição de Fowler."
+},
+{
+"letra": "B",
+"texto": "hipoglicemia; decúbito ventral."
+},
+{
+"letra": "C",
+"texto": "síncope vasovagal; decúbito dorsal com membros inferiores elevados."
+},
+{
+"letra": "D",
+"texto": "crise convulsiva; posição sentada."
+},
+{
+"letra": "E",
+"texto": "acidente vascular cerebral; Trendelenburg extremo."
+}
+],
+"correta": "C",
+"comentario": "A síncope vasovagal, ligada a medo e dor, é a emergência mais comum."
+},
+{
+"id": "q90",
+"tema": "Cirurgia oral",
+"enunciado": "Pela classificação de Pell e Gregory, um terceiro molar inferior com a maior parte da coroa dentro do ramo e com a superfície oclusal abaixo da linha cervical do segundo molar é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "classe I, posição A."
+},
+{
+"letra": "B",
+"texto": "classe II, posição B."
+},
+{
+"letra": "C",
+"texto": "classe III, posição C."
+},
+{
+"letra": "D",
+"texto": "classe I, posição C."
+},
+{
+"letra": "E",
+"texto": "classe III, posição A."
+}
+],
+"correta": "C",
+"comentario": "Classe III: o dente fica no ramo. Posição C: oclusal abaixo da linha cervical do segundo molar. É a combinação mais difícil."
+},
+{
+"id": "q91",
+"tema": "Cirurgia oral",
+"enunciado": "Paciente relata, no terceiro dia após exodontia de terceiro molar inferior, dor intensa e pulsátil irradiada para o ouvido, com alvéolo vazio, osso exposto e odor fétido, sem febre. O diagnóstico e o tratamento são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "parestesia do nervo lingual; vitamina B."
+},
+{
+"letra": "B",
+"texto": "alveolite seca; irrigação com soro, curativo intra-alveolar e analgesia."
+},
+{
+"letra": "C",
+"texto": "osteomielite crônica; ressecção."
+},
+{
+"letra": "D",
+"texto": "fratura de mandíbula; fixação interna."
+},
+{
+"letra": "E",
+"texto": "infecção do espaço pterigomandibular; drenagem extraoral."
+}
+],
+"correta": "B",
+"comentario": "A alveolite seca decorre da perda do coágulo. Antibiótico não é rotina."
+},
+{
+"id": "q92",
+"tema": "Cirurgia oral",
+"enunciado": "Após exodontia de molar superior, constata-se comunicação bucossinusal estimada em 4 mm. A conduta mais adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "sutura em \"oito\" para estabilizar o coágulo, orientações de precaução nasal e, conforme o caso, antibiótico e descongestionante."
+},
+{
+"letra": "B",
+"texto": "curetagem do seio maxilar."
+},
+{
+"letra": "C",
+"texto": "não fazer nada, pois fecha espontaneamente."
+},
+{
+"letra": "D",
+"texto": "retalho palatino rotacionado imediato obrigatório."
+},
+{
+"letra": "E",
+"texto": "colocar dreno no alvéolo."
+}
+],
+"correta": "A",
+"comentario": "Até 2 mm: fecha sozinha. De 2 a 6 mm: medidas para manter o coágulo. Acima de 7 mm: fechamento com retalho."
+},
+{
+"id": "q93",
+"tema": "Cirurgia oral",
+"enunciado": "Paciente em uso de varfarina, com INR recente dentro da faixa terapêutica, precisa de exodontia simples. A conduta mais aceita atualmente é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "suspender a varfarina por 10 dias sem consultar o médico."
+},
+{
+"letra": "B",
+"texto": "prescrever vitamina K a todos os pacientes antes do procedimento."
+},
+{
+"letra": "C",
+"texto": "substituir por ácido acetilsalicílico."
+},
+{
+"letra": "D",
+"texto": "manter o anticoagulante e usar medidas hemostáticas locais, como sutura, esponja hemostática e ácido tranexâmico."
+},
+{
+"letra": "E",
+"texto": "adiar a exodontia por 1 ano."
+}
+],
+"correta": "D",
+"comentario": "Suspender o anticoagulante expõe a risco de trombose. Com INR na faixa, procedimentos simples são feitos com hemostasia local."
+},
+{
+"id": "q94",
+"tema": "Cirurgia oral",
+"enunciado": "Paciente com câncer de mama em uso de ácido zoledrônico intravenoso precisa de tratamento odontológico. A recomendação é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fazer implantes imediatos."
+},
+{
+"letra": "B",
+"texto": "aplicar enxerto ósseo em todos os alvéolos."
+},
+{
+"letra": "C",
+"texto": "priorizar exodontias eletivas, pois o risco de osteonecrose é nulo."
+},
+{
+"letra": "D",
+"texto": "suspender a medicação por 1 semana e extrair."
+},
+{
+"letra": "E",
+"texto": "evitar procedimentos invasivos sempre que possível, preferindo tratamento endodôntico a exodontia, pelo alto risco de osteonecrose."
+}
+],
+"correta": "E",
+"comentario": "Antirreabsortivos IV em oncologia têm o maior risco de osteonecrose dos maxilares."
+},
+{
+"id": "q95",
+"tema": "Infecções odontogênicas",
+"enunciado": "Celulite bilateral dos espaços submandibular, sublingual e submentoniano, com elevação da língua e risco de obstrução das vias aéreas, caracteriza:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "abscesso canino."
+},
+{
+"letra": "B",
+"texto": "sialolitíase."
+},
+{
+"letra": "C",
+"texto": "angina de Ludwig."
+},
+{
+"letra": "D",
+"texto": "pericoronarite simples."
+},
+{
+"letra": "E",
+"texto": "abscesso periapical."
+}
+],
+"correta": "C",
+"comentario": "Na angina de Ludwig, a prioridade é a via aérea, seguida de drenagem cirúrgica e antibiótico intravenoso."
+},
+{
+"id": "q96",
+"tema": "Cirurgia oral",
+"enunciado": "Durante a exodontia de segundo molar superior isolado, nota-se que um grande fragmento da tuberosidade maxilar se move junto com o dente, ainda aderido ao periósteo. A conduta mais adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "suturar sem remover o dente e não reavaliar."
+},
+{
+"letra": "B",
+"texto": "encaminhar para radioterapia."
+},
+{
+"letra": "C",
+"texto": "aplicar alavanca no sentido palatino até fraturar."
+},
+{
+"letra": "D",
+"texto": "completar a extração com força, removendo a tuberosidade."
+},
+{
+"letra": "E",
+"texto": "tentar separar o dente do osso; se não for possível, estabilizar o fragmento e adiar a extração."
+}
+],
+"correta": "E",
+"comentario": "Preservar a tuberosidade é importante para futuras próteses. O fragmento solto e pequeno pode ser removido; o grande deve ser preservado."
+},
+{
+"id": "q97",
+"tema": "Cirurgia oral",
+"enunciado": "Sobre os princípios de retalhos em cirurgia oral, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "a incisão deve ser feita em vários movimentos curtos."
+},
+{
+"letra": "B",
+"texto": "a base deve ser mais estreita que o ápice."
+},
+{
+"letra": "C",
+"texto": "a base deve ser mais larga que a margem livre, para preservar a irrigação, e as incisões devem ficar sobre osso íntegro."
+},
+{
+"letra": "D",
+"texto": "as incisões relaxantes devem passar sobre eminências ósseas, como a do canino."
+},
+{
+"letra": "E",
+"texto": "retalhos de espessura parcial são sempre preferíveis em exodontias."
+}
+],
+"correta": "C",
+"comentario": "Base larga preserva a irrigação; incisões sobre osso sadio permitem sutura sem tensão e cicatrização adequada."
+},
+{
+"id": "q98",
+"tema": "Cirurgia oral",
+"enunciado": "Após a exodontia de terceiro molar inferior, o paciente relata parestesia de lábio inferior e mento do mesmo lado. O nervo provavelmente afetado e o prognóstico mais comum são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "nervo lingual; definitivo na maioria dos casos."
+},
+{
+"letra": "B",
+"texto": "nervo alveolar inferior; transitório na maioria dos casos, com acompanhamento e testes sensitivos."
+},
+{
+"letra": "C",
+"texto": "nervo bucal; sem relação com o lábio."
+},
+{
+"letra": "D",
+"texto": "nervo mentual; exige reparo imediato sempre."
+},
+{
+"letra": "E",
+"texto": "nervo facial; paralisia definitiva."
+}
+],
+"correta": "B",
+"comentario": "Lábio inferior e mento são inervados pelo alveolar inferior, via mentual. A maioria das lesões regride em semanas a meses."
+},
+{
+"id": "q99",
+"tema": "Farmacologia",
+"enunciado": "Para controle do edema após exodontia de terceiros molares, um protocolo comum é a administração de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "metronidazol tópico."
+},
+{
+"letra": "B",
+"texto": "amoxicilina por 14 dias."
+},
+{
+"letra": "C",
+"texto": "diazepam 10 mg após a cirurgia."
+},
+{
+"letra": "D",
+"texto": "dexametasona em dose única pré-operatória."
+},
+{
+"letra": "E",
+"texto": "ácido acetilsalicílico 1 g de 4 em 4 horas."
+}
+],
+"correta": "D",
+"comentario": "Corticoide em dose única, cerca de 1 hora antes, reduz edema e trismo com segurança."
+},
+{
+"id": "q100",
+"tema": "Estomatologia",
+"enunciado": "Paciente que fará radioterapia de cabeça e pescoço tem dentes com prognóstico ruim. A conduta recomendada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "extrair antes da radioterapia, de preferência com 2 a 3 semanas de antecedência para a cicatrização."
+},
+{
+"letra": "B",
+"texto": "instalar implantes imediatamente antes da radioterapia."
+},
+{
+"letra": "C",
+"texto": "fazer as extrações durante a radioterapia."
+},
+{
+"letra": "D",
+"texto": "manter os dentes e tratar só se doerem."
+},
+{
+"letra": "E",
+"texto": "extrair após o fim da radioterapia, quando a mucosa melhorar."
+}
+],
+"correta": "A",
+"comentario": "Extrações após radioterapia aumentam o risco de osteorradionecrose."
+}
+]
+},
+{
+"id": "pt-uel-obj",
+"tipo": "prova",
+"inst": "uel",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UEL · Prova objetiva",
+"sub": "25 questões de CTBMF no formato da prova objetiva da UEL, com a bibliografia do edital.",
+"fase": "Prova objetiva",
+"tempoMin": 180,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UEL · Prova objetiva",
+"sub": "25 questões de CTBMF no formato da prova objetiva da UEL, com a bibliografia do edital.",
+"itens": [
+"25 questões de múltipla escolha (A a E), como no gabarito de 2024/2025.",
+"Tempo: 3 horas. Na UEL, esta prova é eliminatória: a nota mínima é 5,0.",
+"Nenhum gabarito aparece antes de você entregar: é como no dia da prova.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador.",
+"Ao entregar, você vê a nota, o gabarito comentado de cada questão, e os erros vão para Meus erros."
+]
+}
+],
+"quiz": [
+{
+"id": "o1",
+"tema": "Acessos cirúrgicos",
+"enunciado": "No acesso à órbita pela pálpebra inferior, a complicação pós-operatória que ocorre com maior frequência na incisão subciliar, em comparação com a transconjuntival, é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "epífora por lesão do ducto lacrimonasal."
+},
+{
+"letra": "B",
+"texto": "anestesia do nervo supraorbital."
+},
+{
+"letra": "C",
+"texto": "paralisia do ramo marginal da mandíbula."
+},
+{
+"letra": "D",
+"texto": "ptose da pálpebra superior."
+},
+{
+"letra": "E",
+"texto": "ectrópio ou retração da pálpebra inferior."
+}
+],
+"correta": "E",
+"comentario": "A incisão subciliar tem cicatriz pouco visível, mas maior risco de ectrópio e escleral show. A transconjuntival quase não tem cicatriz."
+},
+{
+"id": "o2",
+"tema": "Acessos cirúrgicos",
+"enunciado": "No acesso pré-auricular à ATM, o ramo do nervo facial mais exposto a lesão é o:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ramo marginal da mandíbula."
+},
+{
+"letra": "B",
+"texto": "ramo temporal (frontal)."
+},
+{
+"letra": "C",
+"texto": "ramo bucal."
+},
+{
+"letra": "D",
+"texto": "nervo auriculotemporal motor."
+},
+{
+"letra": "E",
+"texto": "ramo cervical."
+}
+],
+"correta": "B",
+"comentario": "O ramo temporal cruza o arco zigomático. A dissecção profunda à camada superficial da fáscia temporal o protege."
+},
+{
+"id": "o3",
+"tema": "Acessos cirúrgicos",
+"enunciado": "No acesso coronal, para proteger o ramo frontal do nervo facial ao aproximar-se do arco zigomático, a dissecção deve passar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "profundamente à camada superficial da fáscia temporal profunda, no coxim adiposo, até o arco."
+},
+{
+"letra": "B",
+"texto": "no tecido subcutâneo, acima da fáscia temporoparietal."
+},
+{
+"letra": "C",
+"texto": "entre a gálea e o periósteo em toda a extensão, inclusive na região temporal, superficialmente à fáscia temporoparietal."
+},
+{
+"letra": "D",
+"texto": "abaixo do periósteo da escama temporal, cortando o músculo temporal."
+},
+{
+"letra": "E",
+"texto": "dentro do músculo temporal."
+}
+],
+"correta": "A",
+"comentario": "O ramo frontal corre na fáscia temporoparietal. Incisa-se a camada superficial da fáscia temporal profunda cerca de 2 cm acima do arco e segue-se por baixo dela."
+},
+{
+"id": "o4",
+"tema": "Acessos cirúrgicos",
+"enunciado": "O acesso retromandibular, usado para fraturas do colo e do ramo da mandíbula, tem como principal risco a lesão:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "do ducto de Wharton."
+},
+{
+"letra": "B",
+"texto": "de ramos do nervo facial, por passar através ou junto da glândula parótida."
+},
+{
+"letra": "C",
+"texto": "do nervo lingual."
+},
+{
+"letra": "D",
+"texto": "da artéria carótida comum."
+},
+{
+"letra": "E",
+"texto": "do nervo hipoglosso."
+}
+],
+"correta": "B",
+"comentario": "O acesso atravessa a parótida, onde se ramifica o nervo facial. A veia retromandibular também fica no trajeto."
+},
+{
+"id": "o5",
+"tema": "Fixação interna e biomecânica",
+"enunciado": "Pelos princípios de Champy, nas fraturas de ângulo mandibular sem cominuição, a fixação clássica com miniplaca única é feita:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "apenas com fixação maxilomandibular por 8 semanas."
+},
+{
+"letra": "B",
+"texto": "na borda inferior, com placa de reconstrução de 2,4 mm."
+},
+{
+"letra": "C",
+"texto": "com dois parafusos bicorticais sem placa."
+},
+{
+"letra": "D",
+"texto": "na face lingual da mandíbula."
+},
+{
+"letra": "E",
+"texto": "na linha oblíqua externa (borda superior), zona de tensão, com parafusos monocorticais."
+}
+],
+"correta": "E",
+"comentario": "Champy descreveu a linha ideal de osteossíntese: miniplaca na zona de tensão, com parafusos monocorticais."
+},
+{
+"id": "o6",
+"tema": "Fixação interna e biomecânica",
+"enunciado": "Na técnica do parafuso compressivo (lag screw), a compressão interfragmentária é obtida porque:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o parafuso tem rosca nos dois fragmentos."
+},
+{
+"letra": "B",
+"texto": "o parafuso é monocortical."
+},
+{
+"letra": "C",
+"texto": "o fragmento próximo à cabeça recebe um orifício de deslizamento, de diâmetro maior que a rosca, e só o fragmento distante é rosqueado."
+},
+{
+"letra": "D",
+"texto": "usa-se placa de compressão dinâmica."
+},
+{
+"letra": "E",
+"texto": "a cabeça do parafuso é cônica."
+}
+],
+"correta": "C",
+"comentario": "Com rosca só no fragmento distante, apertar o parafuso puxa um fragmento contra o outro."
+},
+{
+"id": "o7",
+"tema": "Fraturas de mandíbula",
+"enunciado": "Sobre o terceiro molar presente na linha de fratura do ângulo mandibular, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "deve ser removido quando impede a redução, está fraturado, tem lesão periapical, pericoronarite ou mobilidade, e pode ser mantido quando íntegro e sem infecção."
+},
+{
+"letra": "B",
+"texto": "deve ser sempre mantido, pois estabiliza a fratura."
+},
+{
+"letra": "C",
+"texto": "deve ser tratado endodonticamente antes da fixação."
+},
+{
+"letra": "D",
+"texto": "deve ser sempre removido no primeiro atendimento."
+},
+{
+"letra": "E",
+"texto": "sua presença contraindica a fixação interna."
+}
+],
+"correta": "A",
+"comentario": "A decisão é individual. Mantido íntegro, o dente pode até ajudar na redução."
+},
+{
+"id": "o8",
+"tema": "Fraturas do terço médio",
+"enunciado": "Nas fraturas naso-orbitoetmoidais, a classificação de Markowitz e Manson considera o tipo III quando:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "há cominuição do fragmento central, sem envolver a inserção do tendão."
+},
+{
+"letra": "B",
+"texto": "o fragmento central é único, grande, com tendão cantal medial inserido."
+},
+{
+"letra": "C",
+"texto": "há apenas fratura dos ossos próprios do nariz."
+},
+{
+"letra": "D",
+"texto": "há cominuição extensa do fragmento central com envolvimento ou avulsão da inserção do tendão cantal medial."
+},
+{
+"letra": "E",
+"texto": "a fratura é unilateral e sem deslocamento."
+}
+],
+"correta": "D",
+"comentario": "O tipo III exige reconstrução e, muitas vezes, cantopexia transnasal. Telecanto é o sinal clínico típico."
+},
+{
+"id": "o9",
+"tema": "Fraturas do terço médio",
+"enunciado": "Um sinal clínico que sugere fratura naso-orbitoetmoidal é a distância intercantal aumentada. Em adultos, considera-se fortemente sugestiva de telecanto a medida acima de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "20 mm."
+},
+{
+"letra": "B",
+"texto": "25 mm."
+},
+{
+"letra": "C",
+"texto": "30 mm."
+},
+{
+"letra": "D",
+"texto": "40 mm."
+},
+{
+"letra": "E",
+"texto": "60 mm."
+}
+],
+"correta": "D",
+"comentario": "A distância intercantal normal fica em torno de 30 mm; acima de 35 mm é suspeita e acima de 40 mm é diagnóstica."
+},
+{
+"id": "o10",
+"tema": "Fraturas de órbita",
+"enunciado": "São indicações de tratamento cirúrgico precoce nas fraturas do assoalho de órbita do adulto, EXCETO:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "hipoestesia isolada do nervo infraorbital, sem diplopia ou enoftalmo, com defeito pequeno."
+},
+{
+"letra": "B",
+"texto": "defeito extenso do assoalho, acima de cerca de 50% da área."
+},
+{
+"letra": "C",
+"texto": "diplopia persistente com teste de ducção forçada positivo."
+},
+{
+"letra": "D",
+"texto": "enoftalmo clinicamente significativo (maior que 2 mm)."
+},
+{
+"letra": "E",
+"texto": "encarceramento muscular com reflexo oculocardíaco."
+}
+],
+"correta": "A",
+"comentario": "A hipoestesia infraorbital isolada, com defeito pequeno, costuma ser tratada de forma conservadora."
+},
+{
+"id": "o11",
+"tema": "Fraturas do terço médio",
+"enunciado": "A fratura isolada do arco zigomático, com depressão e limitação de abertura bucal, é classicamente reduzida pelo acesso:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "transoral pelo fundo de vestíbulo inferior."
+},
+{
+"letra": "B",
+"texto": "de Risdon, submandibular."
+},
+{
+"letra": "C",
+"texto": "subciliar."
+},
+{
+"letra": "D",
+"texto": "coronal obrigatório."
+},
+{
+"letra": "E",
+"texto": "de Gillies, temporal, passando o elevador profundamente à fáscia temporal."
+}
+],
+"correta": "E",
+"comentario": "No acesso de Gillies, o elevador desliza sobre o músculo temporal, sob a fáscia, até a face interna do arco."
+},
+{
+"id": "o12",
+"tema": "Fraturas do terço médio",
+"enunciado": "Nas fraturas do seio frontal, o fator que mais indica obliteração do seio ou cranialização é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fratura linear da parede anterior sem deslocamento."
+},
+{
+"letra": "B",
+"texto": "comprometimento do ducto nasofrontal (via de drenagem) e/ou parede posterior cominuída e deslocada."
+},
+{
+"letra": "C",
+"texto": "fratura isolada dos ossos nasais."
+},
+{
+"letra": "D",
+"texto": "idade acima de 40 anos."
+},
+{
+"letra": "E",
+"texto": "presença de hematoma periorbitário."
+}
+],
+"correta": "B",
+"comentario": "A via de drenagem comprometida leva a mucocele; a parede posterior lesada envolve a dura-máter e pode levar à cranialização."
+},
+{
+"id": "o13",
+"tema": "Fraturas do terço médio",
+"enunciado": "Na fratura Le Fort I, o traço de fratura passa:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "pelas suturas frontozigomática e frontonasal."
+},
+{
+"letra": "B",
+"texto": "pelo assoalho da órbita e ossos nasais."
+},
+{
+"letra": "C",
+"texto": "acima dos ápices dentários, pela abertura piriforme, paredes do seio maxilar e terço inferior das lâminas pterigoides."
+},
+{
+"letra": "D",
+"texto": "apenas pelo processo alveolar de um lado."
+},
+{
+"letra": "E",
+"texto": "pelo arco zigomático e pela fissura orbital inferior."
+}
+],
+"correta": "C",
+"comentario": "A Le Fort I separa o palato e o processo alveolar do resto da face: é a fratura de Guérin."
+},
+{
+"id": "o14",
+"tema": "Atendimento ao politraumatizado",
+"enunciado": "Pelo ATLS, no atendimento inicial de paciente com trauma de face grave, a primeira prioridade é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "manutenção da via aérea com proteção da coluna cervical."
+},
+{
+"letra": "B",
+"texto": "avaliação neurológica pela escala de Glasgow."
+},
+{
+"letra": "C",
+"texto": "redução das fraturas de mandíbula."
+},
+{
+"letra": "D",
+"texto": "controle de hemorragias da face com sutura definitiva."
+},
+{
+"letra": "E",
+"texto": "radiografia panorâmica."
+}
+],
+"correta": "A",
+"comentario": "A sequência ABCDE começa por via aérea com restrição de movimento da coluna cervical."
+},
+{
+"id": "o15",
+"tema": "Atendimento ao politraumatizado",
+"enunciado": "Paciente com trauma de face abre os olhos somente à dor, emite palavras inapropriadas e localiza o estímulo doloroso. Pela escala de coma de Glasgow (sem a pupila), a pontuação é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "6."
+},
+{
+"letra": "B",
+"texto": "8."
+},
+{
+"letra": "C",
+"texto": "10."
+},
+{
+"letra": "D",
+"texto": "12."
+},
+{
+"letra": "E",
+"texto": "14."
+}
+],
+"correta": "C",
+"comentario": "Abertura ocular à dor = 2, palavras inapropriadas = 3, localiza a dor = 5. Total: 10."
+},
+{
+"id": "o16",
+"tema": "Deformidades dentofaciais",
+"enunciado": "Na osteotomia Le Fort I, após a fratura descendente (down fracture), a vascularização da maxila depende principalmente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "da artéria facial transversa."
+},
+{
+"letra": "B",
+"texto": "exclusivamente da artéria nasopalatina."
+},
+{
+"letra": "C",
+"texto": "da artéria maxilar e da artéria palatina descendente, sempre preservadas."
+},
+{
+"letra": "D",
+"texto": "do pedículo de tecidos moles palatino e vestibular, com a artéria palatina ascendente e o ramo faríngeo da artéria faríngea ascendente."
+},
+{
+"letra": "E",
+"texto": "da artéria infraorbital apenas."
+}
+],
+"correta": "D",
+"comentario": "Mesmo com lesão das palatinas descendentes, a maxila sobrevive pelo pedículo palatino de tecidos moles."
+},
+{
+"id": "o17",
+"tema": "Deformidades dentofaciais",
+"enunciado": "Na análise cefalométrica de Steiner, um ângulo ANB negativo sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "padrão esquelético Classe I."
+},
+{
+"letra": "B",
+"texto": "mordida aberta anterior obrigatoriamente."
+},
+{
+"letra": "C",
+"texto": "padrão esquelético Classe III."
+},
+{
+"letra": "D",
+"texto": "padrão esquelético Classe II."
+},
+{
+"letra": "E",
+"texto": "normalidade, pois o valor ideal é negativo."
+}
+],
+"correta": "C",
+"comentario": "ANB em torno de 2° é Classe I; acima de 4°, Classe II; negativo, Classe III."
+},
+{
+"id": "o18",
+"tema": "Deformidades dentofaciais",
+"enunciado": "Na sequência clássica do tratamento orto-cirúrgico, a ortodontia pré-cirúrgica tem como objetivo principal:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fazer contenção definitiva."
+},
+{
+"letra": "B",
+"texto": "corrigir apenas apinhamentos."
+},
+{
+"letra": "C",
+"texto": "dispensar a cirurgia."
+},
+{
+"letra": "D",
+"texto": "camuflar a discrepância esquelética."
+},
+{
+"letra": "E",
+"texto": "descompensar os dentes, alinhando e posicionando os incisivos sobre suas bases ósseas, mesmo que a má oclusão pareça piorar."
+}
+],
+"correta": "E",
+"comentario": "A descompensação expõe a discrepância esquelética real, que a cirurgia corrige."
+},
+{
+"id": "o19",
+"tema": "Osteomielite e osteonecroses",
+"enunciado": "Pelo critério da AAOMS (2022), para o diagnóstico de osteonecrose dos maxilares relacionada a medicamentos, o osso exposto ou sondável por fístula deve persistir por mais de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "1 semana."
+},
+{
+"letra": "B",
+"texto": "2 semanas."
+},
+{
+"letra": "C",
+"texto": "4 semanas."
+},
+{
+"letra": "D",
+"texto": "8 semanas."
+},
+{
+"letra": "E",
+"texto": "6 meses."
+}
+],
+"correta": "D",
+"comentario": "Também são exigidos uso atual ou prévio de antirreabsortivo ou antiangiogênico e ausência de radioterapia nos maxilares ou de metástase óssea local."
+},
+{
+"id": "o20",
+"tema": "Osteomielite e osteonecroses",
+"enunciado": "No tratamento clínico da osteorradionecrose dos maxilares, um protocolo farmacológico estudado e usado é a associação de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "metronidazol e cefalexina."
+},
+{
+"letra": "B",
+"texto": "pentoxifilina e tocoferol (vitamina E), com ou sem clodronato."
+},
+{
+"letra": "C",
+"texto": "bisfosfonato oral e corticoide."
+},
+{
+"letra": "D",
+"texto": "aciclovir e prednisona."
+},
+{
+"letra": "E",
+"texto": "heparina e ácido acetilsalicílico."
+}
+],
+"correta": "B",
+"comentario": "O protocolo PENTO atua na fibrose induzida pela radiação."
+},
+{
+"id": "o21",
+"tema": "Infecções odontogênicas",
+"enunciado": "Infecção que causa trismo intenso, com pouco edema externo, após bloqueio do nervo alveolar inferior ou a partir de terceiro molar inferior, sugere envolvimento do espaço:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "infraorbital."
+},
+{
+"letra": "B",
+"texto": "pterigomandibular."
+},
+{
+"letra": "C",
+"texto": "submentoniano."
+},
+{
+"letra": "D",
+"texto": "canino."
+},
+{
+"letra": "E",
+"texto": "bucal."
+}
+],
+"correta": "B",
+"comentario": "O espaço pterigomandibular fica entre o ramo e o músculo pterigoideo medial, por isso dá trismo com pouco aumento de volume externo."
+},
+{
+"id": "o22",
+"tema": "Infecções odontogênicas",
+"enunciado": "Paciente com infecção odontogênica apresenta disfagia, desvio da úvula para o lado oposto e aumento de volume na parede lateral da faringe. O espaço acometido e o risco principal são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "espaço laterofaríngeo; obstrução de via aérea e disseminação para espaços cervicais profundos e mediastino."
+},
+{
+"letra": "B",
+"texto": "espaço massetérico; anquilose."
+},
+{
+"letra": "C",
+"texto": "espaço canino; trombose do seio cavernoso apenas."
+},
+{
+"letra": "D",
+"texto": "espaço bucal; paralisia facial."
+},
+{
+"letra": "E",
+"texto": "espaço submentoniano; sialolitíase."
+}
+],
+"correta": "A",
+"comentario": "Do espaço laterofaríngeo a infecção pode passar ao retrofaríngeo e ao espaço \"do perigo\", até o mediastino."
+},
+{
+"id": "o23",
+"tema": "Anatomia",
+"enunciado": "Na exodontia de terceiro molar inferior, a incisão de alívio distal deve ser direcionada para vestibular porque:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "a artéria facial passa por lingual."
+},
+{
+"letra": "B",
+"texto": "o músculo masseter se insere por lingual."
+},
+{
+"letra": "C",
+"texto": "evita-se o nervo bucal."
+},
+{
+"letra": "D",
+"texto": "o nervo lingual pode estar no nível da crista ou acima dela, junto à cortical lingual."
+},
+{
+"letra": "E",
+"texto": "a cortical vestibular é mais fina."
+}
+],
+"correta": "D",
+"comentario": "O nervo lingual pode correr junto à cortical lingual na região do terceiro molar."
+},
+{
+"id": "o24",
+"tema": "Patologia",
+"enunciado": "Lesão óssea em adolescente com aspecto de \"vidro despolido\", margens mal definidas que se fundem ao osso normal e expansão da maxila, que tende a estabilizar após a puberdade, sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "cisto ósseo simples."
+},
+{
+"letra": "B",
+"texto": "ameloblastoma unicístico."
+},
+{
+"letra": "C",
+"texto": "displasia fibrosa."
+},
+{
+"letra": "D",
+"texto": "osteossarcoma."
+},
+{
+"letra": "E",
+"texto": "fibroma ossificante central."
+}
+],
+"correta": "C",
+"comentario": "O fibroma ossificante tem margens bem definidas e pode ser enucleado. Na displasia fibrosa, a cirurgia é reservada para correção estética ou funcional."
+},
+{
+"id": "o25",
+"tema": "Glândulas salivares",
+"enunciado": "O tumor de glândula salivar mais comum, mais frequente na parótida, é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "carcinoma adenoide cístico."
+},
+{
+"letra": "B",
+"texto": "carcinoma mucoepidermoide."
+},
+{
+"letra": "C",
+"texto": "tumor de Warthin."
+},
+{
+"letra": "D",
+"texto": "adenocarcinoma polimorfo."
+},
+{
+"letra": "E",
+"texto": "adenoma pleomórfico."
+}
+],
+"correta": "E",
+"comentario": "O adenoma pleomórfico é o tumor benigno mais comum. Entre os malignos, predomina o carcinoma mucoepidermoide."
+}
+]
+},
+{
+"id": "pt-uel-esp",
+"tipo": "prova",
+"inst": "uel",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UEL · Prova específica",
+"sub": "6 questões dissertativas de CTBMF e 1 de interpretação de texto técnico em inglês.",
+"fase": "Prova específica",
+"tempoMin": 180,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UEL · Prova específica",
+"sub": "6 questões dissertativas de CTBMF e 1 de interpretação de texto técnico em inglês.",
+"itens": [
+"6 dissertativas com itens a, b e c, no estilo da prova específica de 2023, mais 1 questão de inglês técnico.",
+"Tempo: 3 horas. É a fase de maior peso da seleção da UEL.",
+"Escreva cada resposta como na prova: conceito, classificação, diagnóstico, conduta e complicações.",
+"Depois de entregar, cada dissertativa mostra a resposta esperada e os pontos que a banca cobraria. Você marca o que incluiu e avalia sua resposta.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador."
+]
+}
+],
+"quiz": [
+{
+"id": "d1",
+"tipo": "disc",
+"tema": "Emergências médicas",
+"enunciado": "Durante uma exodontia, um paciente de 34 anos, epiléptico, apresenta perda súbita de consciência seguida de contrações tônico-clônicas generalizadas.\na) Descreva a conduta durante a crise.\nb) Quando a crise deve ser tratada com medicamento e qual a droga e via de escolha?\nc) O que fazer após o término da crise?",
+"pontos": [
+"Interromper o procedimento e retirar instrumentos e objetos da boca, sem introduzir nada entre os dentes",
+"Proteger o paciente de traumas, posicioná-lo com segurança (cadeira reclinada ou no chão) e afrouxar roupas",
+"Acionar o serviço de emergência e monitorar sinais vitais e o tempo de crise",
+"Crise acima de 5 minutos ou crises repetidas sem recuperação (estado de mal epiléptico): benzodiazepínico, como midazolam intramuscular ou intranasal, ou diazepam intravenoso",
+"Após a crise: decúbito lateral, aspirar secreções, oxigênio, avaliar a via aérea, aguardar recuperação da consciência (fase pós-ictal)",
+"Não liberar o paciente sozinho e registrar o ocorrido no prontuário"
+],
+"resposta": "Durante a crise, interrompe-se o atendimento, retiram-se instrumentos da boca sem introduzir objetos entre os dentes, protege-se o paciente de quedas e traumas e aciona-se o serviço de emergência, cronometrando a crise. Crises que duram mais de 5 minutos ou que se repetem sem recuperação da consciência configuram estado de mal epiléptico e são tratadas com benzodiazepínico (midazolam intramuscular ou intranasal, ou diazepam intravenoso). Terminada a crise, o paciente fica em decúbito lateral para evitar aspiração, recebe oxigênio e tem a via aérea e os sinais vitais monitorados durante a fase pós-ictal. Não deve ser liberado sozinho, e o episódio é registrado em prontuário."
+},
+{
+"id": "d2",
+"tipo": "disc",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Paciente de 52 anos, com fibrilação atrial, em uso de varfarina, precisa da exodontia de três molares inferiores.\na) Que exame laboratorial você solicita, quando, e qual valor permite o procedimento ambulatorial?\nb) Cite as medidas hemostáticas locais.\nc) Como conduzir um sangramento persistente no pós-operatório?",
+"pontos": [
+"INR recente (idealmente nas 24 horas anteriores, aceitável até 72 horas)",
+"INR dentro da faixa terapêutica (em geral até 3,0 a 3,5) permite exodontias com hemostasia local, sem suspender a varfarina",
+"Não suspender o anticoagulante por conta própria; contato com o médico se o INR estiver acima da faixa",
+"Cirurgia atraumática, curetagem do tecido de granulação, sutura e compressão com gaze",
+"Esponja de colágeno ou celulose oxidada no alvéolo e ácido tranexâmico (bochecho ou gaze embebida)",
+"Sangramento persistente: remover o coágulo malformado, irrigar, identificar a origem, anestesia local, compressão, materiais hemostáticos, nova sutura; avaliar INR e encaminhar se não controlar"
+],
+"resposta": "Solicita-se INR recente, idealmente do dia anterior. Com INR dentro da faixa terapêutica (em geral até 3,0 a 3,5), as exodontias podem ser feitas ambulatorialmente sem suspender a varfarina, pois a suspensão traz risco tromboembólico; valores acima disso pedem contato com o médico. O procedimento deve ser atraumático, com curetagem do tecido de granulação, materiais hemostáticos no alvéolo (esponja de colágeno, celulose oxidada), sutura, compressão e ácido tranexâmico. Diante de sangramento persistente, remove-se o coágulo malformado, irriga-se, identifica-se a origem e repetem-se anestesia, compressão, hemostáticos e sutura; o INR é reavaliado e, se não houver controle, o paciente é encaminhado ao hospital."
+},
+{
+"id": "d3",
+"tipo": "disc",
+"tema": "Fraturas de órbita",
+"enunciado": "Homem de 30 anos sofreu soco no olho direito há 3 dias. Apresenta equimose periorbitária, hipoestesia do lábio superior e da asa do nariz à direita e diplopia ao olhar para cima.\na) Qual a fratura mais provável e qual o exame de imagem indicado?\nb) Explique o mecanismo da diplopia e como confirmá-lo clinicamente.\nc) Quais são as indicações de tratamento cirúrgico e os materiais de reconstrução?",
+"pontos": [
+"Fratura do assoalho da órbita (blow-out), confirmada por tomografia computadorizada com cortes coronais e sagitais",
+"Hipoestesia pela lesão do nervo infraorbital no assoalho",
+"Diplopia por encarceramento do músculo reto inferior ou da periórbita, ou por edema e hematoma",
+"Teste de ducção forçada positivo indica restrição mecânica",
+"Indicações: diplopia persistente com restrição, enoftalmo acima de 2 mm, defeito extenso (mais de 50% do assoalho), encarceramento com reflexo oculocardíaco (urgência)",
+"Acessos transconjuntival ou subciliar; reconstrução com malha de titânio, placas pré-moldadas, enxerto autógeno ou materiais aloplásticos"
+],
+"resposta": "Trata-se provavelmente de fratura do assoalho da órbita do tipo blow-out, avaliada por tomografia com cortes coronais e sagitais. A hipoestesia decorre da lesão do nervo infraorbital, que corre no assoalho. A diplopia no olhar para cima pode resultar do encarceramento do reto inferior ou da periórbita no traço de fratura, ou apenas de edema e hematoma; o teste de ducção forçada positivo indica restrição mecânica. A cirurgia é indicada em diplopia persistente com restrição, enoftalmo clinicamente significativo (acima de 2 mm), defeitos extensos do assoalho e, com urgência, no encarceramento com reflexo oculocardíaco. Usa-se acesso transconjuntival ou subciliar, e o assoalho é reconstruído com malha de titânio, placas pré-moldadas, enxerto autógeno ou materiais aloplásticos."
+},
+{
+"id": "d4",
+"tipo": "disc",
+"tema": "Dentes inclusos",
+"enunciado": "Durante a remoção de terceiro molar superior incluso, o dente desaparece do campo operatório.\na) Para quais regiões ele pode ter sido deslocado?\nb) Como localizá-lo?\nc) Qual a conduta e como prevenir esse acidente?",
+"pontos": [
+"Deslocamento para o seio maxilar ou para a fossa infratemporal (via posterior e superior ao periósteo)",
+"Localização por tomografia computadorizada (ou radiografias em incidências diferentes)",
+"Tentativa imediata única de remoção, com boa visibilidade, se o dente estiver acessível",
+"No seio maxilar: remoção pelo alvéolo ou pela parede anterior (Caldwell-Luc), com fechamento da comunicação",
+"Na fossa infratemporal: se não for acessível, interromper, suturar e aguardar 4 a 6 semanas para fibrose fixar o dente, com remoção posterior guiada por tomografia",
+"Prevenção: retalho adequado, afastador posicionado distal à tuberosidade e força controlada de alavanca"
+],
+"resposta": "O terceiro molar superior pode ser deslocado para o seio maxilar ou para a fossa infratemporal. A localização é feita por tomografia computadorizada. Se o dente estiver visível e acessível, faz-se uma única tentativa de remoção imediata. No seio maxilar, a remoção é feita pelo alvéolo ampliado ou pela parede anterior (Caldwell-Luc), com fechamento da comunicação. Na fossa infratemporal, se não for possível removê-lo com segurança, interrompe-se o procedimento, sutura-se e aguarda-se a fibrose, por 4 a 6 semanas, para uma remoção planejada pela tomografia. A prevenção depende de retalho adequado, afastador posicionado atrás da tuberosidade e força controlada."
+},
+{
+"id": "d5",
+"tipo": "disc",
+"tema": "Infecções odontogênicas",
+"enunciado": "Paciente de 40 anos com aumento de volume submandibular à esquerda há 3 dias, a partir do dente 37, com febre de 38,8 °C, trismo de 20 mm e disfagia.\na) Quais critérios indicam internação hospitalar?\nb) Descreva o tratamento cirúrgico.\nc) Qual antibioticoterapia empírica você indica?",
+"pontos": [
+"Critérios de internação: febre alta, toxemia, trismo importante, disfagia, dispneia, infecção de espaços profundos ou progressão rápida, desidratação, imunossupressão ou doença sistêmica descompensada",
+"Avaliar a via aérea antes de tudo",
+"Tomografia com contraste para definir os espaços envolvidos",
+"Drenagem cirúrgica dos espaços acometidos (acesso extraoral submandibular), dreno e remoção da causa (exodontia do 37)",
+"Antibiótico intravenoso empírico: penicilina cristalina com metronidazol, clindamicina, ou ampicilina com sulbactam; ajustar pela cultura",
+"Hidratação, analgesia e controle glicêmico quando necessário"
+],
+"resposta": "Febre alta, toxemia, trismo importante, disfagia, dispneia, envolvimento de espaços profundos, progressão rápida, desidratação e comorbidades descompensadas indicam internação. A primeira avaliação é da via aérea. A tomografia com contraste define os espaços acometidos. O tratamento é cirúrgico: drenagem do espaço submandibular por acesso extraoral, com dreno, e remoção da causa, a exodontia do 37, associados a antibiótico intravenoso empírico, como penicilina cristalina com metronidazol, clindamicina ou ampicilina com sulbactam, ajustado pela cultura, além de hidratação e analgesia."
+},
+{
+"id": "d6",
+"tipo": "disc",
+"tema": "Deformidades dentofaciais",
+"enunciado": "Mulher de 22 anos, Classe III esquelética, com perfil côncavo, terço médio deficiente e mento proeminente.\na) Quais exames compõem a avaliação para o planejamento?\nb) Explique a sequência do tratamento orto-cirúrgico.\nc) Quais osteotomias podem ser indicadas e cite uma complicação de cada uma.",
+"pontos": [
+"Exame clínico facial (perfil, terços, linha média, exposição de incisivos), modelos, fotografias, telerradiografia com cefalometria, panorâmica e tomografia",
+"Planejamento virtual ou cirurgia de modelos com guias (splints)",
+"Ortodontia pré-cirúrgica para descompensação dentária",
+"Cirurgia, seguida de ortodontia pós-cirúrgica de finalização e contenção",
+"Avanço de maxila por osteotomia Le Fort I: complicações como sangramento, necrose avascular ou lesão do nervo infraorbital",
+"Recuo de mandíbula por osteotomia sagital bilateral do ramo: lesão do nervo alveolar inferior, fratura desfavorável (split ruim), recidiva"
+],
+"resposta": "A avaliação inclui exame clínico facial, fotografias, modelos, telerradiografia com análise cefalométrica, panorâmica e tomografia, com planejamento virtual ou em articulador e confecção de guias cirúrgicos. O tratamento começa com ortodontia pré-cirúrgica para descompensar os dentes, segue com a cirurgia e termina com ortodontia pós-cirúrgica e contenção. Como o problema envolve deficiência maxilar e prognatismo, pode-se indicar avanço da maxila por Le Fort I, com risco de sangramento, necrose avascular e lesão do nervo infraorbital, associado ou não a recuo mandibular por osteotomia sagital bilateral do ramo, cujas complicações incluem lesão do nervo alveolar inferior, fratura desfavorável e recidiva. A mentoplastia pode complementar o perfil."
+},
+{
+"id": "d7",
+"tipo": "disc",
+"tema": "Inglês técnico",
+"enunciado": "Leia o texto, escrito para esta prova de treino, e responda em português.\n\"Coronectomy is a surgical alternative to complete removal of mandibular third molars whose roots are in close relationship with the inferior alveolar canal. The crown is sectioned and removed approximately 2 to 3 mm below the alveolar crest, while the roots are intentionally left in place. By avoiding manipulation of the roots, the technique aims to reduce the risk of inferior alveolar nerve injury. Coronectomy is contraindicated when the tooth is mobile, when there is active infection involving the roots, or when the roots are associated with a cystic lesion. Root migration away from the canal is commonly observed during follow-up, and a second surgery to remove the roots is seldom required.\"\na) Traduza a segunda frase do texto.\nb) Qual é o objetivo da técnica e quais são as suas contraindicações citadas?\nc) O que o texto informa sobre o acompanhamento pós-operatório?",
+"pontos": [
+"Tradução: a coroa é seccionada e removida cerca de 2 a 3 mm abaixo da crista alveolar, enquanto as raízes são deixadas no lugar intencionalmente",
+"Objetivo: reduzir o risco de lesão do nervo alveolar inferior, evitando manipular as raízes próximas ao canal",
+"Contraindicações: dente com mobilidade, infecção ativa envolvendo as raízes e raízes associadas a lesão cística",
+"Acompanhamento: as raízes costumam migrar, afastando-se do canal, e raramente é preciso uma segunda cirurgia para removê-las"
+],
+"resposta": "a) A coroa é seccionada e removida a aproximadamente 2 a 3 mm abaixo da crista alveolar, enquanto as raízes são deixadas no lugar de forma intencional. b) A coronectomia busca reduzir o risco de lesão do nervo alveolar inferior, pois evita manipular raízes muito próximas ao canal; é contraindicada quando o dente tem mobilidade, quando há infecção ativa envolvendo as raízes ou quando as raízes estão associadas a lesão cística. c) No acompanhamento, é comum observar a migração das raízes para longe do canal, e raramente é necessária uma segunda cirurgia para removê-las."
+}
+]
+},
+{
+"id": "pt-uem-1",
+"tipo": "prova",
+"inst": "uem",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UEM · 1ª etapa",
+"sub": "Prova objetiva de CTBMF no estilo da UEM, com casos, imagem e conduta.",
+"fase": "1ª etapa: prova objetiva",
+"tempoMin": 120,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UEM · 1ª etapa",
+"sub": "Prova objetiva de CTBMF no estilo da UEM, com casos, imagem e conduta.",
+"itens": [
+"30 questões de múltipla escolha. A UEM não divulga o caderno de questões; o número de questões e o tempo são uma estimativa para treino.",
+"Tempo sugerido: 2 horas.",
+"Nenhum gabarito aparece antes de você entregar: é como no dia da prova.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador.",
+"Ao entregar, você vê a nota, o gabarito comentado de cada questão, e os erros vão para Meus erros."
+]
+}
+],
+"quiz": [
+{
+"id": "m1",
+"tema": "Anatomia",
+"enunciado": "O forame mentual localiza-se, na maioria dos adultos:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "entre os ápices dos pré-molares inferiores ou abaixo do ápice do segundo pré-molar."
+},
+{
+"letra": "B",
+"texto": "na face lingual da mandíbula."
+},
+{
+"letra": "C",
+"texto": "entre os ápices dos incisivos central e lateral inferiores."
+},
+{
+"letra": "D",
+"texto": "abaixo do ápice do canino inferior."
+},
+{
+"letra": "E",
+"texto": "abaixo da raiz mesial do primeiro molar, na borda inferior."
+}
+],
+"correta": "A",
+"comentario": "O forame mentual fica, em geral, entre os pré-molares ou sob o segundo. Incisões verticais nessa região exigem cuidado."
+},
+{
+"id": "m2",
+"tema": "Anestesia local",
+"enunciado": "Na técnica de Gow-Gates, o alvo da agulha é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "a tuberosidade maxilar."
+},
+{
+"letra": "B",
+"texto": "a face lateral do colo do côndilo, logo abaixo da inserção do músculo pterigoideo lateral."
+},
+{
+"letra": "C",
+"texto": "a incisura sigmoide, por via extraoral."
+},
+{
+"letra": "D",
+"texto": "o forame mentual."
+},
+{
+"letra": "E",
+"texto": "o forame mandibular, como na técnica convencional."
+}
+],
+"correta": "B",
+"comentario": "Com a boca bem aberta, a Gow-Gates anestesia o nervo mandibular de forma mais alta, com menor índice de aspiração positiva."
+},
+{
+"id": "m3",
+"tema": "Anestesia local",
+"enunciado": "Bloqueio do nervo alveolar inferior bem executado, com lábio anestesiado, mas sem anestesia pulpar completa do primeiro molar inferior. Uma das causas e a conduta complementar são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ausência do nervo lingual; bloqueio do bucal."
+},
+{
+"letra": "B",
+"texto": "injeção intravascular; aplicar calor."
+},
+{
+"letra": "C",
+"texto": "lesão do nervo facial; nova injeção no forame mentual."
+},
+{
+"letra": "D",
+"texto": "inervação acessória pelo nervo milo-hióideo; infiltração na face lingual, abaixo do ápice."
+},
+{
+"letra": "E",
+"texto": "anestésico vencido; nenhuma conduta."
+}
+],
+"correta": "D",
+"comentario": "Fibras do milo-hióideo podem inervar molares inferiores. Também se pode recorrer a intraligamentar ou intraóssea."
+},
+{
+"id": "m4",
+"tema": "Anestesia local",
+"enunciado": "Paciente relata, dois dias após bloqueio do nervo alveolar inferior, dificuldade e dor para abrir a boca. A causa mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "parestesia do nervo lingual."
+},
+{
+"letra": "B",
+"texto": "alergia ao anestésico."
+},
+{
+"letra": "C",
+"texto": "paralisia facial transitória."
+},
+{
+"letra": "D",
+"texto": "luxação de ATM."
+},
+{
+"letra": "E",
+"texto": "trauma ou hematoma no músculo pterigoideo medial (trismo pós-anestésico)."
+}
+],
+"correta": "E",
+"comentario": "O trismo pós-anestésico é tratado com calor úmido, analgésico, anti-inflamatório e fisioterapia de abertura."
+},
+{
+"id": "m5",
+"tema": "Cirurgia oral",
+"enunciado": "Sobre o uso de alavancas (extratores) em exodontias, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "devem ser usadas sempre por lingual na mandíbula."
+},
+{
+"letra": "B",
+"texto": "dispensam o uso de força controlada."
+},
+{
+"letra": "C",
+"texto": "são contraindicadas em raízes residuais."
+},
+{
+"letra": "D",
+"texto": "funcionam pelos princípios de alavanca, cunha e roda-eixo, com apoio sempre em osso e nunca em dente vizinho que não será extraído."
+},
+{
+"letra": "E",
+"texto": "podem apoiar-se no dente vizinho como fulcro."
+}
+],
+"correta": "D",
+"comentario": "Apoiar a alavanca no dente vizinho pode luxá-lo ou fraturá-lo."
+},
+{
+"id": "m6",
+"tema": "Complicações em exodontia",
+"enunciado": "Durante a odontossecção de terceiro molar inferior com caneta de alta rotação a ar, surge aumento de volume súbito na face, com crepitação à palpação, sem dor intensa. O diagnóstico e a prevenção são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "reação alérgica; anti-histamínico."
+},
+{
+"letra": "B",
+"texto": "enfisema subcutâneo; usar peça de mão ou motor que não lance ar no campo operatório."
+},
+{
+"letra": "C",
+"texto": "hematoma; aplicar calor."
+},
+{
+"letra": "D",
+"texto": "angioedema hereditário; corticoide."
+},
+{
+"letra": "E",
+"texto": "celulite; drenagem imediata."
+}
+],
+"correta": "B",
+"comentario": "O ar comprimido dissecando os tecidos causa crepitação. Na maioria dos casos regride em dias, com antibiótico profilático pelo risco de infecção."
+},
+{
+"id": "m7",
+"tema": "Complicações em exodontia",
+"enunciado": "O sangramento que reaparece entre 5 e 10 dias após a exodontia, geralmente associado a infecção e destruição do coágulo, é chamado de hemorragia:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "secundária."
+},
+{
+"letra": "B",
+"texto": "capilar fisiológica."
+},
+{
+"letra": "C",
+"texto": "primária."
+},
+{
+"letra": "D",
+"texto": "intermediária ou reacionária."
+},
+{
+"letra": "E",
+"texto": "arterial imediata."
+}
+],
+"correta": "A",
+"comentario": "Primária: durante o procedimento. Intermediária: nas primeiras 24 horas, quando passa o efeito do vasoconstritor. Secundária: dias depois."
+},
+{
+"id": "m8",
+"tema": "Infecções odontogênicas",
+"enunciado": "Comparando celulite e abscesso nas infecções odontogênicas, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o abscesso tem duração mais curta e dor difusa."
+},
+{
+"letra": "B",
+"texto": "a celulite é bem delimitada, flutuante e contém pus."
+},
+{
+"letra": "C",
+"texto": "ambos têm a mesma conduta, apenas com antibiótico."
+},
+{
+"letra": "D",
+"texto": "o abscesso é mais grave que a celulite em todos os casos."
+},
+{
+"letra": "E",
+"texto": "a celulite tem bordas difusas, consistência endurecida e dor generalizada; o abscesso é localizado, flutuante e contém pus."
+}
+],
+"correta": "E",
+"comentario": "A celulite pode progredir rapidamente e é potencialmente mais perigosa. O abscesso exige drenagem."
+},
+{
+"id": "m9",
+"tema": "Infecções odontogênicas",
+"enunciado": "A microbiota das infecções odontogênicas é tipicamente:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "viral."
+},
+{
+"letra": "B",
+"texto": "exclusivamente por bacilos gram-negativos aeróbios."
+},
+{
+"letra": "C",
+"texto": "exclusivamente fúngica."
+},
+{
+"letra": "D",
+"texto": "mista, com predomínio de estreptococos aeróbios e anaeróbios estritos."
+},
+{
+"letra": "E",
+"texto": "monomicrobiana, por Staphylococcus aureus."
+}
+],
+"correta": "D",
+"comentario": "Por isso a amoxicilina continua sendo primeira escolha, com metronidazol ou clindamicina em casos mais graves."
+},
+{
+"id": "m10",
+"tema": "Infecções odontogênicas",
+"enunciado": "Infecção originada em molar superior, cujos ápices ficam acima da inserção do músculo bucinador, dissemina-se preferencialmente para o espaço:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "bucal (vestibular), com aumento de volume na bochecha."
+},
+{
+"letra": "B",
+"texto": "submentoniano."
+},
+{
+"letra": "C",
+"texto": "sublingual."
+},
+{
+"letra": "D",
+"texto": "laterofaríngeo, sempre."
+},
+{
+"letra": "E",
+"texto": "massetérico."
+}
+],
+"correta": "A",
+"comentario": "Abaixo da inserção do bucinador, o pus drena para o fundo de vestíbulo; acima, para o espaço bucal."
+},
+{
+"id": "m11",
+"tema": "Infecções odontogênicas",
+"enunciado": "Paciente apresenta aumento de volume endurecido na região submandibular, com múltiplas fístulas que drenam secreção com grânulos amarelados, de evolução lenta, após exodontia. O diagnóstico e o tratamento são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "tuberculose; esquema tríplice."
+},
+{
+"letra": "B",
+"texto": "actinomicose cervicofacial; drenagem, remoção do tecido necrótico e penicilina por período prolongado."
+},
+{
+"letra": "C",
+"texto": "sialolitíase; remoção do cálculo."
+},
+{
+"letra": "D",
+"texto": "paracoccidioidomicose; anfotericina."
+},
+{
+"letra": "E",
+"texto": "carcinoma; ressecção."
+}
+],
+"correta": "B",
+"comentario": "Os \"grânulos de enxofre\" são colônias de Actinomyces."
+},
+{
+"id": "m12",
+"tema": "Infecções odontogênicas",
+"enunciado": "Na pericoronarite aguda de terceiro molar inferior parcialmente irrompido, sem sinais sistêmicos, a conduta inicial adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ulectomia com bisturi elétrico na fase aguda."
+},
+{
+"letra": "B",
+"texto": "exodontia imediata sob anestesia geral."
+},
+{
+"letra": "C",
+"texto": "irrigação sob o capuz, remoção do trauma pelo antagonista quando presente, orientações de higiene e analgesia; exodontia após a fase aguda."
+},
+{
+"letra": "D",
+"texto": "antibiótico por 21 dias, sem intervenção local."
+},
+{
+"letra": "E",
+"texto": "apenas bochecho com água oxigenada."
+}
+],
+"correta": "C",
+"comentario": "Antibiótico é reservado a casos com trismo importante, febre ou disseminação."
+},
+{
+"id": "m13",
+"tema": "Trauma dentoalveolar",
+"enunciado": "Na fratura do processo alveolar anterior com deslocamento do segmento dentado, após a redução, a contenção recomendada pela IADT dura cerca de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "7 dias."
+},
+{
+"letra": "B",
+"texto": "2 semanas."
+},
+{
+"letra": "C",
+"texto": "4 semanas."
+},
+{
+"letra": "D",
+"texto": "3 meses."
+},
+{
+"letra": "E",
+"texto": "6 meses."
+}
+],
+"correta": "C",
+"comentario": "Fratura alveolar e luxação lateral: cerca de 4 semanas. Avulsão e luxação extrusiva: cerca de 2 semanas."
+},
+{
+"id": "m14",
+"tema": "Fraturas de mandíbula",
+"enunciado": "Uma fratura de ângulo mandibular é considerada desfavorável horizontalmente quando:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o traço impede o deslocamento muscular, mantendo os fragmentos unidos."
+},
+{
+"letra": "B",
+"texto": "há dente na linha de fratura."
+},
+{
+"letra": "C",
+"texto": "ocorre em criança."
+},
+{
+"letra": "D",
+"texto": "a fratura é exposta à cavidade oral."
+},
+{
+"letra": "E",
+"texto": "a direção do traço permite que os músculos elevadores desloquem o fragmento proximal para cima, afastando os fragmentos."
+}
+],
+"correta": "E",
+"comentario": "A favorabilidade depende de o traço resistir ou não à tração dos músculos."
+},
+{
+"id": "m15",
+"tema": "Fraturas de mandíbula",
+"enunciado": "A equimose no assoalho bucal (sublingual) após trauma é sinal bastante sugestivo de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fratura do côndilo."
+},
+{
+"letra": "B",
+"texto": "fratura do arco zigomático."
+},
+{
+"letra": "C",
+"texto": "luxação da ATM."
+},
+{
+"letra": "D",
+"texto": "fratura de órbita."
+},
+{
+"letra": "E",
+"texto": "fratura do corpo ou da região anterior da mandíbula, com ruptura do periósteo lingual."
+}
+],
+"correta": "E",
+"comentario": "A equimose sublingual é considerada um sinal quase patognomônico de fratura mandibular anterior ou de corpo."
+},
+{
+"id": "m16",
+"tema": "Fraturas de mandíbula",
+"enunciado": "Paciente após queda sobre o mento apresenta mordida aberta anterior, contato apenas nos molares e retrusão da mandíbula. O quadro sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "fratura bilateral de côndilos."
+},
+{
+"letra": "B",
+"texto": "fratura de sínfise isolada."
+},
+{
+"letra": "C",
+"texto": "fratura do processo coronoide."
+},
+{
+"letra": "D",
+"texto": "fratura unilateral de côndilo."
+},
+{
+"letra": "E",
+"texto": "luxação unilateral da ATM."
+}
+],
+"correta": "A",
+"comentario": "Na fratura bilateral, o ramo encurta dos dois lados. Na unilateral, a mandíbula desvia para o lado fraturado, com contato prematuro desse lado."
+},
+{
+"id": "m17",
+"tema": "Imagem",
+"enunciado": "Para avaliar fratura do complexo zigomático e do seio maxilar em radiografia convencional, a incidência clássica é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "telerradiografia lateral."
+},
+{
+"letra": "B",
+"texto": "panorâmica."
+},
+{
+"letra": "C",
+"texto": "incidência de Waters (occipitomentoniana)."
+},
+{
+"letra": "D",
+"texto": "oclusal total da mandíbula."
+},
+{
+"letra": "E",
+"texto": "periapical da região de molares."
+}
+],
+"correta": "C",
+"comentario": "A tomografia computadorizada é hoje o exame de escolha para o terço médio; Waters é a radiografia convencional clássica."
+},
+{
+"id": "m18",
+"tema": "Patologia",
+"enunciado": "Mulher de 18 anos com lesão radiolúcida multilocular na região anterior da mandíbula, que cruza a linha média e desloca dentes. A biópsia mostra células gigantes multinucleadas em estroma fibroso. Antes de fechar o diagnóstico de lesão central de células gigantes, deve-se descartar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "hipotireoidismo congênito."
+},
+{
+"letra": "B",
+"texto": "doença de Addison."
+},
+{
+"letra": "C",
+"texto": "anemia ferropriva."
+},
+{
+"letra": "D",
+"texto": "hiperparatireoidismo (tumor marrom), dosando cálcio, fósforo e paratormônio."
+},
+{
+"letra": "E",
+"texto": "diabetes."
+}
+],
+"correta": "D",
+"comentario": "O tumor marrom do hiperparatireoidismo é histologicamente indistinguível da lesão central de células gigantes."
+},
+{
+"id": "m19",
+"tema": "Patologia",
+"enunciado": "Sobre as lesões radiolúcidas periapicais de origem inflamatória, é correto afirmar:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o cisto radicular ocorre em dentes vitais."
+},
+{
+"letra": "B",
+"texto": "granuloma e cisto radicular só são distinguidos com segurança pelo exame histopatológico."
+},
+{
+"letra": "C",
+"texto": "o granuloma periapical não regride com tratamento endodôntico."
+},
+{
+"letra": "D",
+"texto": "a radiografia distingue com segurança cisto de granuloma pelo tamanho."
+},
+{
+"letra": "E",
+"texto": "toda lesão periapical exige cirurgia."
+}
+],
+"correta": "B",
+"comentario": "Lesões maiores sugerem cisto, mas não confirmam. O tratamento endodôntico é a primeira opção para ambos."
+},
+{
+"id": "m20",
+"tema": "Patologia",
+"enunciado": "Imagem radiolúcida bem delimitada, em forma de coração, na linha média da maxila, entre os ápices dos incisivos centrais superiores, que respondem positivamente aos testes de sensibilidade, sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ameloblastoma."
+},
+{
+"letra": "B",
+"texto": "cisto radicular."
+},
+{
+"letra": "C",
+"texto": "cisto globulomaxilar verdadeiro."
+},
+{
+"letra": "D",
+"texto": "cisto do ducto nasopalatino."
+},
+{
+"letra": "E",
+"texto": "granuloma periapical."
+}
+],
+"correta": "D",
+"comentario": "Como os dentes são vitais, a origem não é endodôntica. O tratamento é a enucleação."
+},
+{
+"id": "m21",
+"tema": "Patologia",
+"enunciado": "Jovem de 16 anos tem achado radiográfico de lesão radiolúcida na mandíbula, com contorno festonado entre as raízes, dentes vitais e sem expansão. Na cirurgia, encontra-se uma cavidade vazia. O diagnóstico e a conduta são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "cisto ósseo simples (traumático); exploração e curetagem das paredes, que induzem sangramento e reparo."
+},
+{
+"letra": "B",
+"texto": "ceratocisto; enucleação com Carnoy."
+},
+{
+"letra": "C",
+"texto": "ameloblastoma; ressecção."
+},
+{
+"letra": "D",
+"texto": "cisto residual; marsupialização."
+},
+{
+"letra": "E",
+"texto": "mixoma; ressecção com margem."
+}
+],
+"correta": "A",
+"comentario": "A cavidade vazia, sem revestimento epitelial, é característica do cisto ósseo simples."
+},
+{
+"id": "m22",
+"tema": "Patologia",
+"enunciado": "Criança de 11 anos com canino superior retido apresenta, sobre ele, imagem com várias pequenas estruturas semelhantes a dentes, envoltas por halo radiolúcido. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "tumor odontogênico adenomatoide."
+},
+{
+"letra": "B",
+"texto": "fibroma ameloblástico."
+},
+{
+"letra": "C",
+"texto": "odontoma complexo."
+},
+{
+"letra": "D",
+"texto": "cementoblastoma."
+},
+{
+"letra": "E",
+"texto": "odontoma composto."
+}
+],
+"correta": "E",
+"comentario": "O odontoma composto tem dentículos reconhecíveis e é mais comum na região anterior da maxila. O complexo é uma massa amorfa, mais em região posterior."
+},
+{
+"id": "m23",
+"tema": "Cistos dos maxilares",
+"enunciado": "O ceratocisto odontogênico tem alta taxa de recidiva. Entre as estratégias de tratamento usadas para reduzir esse risco, está:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "exodontia dos dentes vizinhos, sem abordar a lesão."
+},
+{
+"letra": "B",
+"texto": "enucleação associada a ostectomia periférica ou aplicação de solução de Carnoy, ou descompressão seguida de enucleação."
+},
+{
+"letra": "C",
+"texto": "apenas antibiótico."
+},
+{
+"letra": "D",
+"texto": "curetagem simples sem acompanhamento."
+},
+{
+"letra": "E",
+"texto": "radioterapia adjuvante."
+}
+],
+"correta": "B",
+"comentario": "Cistos-satélites e a cápsula fina e friável explicam a recidiva. O acompanhamento deve durar anos."
+},
+{
+"id": "m24",
+"tema": "Biópsias",
+"enunciado": "A peça de biópsia deve ser fixada em:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "formol a 40% puro."
+},
+{
+"letra": "B",
+"texto": "água destilada."
+},
+{
+"letra": "C",
+"texto": "formol a 10%, em volume de 10 a 20 vezes o da peça."
+},
+{
+"letra": "D",
+"texto": "álcool a 70%, em pote fechado sem líquido."
+},
+{
+"letra": "E",
+"texto": "soro fisiológico, em volume igual ao da peça."
+}
+],
+"correta": "C",
+"comentario": "O soro não fixa o tecido. Volume insuficiente de formol leva à autólise."
+},
+{
+"id": "m25",
+"tema": "Glândulas salivares",
+"enunciado": "Aumento de volume cervical submandibular, mole e indolor, associado a lesão azulada no assoalho bucal, compatível com rânula que atravessou o músculo milo-hióideo, tem como tratamento de escolha:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "radioterapia."
+},
+{
+"letra": "B",
+"texto": "aspiração repetida."
+},
+{
+"letra": "C",
+"texto": "antibiótico por 30 dias."
+},
+{
+"letra": "D",
+"texto": "remoção da glândula sublingual de origem, com drenagem da lesão."
+},
+{
+"letra": "E",
+"texto": "remoção da glândula submandibular apenas."
+}
+],
+"correta": "D",
+"comentario": "A rânula mergulhante se origina, em geral, da glândula sublingual; removê-la reduz a recidiva."
+},
+{
+"id": "m26",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Paciente com angina estável que limita parcialmente suas atividades, mas não o incapacita, é classificado pela American Society of Anesthesiologists (ASA) como:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "ASA I."
+},
+{
+"letra": "B",
+"texto": "ASA II."
+},
+{
+"letra": "C",
+"texto": "ASA III."
+},
+{
+"letra": "D",
+"texto": "ASA IV."
+},
+{
+"letra": "E",
+"texto": "ASA V."
+}
+],
+"correta": "C",
+"comentario": "ASA III: doença sistêmica grave, que limita a atividade, mas não incapacita. ASA IV: doença que ameaça a vida constantemente."
+},
+{
+"id": "m27",
+"tema": "Dentes inclusos",
+"enunciado": "O momento considerado mais favorável para a remoção profilática de terceiros molares, quando indicada, costuma ser quando:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "o dente já causou reabsorção do segundo molar."
+},
+{
+"letra": "B",
+"texto": "somente a cripta óssea está presente, sem coroa."
+},
+{
+"letra": "C",
+"texto": "o paciente tem mais de 60 anos."
+},
+{
+"letra": "D",
+"texto": "a raiz está completamente formada, após os 40 anos."
+},
+{
+"letra": "E",
+"texto": "há formação de cerca de um terço a dois terços das raízes, em adultos jovens."
+}
+],
+"correta": "E",
+"comentario": "Nessa fase, o osso é menos denso, as raízes ainda não estão totalmente formadas e a recuperação é melhor."
+},
+{
+"id": "m28",
+"tema": "Imagem",
+"enunciado": "Radiopacidade difusa periapical, sem halo radiolúcido, junto ao ápice de molar inferior com pulpite crônica ou cárie profunda, sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "cementoblastoma."
+},
+{
+"letra": "B",
+"texto": "osteíte condensante."
+},
+{
+"letra": "C",
+"texto": "osteossarcoma."
+},
+{
+"letra": "D",
+"texto": "displasia fibrosa."
+},
+{
+"letra": "E",
+"texto": "odontoma complexo."
+}
+],
+"correta": "B",
+"comentario": "A osteíte condensante é reação óssea a inflamação pulpar crônica e tende a regredir após o tratamento."
+},
+{
+"id": "m29",
+"tema": "Imagem",
+"enunciado": "Mulher de 45 anos apresenta, em radiografia de rotina, lesões nos ápices dos incisivos inferiores, inicialmente radiolúcidas e depois mistas e radiopacas, com dentes vitais e assintomáticos. O diagnóstico e a conduta são:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "cementoblastoma; exodontia."
+},
+{
+"letra": "B",
+"texto": "carcinoma metastático; biópsia imediata em todos os casos."
+},
+{
+"letra": "C",
+"texto": "displasia cemento-óssea periapical; apenas acompanhamento, sem tratamento endodôntico."
+},
+{
+"letra": "D",
+"texto": "osteomielite; antibiótico prolongado."
+},
+{
+"letra": "E",
+"texto": "cistos radiculares; tratamento endodôntico de todos os incisivos."
+}
+],
+"correta": "C",
+"comentario": "Com dentes vitais, a endodontia é desnecessária. É mais comum em mulheres de meia-idade."
+},
+{
+"id": "m30",
+"tema": "Patologia",
+"enunciado": "Paciente de 60 anos, com história de câncer de mama, relata dormência súbita no lábio inferior e no mento, sem causa odontológica aparente. Essa \"síndrome do mento dormente\" deve levantar suspeita de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "metástase ou neoplasia maligna na mandíbula ou na base do crânio."
+},
+{
+"letra": "B",
+"texto": "deficiência de vitamina C."
+},
+{
+"letra": "C",
+"texto": "gengivite."
+},
+{
+"letra": "D",
+"texto": "alergia a anestésico."
+},
+{
+"letra": "E",
+"texto": "bruxismo."
+}
+],
+"correta": "A",
+"comentario": "A parestesia do mentual sem causa aparente é um sinal de alerta para malignidade e exige investigação por imagem."
+}
+]
+},
+{
+"id": "pt-uem-2",
+"tipo": "prova",
+"inst": "uem",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UEM · 2ª etapa",
+"sub": "4 casos clínicos projetados, com descrição de imagem, para responder por escrito.",
+"fase": "2ª etapa: prova teórica",
+"tempoMin": 120,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UEM · 2ª etapa",
+"sub": "4 casos clínicos projetados, com descrição de imagem, para responder por escrito.",
+"itens": [
+"4 casos no estilo da projeção de casos clínicos que a UEM já aplicou.",
+"Tempo sugerido: 2 horas, cerca de 30 minutos por caso.",
+"Escreva cada resposta como na prova: conceito, classificação, diagnóstico, conduta e complicações.",
+"Depois de entregar, cada dissertativa mostra a resposta esperada e os pontos que a banca cobraria. Você marca o que incluiu e avalia sua resposta.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador."
+]
+}
+],
+"quiz": [
+{
+"id": "c1",
+"tipo": "disc",
+"tema": "Dentes inclusos",
+"enunciado": "Projeção de caso: homem de 24 anos com indicação de exodontia do dente 48 por pericoronarites de repetição. A tomografia mostra o canal mandibular em contato com a face lingual das raízes, com perda da cortical do canal e estreitamento local das raízes.\na) Descreva os achados e o que eles significam.\nb) Quais condutas cirúrgicas são possíveis? Justifique a escolha.\nc) Como você orienta o paciente sobre riscos e como registra essa orientação?",
+"pontos": [
+"Achados: íntimo contato raiz-canal, com perda da cortical do canal e estreitamento das raízes, indicando alto risco de lesão do nervo alveolar inferior",
+"Opção 1: exodontia completa com técnica cuidadosa (odontossecção, osteotomia mínima, evitar pressão apical)",
+"Opção 2: coronectomia, se o dente não tiver infecção ativa nas raízes, mobilidade ou lesão associada",
+"Justificar a escolha pelo risco neural e pelas condições do dente",
+"Explicar risco de parestesia temporária ou permanente de lábio e mento, alveolite, infecção e, na coronectomia, possível segunda cirurgia",
+"Termo de consentimento livre e esclarecido assinado e registro no prontuário"
+],
+"resposta": "A tomografia mostra contato íntimo entre as raízes e o canal mandibular, com perda da cortical do canal e estreitamento das raízes, sinais de alto risco de lesão do nervo alveolar inferior. As opções são a exodontia completa com técnica cuidadosa, com odontossecção, osteotomia mínima e sem pressionar as raízes contra o canal, ou a coronectomia, que remove a coroa e mantém as raízes, desde que não haja infecção ativa envolvendo as raízes, mobilidade ou lesão associada. A escolha considera o risco neural e as condições do dente. O paciente deve ser informado sobre parestesia temporária ou permanente de lábio e mento, alveolite e infecção e, na coronectomia, sobre a possibilidade de nova cirurgia, com assinatura do termo de consentimento e registro no prontuário."
+},
+{
+"id": "c2",
+"tipo": "disc",
+"tema": "Infecções odontogênicas",
+"enunciado": "Projeção de caso: mulher de 35 anos com aumento de volume na região infraorbital direita, apagamento do sulco nasolabial e edema da pálpebra inferior. O dente 13 tem necrose pulpar e lesão periapical extensa.\na) Qual espaço está acometido e por que esse dente o atinge?\nb) Qual complicação grave pode ocorrer e por qual via?\nc) Descreva o tratamento.",
+"pontos": [
+"Espaço canino (infraorbital): o ápice longo do canino superior fica acima da inserção do músculo levantador do ângulo da boca",
+"Complicação: trombose do seio cavernoso, por disseminação retrógrada pelas veias angular e oftálmicas, que não têm válvulas",
+"Sinais de alerta: proptose, oftalmoplegia, edema palpebral bilateral, cefaleia e febre alta",
+"Tratamento: drenagem (intraoral pelo fundo de vestíbulo e/ou pelo canal radicular), remoção da causa (endodontia ou exodontia)",
+"Antibiótico (amoxicilina, ou amoxicilina com clavulanato, ou clindamicina em alérgicos) e analgesia",
+"Internação e antibiótico intravenoso se houver sinais de disseminação"
+],
+"resposta": "O espaço acometido é o canino, ou infraorbital, porque o ápice do canino superior, longo, fica acima da inserção do músculo levantador do ângulo da boca. A complicação grave é a trombose do seio cavernoso, por disseminação retrógrada pelas veias angular e oftálmicas, que não têm válvulas; proptose, oftalmoplegia, edema palpebral bilateral e febre alta são sinais de alerta. O tratamento consiste em drenagem, pelo fundo de vestíbulo e pelo canal radicular, remoção da causa por endodontia ou exodontia, antibiótico como amoxicilina (ou clindamicina em alérgicos) e analgesia; sinais de disseminação indicam internação com antibiótico intravenoso."
+},
+{
+"id": "c3",
+"tipo": "disc",
+"tema": "Tumores odontogênicos",
+"enunciado": "Projeção de caso: panorâmica de homem de 28 anos mostra lesão radiolúcida multilocular extensa no corpo e ramo mandibular esquerdo, com reabsorção radicular dos molares e expansão das corticais.\na) Cite quatro hipóteses diagnósticas.\nb) Quais exames você pede antes do tratamento?\nc) Como o diagnóstico histopatológico muda o tratamento?",
+"pontos": [
+"Hipóteses: ameloblastoma, ceratocisto odontogênico, mixoma odontogênico e lesão central de células gigantes (também fibroma ameloblástico e hemangioma central)",
+"Tomografia para extensão, corticais e relação com o canal",
+"Aspiração antes da biópsia para descartar lesão vascular",
+"Biópsia incisional para o diagnóstico",
+"Ameloblastoma convencional ou mixoma: ressecção com margem de segurança e reconstrução",
+"Ceratocisto: descompressão ou enucleação com terapias adjuvantes; LCCG: curetagem ou terapias clínicas (corticoide intralesional, calcitonina), após descartar hiperparatireoidismo"
+],
+"resposta": "As hipóteses principais são ameloblastoma, ceratocisto odontogênico, mixoma odontogênico e lesão central de células gigantes; fibroma ameloblástico e hemangioma central também entram no diagnóstico diferencial. Antes do tratamento, solicita-se tomografia para avaliar extensão, corticais e relação com o canal mandibular, faz-se aspiração para descartar lesão vascular e biópsia incisional. O tratamento depende do resultado: ameloblastoma convencional e mixoma pedem ressecção com margem de segurança e reconstrução; o ceratocisto pode ser tratado com descompressão ou enucleação com terapias adjuvantes; a lesão central de células gigantes, após descartar hiperparatireoidismo, é tratada com curetagem ou terapias clínicas, como corticoide intralesional."
+},
+{
+"id": "c4",
+"tipo": "disc",
+"tema": "Trauma dentoalveolar",
+"enunciado": "Projeção de caso: adolescente de 14 anos caiu de bicicleta. Os dentes 11 e 21 estão deslocados para palatino, imóveis, travados no osso, com a coroa em posição anormal e som metálico à percussão. A radiografia mostra aumento do espaço do ligamento periodontal apical.\na) Qual o diagnóstico?\nb) Descreva o tratamento e o tempo de contenção.\nc) Como deve ser o acompanhamento?",
+"pontos": [
+"Diagnóstico: luxação lateral dos dentes 11 e 21 (com provável fratura da parede alveolar)",
+"Anestesia, desimpactação e reposicionamento digital dos dentes",
+"Contenção flexível por cerca de 4 semanas",
+"Radiografia de controle após o reposicionamento",
+"Acompanhamento clínico e radiográfico (testes de sensibilidade, cor, mobilidade) em 2, 4, 6-8 semanas, 3, 6 meses e 1 ano, depois anualmente",
+"Tratamento endodôntico se houver sinais de necrose (em ápice fechado, a necrose é provável); vigiar reabsorções"
+],
+"resposta": "Trata-se de luxação lateral dos dentes 11 e 21, com provável fratura da parede alveolar. O tratamento é feito sob anestesia, com desimpactação e reposicionamento digital dos dentes, confirmação radiográfica e contenção flexível por cerca de 4 semanas. O acompanhamento clínico e radiográfico, com testes de sensibilidade, avaliação de cor e mobilidade, é feito em 2, 4 e 6 a 8 semanas, aos 3 e 6 meses, com 1 ano e depois anualmente. Em ápice fechado, a necrose pulpar é frequente: surgindo sinais dela, inicia-se o tratamento endodôntico, vigiando reabsorções radiculares."
+}
+]
+},
+{
+"id": "pt-unesp-teste",
+"tipo": "prova",
+"inst": "unesp",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UNESP · Prova teste",
+"sub": "Prova objetiva de CTBMF e áreas afins no estilo da FOAr.",
+"fase": "Prova teste",
+"tempoMin": 120,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UNESP · Prova teste",
+"sub": "Prova objetiva de CTBMF e áreas afins no estilo da FOAr.",
+"itens": [
+"30 questões de múltipla escolha. A FOAr não divulga a prova nem o gabarito; o número de questões é uma estimativa compatível com as 2 horas.",
+"Na FOAr é preciso acertar 60% para seguir: aqui, isso equivale a 18 acertos.",
+"Nenhum gabarito aparece antes de você entregar: é como no dia da prova.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador.",
+"Ao entregar, você vê a nota, o gabarito comentado de cada questão, e os erros vão para Meus erros."
+]
+}
+],
+"quiz": [
+{
+"id": "t1",
+"tema": "Anatomia",
+"enunciado": "O pulso da artéria facial pode ser palpado:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "na borda inferior da mandíbula, imediatamente à frente da inserção do músculo masseter."
+},
+{
+"letra": "B",
+"texto": "no ângulo da mandíbula, atrás do masseter."
+},
+{
+"letra": "C",
+"texto": "na fossa temporal."
+},
+{
+"letra": "D",
+"texto": "na região pré-auricular, à frente do trágus."
+},
+{
+"letra": "E",
+"texto": "no sulco nasolabial, junto à asa do nariz."
+}
+],
+"correta": "A",
+"comentario": "A artéria facial cruza a borda inferior da mandíbula à frente do masseter, junto à incisura antegonial."
+},
+{
+"id": "t2",
+"tema": "Anatomia",
+"enunciado": "O ducto parotídeo (de Stensen) abre-se na cavidade bucal:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "no palato mole."
+},
+{
+"letra": "B",
+"texto": "na papila incisiva."
+},
+{
+"letra": "C",
+"texto": "no assoalho, junto ao freio lingual."
+},
+{
+"letra": "D",
+"texto": "na mucosa jugal, na altura do segundo molar superior."
+},
+{
+"letra": "E",
+"texto": "no fundo de vestíbulo inferior, junto ao canino."
+}
+],
+"correta": "D",
+"comentario": "O ducto submandibular (de Wharton) é que se abre na carúncula sublingual, junto ao freio da língua."
+},
+{
+"id": "t3",
+"tema": "Anatomia",
+"enunciado": "O nervo facial deixa o crânio pelo:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "forame jugular."
+},
+{
+"letra": "B",
+"texto": "forame espinhoso."
+},
+{
+"letra": "C",
+"texto": "forame redondo."
+},
+{
+"letra": "D",
+"texto": "forame oval."
+},
+{
+"letra": "E",
+"texto": "forame estilomastóideo."
+}
+],
+"correta": "E",
+"comentario": "Pelo forame oval passa o nervo mandibular; pelo redondo, o maxilar."
+},
+{
+"id": "t4",
+"tema": "Anatomia",
+"enunciado": "Na dinâmica mandibular, o músculo responsável pela protrusão e pelo início da abertura, cuja ação unilateral produz lateralidade para o lado oposto, é o:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "pterigoideo medial."
+},
+{
+"letra": "B",
+"texto": "temporal."
+},
+{
+"letra": "C",
+"texto": "masseter."
+},
+{
+"letra": "D",
+"texto": "bucinador."
+},
+{
+"letra": "E",
+"texto": "pterigoideo lateral (feixe inferior)."
+}
+],
+"correta": "E",
+"comentario": "Masseter, temporal e pterigoideo medial são elevadores."
+},
+{
+"id": "t5",
+"tema": "Farmacologia",
+"enunciado": "Um efeito adverso importante associado ao uso de clindamicina é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "agranulocitose."
+},
+{
+"letra": "B",
+"texto": "hiperplasia gengival."
+},
+{
+"letra": "C",
+"texto": "colite pseudomembranosa por Clostridioides difficile."
+},
+{
+"letra": "D",
+"texto": "metemoglobinemia."
+},
+{
+"letra": "E",
+"texto": "ototoxicidade."
+}
+],
+"correta": "C",
+"comentario": "Diarreia intensa durante ou após o uso exige suspensão e avaliação médica."
+},
+{
+"id": "t6",
+"tema": "Farmacologia",
+"enunciado": "A superdosagem de paracetamol tem como principal risco:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "depressão respiratória."
+},
+{
+"letra": "B",
+"texto": "broncoespasmo em todos os pacientes."
+},
+{
+"letra": "C",
+"texto": "nefrolitíase."
+},
+{
+"letra": "D",
+"texto": "hepatotoxicidade, por acúmulo de metabólito tóxico quando a via de conjugação se esgota."
+},
+{
+"letra": "E",
+"texto": "sangramento gastrointestinal."
+}
+],
+"correta": "D",
+"comentario": "O antídoto é a N-acetilcisteína. Etilistas e hepatopatas têm risco maior."
+},
+{
+"id": "t7",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Paciente em uso crônico de corticoide sistêmico em dose elevada vai ser submetido a cirurgia extensa sob estresse. O risco principal a considerar é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "insuficiência adrenal aguda (crise adrenal), pela supressão do eixo hipotálamo-hipófise-adrenal."
+},
+{
+"letra": "B",
+"texto": "hipertensão por excesso de catecolaminas."
+},
+{
+"letra": "C",
+"texto": "hiperglicemia isolada, sem relevância."
+},
+{
+"letra": "D",
+"texto": "alergia ao anestésico local."
+},
+{
+"letra": "E",
+"texto": "hipercoagulabilidade obrigatória."
+}
+],
+"correta": "A",
+"comentario": "A conduta é avaliar com o médico a necessidade de suplementação de corticoide no perioperatório."
+},
+{
+"id": "t8",
+"tema": "Avaliação pré-operatória",
+"enunciado": "A hemofilia A é causada pela deficiência do fator:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "VII."
+},
+{
+"letra": "B",
+"texto": "VIII."
+},
+{
+"letra": "C",
+"texto": "IX."
+},
+{
+"letra": "D",
+"texto": "XI."
+},
+{
+"letra": "E",
+"texto": "XIII."
+}
+],
+"correta": "B",
+"comentario": "Hemofilia B: fator IX. A cirurgia exige reposição do fator em conjunto com o hematologista."
+},
+{
+"id": "t9",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Para exodontias simples em ambiente ambulatorial, a contagem de plaquetas mínima geralmente considerada segura é de cerca de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "10.000/mm³."
+},
+{
+"letra": "B",
+"texto": "20.000/mm³."
+},
+{
+"letra": "C",
+"texto": "50.000/mm³."
+},
+{
+"letra": "D",
+"texto": "150.000/mm³."
+},
+{
+"letra": "E",
+"texto": "300.000/mm³."
+}
+],
+"correta": "C",
+"comentario": "Abaixo de cerca de 50.000/mm³, o procedimento deve ser planejado com o hematologista."
+},
+{
+"id": "t10",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Paciente com stent coronariano recente, em dupla antiagregação plaquetária (ácido acetilsalicílico e clopidogrel), precisa de exodontia. A conduta mais adequada é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "suspender os dois antiagregantes por 7 dias."
+},
+{
+"letra": "B",
+"texto": "adiar a exodontia por 5 anos."
+},
+{
+"letra": "C",
+"texto": "prescrever vitamina K."
+},
+{
+"letra": "D",
+"texto": "manter a antiagregação e usar medidas hemostáticas locais, discutindo o caso com o cardiologista."
+},
+{
+"letra": "E",
+"texto": "substituir por heparina por conta própria."
+}
+],
+"correta": "D",
+"comentario": "Suspender antiagregantes com stent recente traz risco de trombose do stent, que pode ser fatal."
+},
+{
+"id": "t11",
+"tema": "Fraturas do terço médio",
+"enunciado": "A fratura dos ossos nasais com desvio, sem complicações, é preferencialmente reduzida:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "de forma fechada, logo após o trauma ou após a redução do edema, em geral até 7 a 10 dias."
+},
+{
+"letra": "B",
+"texto": "apenas com antibiótico."
+},
+{
+"letra": "C",
+"texto": "após 6 meses, por rinoplastia."
+},
+{
+"letra": "D",
+"texto": "com fixação interna rígida obrigatória."
+},
+{
+"letra": "E",
+"texto": "no primeiro mês, com acesso coronal."
+}
+],
+"correta": "A",
+"comentario": "O hematoma de septo deve ser drenado de imediato para evitar necrose da cartilagem."
+},
+{
+"id": "t12",
+"tema": "Fraturas de mandíbula",
+"enunciado": "A barra de Erich é usada em cirurgia bucomaxilofacial para:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "reconstrução de órbita."
+},
+{
+"letra": "B",
+"texto": "bloqueio maxilomandibular e estabilização de segmentos dentoalveolares."
+},
+{
+"letra": "C",
+"texto": "contenção de enxerto ósseo em bloco."
+},
+{
+"letra": "D",
+"texto": "distração osteogênica."
+},
+{
+"letra": "E",
+"texto": "fixação interna rígida da sínfise."
+}
+],
+"correta": "B",
+"comentario": "A barra é amarrada aos dentes com fio de aço e serve para fixar a oclusão."
+},
+{
+"id": "t13",
+"tema": "Fraturas de mandíbula",
+"enunciado": "Em adultos, a maioria das fraturas intracapsulares (da cabeça) do côndilo mandibular com oclusão reproduzível é tratada:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "com prótese total de ATM imediata."
+},
+{
+"letra": "B",
+"texto": "com redução aberta e fixação interna em todos os casos."
+},
+{
+"letra": "C",
+"texto": "de forma fechada ou funcional, com dieta, elásticos ou breve bloqueio e fisioterapia precoce."
+},
+{
+"letra": "D",
+"texto": "com bloqueio maxilomandibular por 3 meses."
+},
+{
+"letra": "E",
+"texto": "com condilectomia imediata."
+}
+],
+"correta": "C",
+"comentario": "O bloqueio prolongado aumenta o risco de anquilose. A redução aberta se reserva às indicações de Zide e Kent e a fraturas mais baixas."
+},
+{
+"id": "t14",
+"tema": "ATM",
+"enunciado": "A causa mais comum de anquilose da ATM é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "bruxismo."
+},
+{
+"letra": "B",
+"texto": "infecção viral."
+},
+{
+"letra": "C",
+"texto": "artrite reumatoide."
+},
+{
+"letra": "D",
+"texto": "hiperplasia do processo coronoide."
+},
+{
+"letra": "E",
+"texto": "trauma, especialmente fratura de côndilo na infância."
+}
+],
+"correta": "E",
+"comentario": "O tratamento envolve artroplastia com material de interposição, coronoidectomia quando necessário e fisioterapia precoce e intensa."
+},
+{
+"id": "t15",
+"tema": "ATM",
+"enunciado": "Para luxação recidivante da ATM que não responde a medidas conservadoras, um tratamento cirúrgico clássico é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "condilectomia bilateral."
+},
+{
+"letra": "B",
+"texto": "osteotomia sagital."
+},
+{
+"letra": "C",
+"texto": "coronoidectomia isolada."
+},
+{
+"letra": "D",
+"texto": "discectomia com prótese."
+},
+{
+"letra": "E",
+"texto": "eminectomia."
+}
+],
+"correta": "E",
+"comentario": "A eminectomia remove a eminência articular, permitindo que o côndilo volte livremente à fossa."
+},
+{
+"id": "t16",
+"tema": "ATM",
+"enunciado": "A artrocentese da ATM está indicada principalmente em:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "neoplasias da ATM."
+},
+{
+"letra": "B",
+"texto": "hiperplasia condilar."
+},
+{
+"letra": "C",
+"texto": "deslocamento de disco sem redução com limitação aguda de abertura que não responde ao tratamento conservador."
+},
+{
+"letra": "D",
+"texto": "fratura de côndilo com deslocamento."
+},
+{
+"letra": "E",
+"texto": "anquilose óssea."
+}
+],
+"correta": "C",
+"comentario": "A lavagem do espaço articular superior remove mediadores inflamatórios e libera aderências."
+},
+{
+"id": "t17",
+"tema": "Implantodontia e enxertos",
+"enunciado": "As distâncias mínimas recomendadas entre implante e dente adjacente e entre dois implantes são, respectivamente, de cerca de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "0,5 mm e 1 mm."
+},
+{
+"letra": "B",
+"texto": "1,5 mm e 3 mm."
+},
+{
+"letra": "C",
+"texto": "3 mm e 6 mm."
+},
+{
+"letra": "D",
+"texto": "5 mm e 10 mm."
+},
+{
+"letra": "E",
+"texto": "não há distância mínima."
+}
+],
+"correta": "B",
+"comentario": "Respeitar essas distâncias preserva o osso e a papila entre as estruturas."
+},
+{
+"id": "t18",
+"tema": "Implantodontia e enxertos",
+"enunciado": "O único tipo de enxerto ósseo com capacidade osteogênica, por conter células vivas formadoras de osso, é o:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "aloplástico."
+},
+{
+"letra": "B",
+"texto": "xenógeno."
+},
+{
+"letra": "C",
+"texto": "alógeno."
+},
+{
+"letra": "D",
+"texto": "autógeno."
+},
+{
+"letra": "E",
+"texto": "hidroxiapatita sintética."
+}
+],
+"correta": "D",
+"comentario": "Xenógenos e aloplásticos são osteocondutores; alógenos podem ser osteoindutores."
+},
+{
+"id": "t19",
+"tema": "Estomatologia",
+"enunciado": "Mulher de 70 anos, não fumante, com placas brancas verrucosas em várias regiões da boca, que surgiram lentamente e recidivam após remoção, levanta a suspeita de:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "leucoedema."
+},
+{
+"letra": "B",
+"texto": "leucoplasia verrucosa proliferativa, com alto risco de transformação maligna."
+},
+{
+"letra": "C",
+"texto": "candidíase pseudomembranosa."
+},
+{
+"letra": "D",
+"texto": "líquen plano reticular."
+},
+{
+"letra": "E",
+"texto": "linha alba."
+}
+],
+"correta": "B",
+"comentario": "A leucoplasia verrucosa proliferativa é multifocal, recidivante e tem uma das maiores taxas de transformação."
+},
+{
+"id": "t20",
+"tema": "Patologia",
+"enunciado": "Um sinal radiográfico precoce de osteossarcoma dos maxilares é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "alargamento simétrico do espaço do ligamento periodontal de um ou mais dentes."
+},
+{
+"letra": "B",
+"texto": "reabsorção radicular em \"lâmina de faca\" sem outras alterações."
+},
+{
+"letra": "C",
+"texto": "imagem unilocular bem delimitada."
+},
+{
+"letra": "D",
+"texto": "hipercementose generalizada."
+},
+{
+"letra": "E",
+"texto": "radiopacidade com halo radiolúcido fino ligado à raiz."
+}
+],
+"correta": "A",
+"comentario": "Em fases mais avançadas, pode surgir o aspecto em \"raios de sol\". O alargamento simétrico do ligamento também ocorre na esclerodermia."
+},
+{
+"id": "t21",
+"tema": "Patologia",
+"enunciado": "Lesão mista na mandíbula posterior de adulto, associada a dente incluso, com calcificações em \"neve caindo\" e, na histologia, material amiloide e calcificações em anéis de Liesegang, corresponde a:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "odontoma composto."
+},
+{
+"letra": "B",
+"texto": "mixoma."
+},
+{
+"letra": "C",
+"texto": "cisto dentígero."
+},
+{
+"letra": "D",
+"texto": "ameloblastoma."
+},
+{
+"letra": "E",
+"texto": "tumor odontogênico epitelial calcificante (tumor de Pindborg)."
+}
+],
+"correta": "E",
+"comentario": "O tumor de Pindborg é raro, localmente invasivo, e é tratado com ressecção conservadora."
+},
+{
+"id": "t22",
+"tema": "Patologia",
+"enunciado": "Massa radiopaca fundida à raiz de primeiro molar inferior, circundada por halo radiolúcido, em paciente jovem com dor e expansão, sugere:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "displasia cemento-óssea florida."
+},
+{
+"letra": "B",
+"texto": "cementoblastoma, tratado com remoção da lesão junto com o dente."
+},
+{
+"letra": "C",
+"texto": "osteíte condensante."
+},
+{
+"letra": "D",
+"texto": "odontoma complexo."
+},
+{
+"letra": "E",
+"texto": "hipercementose."
+}
+],
+"correta": "B",
+"comentario": "A fusão com a raiz e a dor ajudam a diferenciar o cementoblastoma da osteíte condensante e da hipercementose."
+},
+{
+"id": "t23",
+"tema": "Patologia",
+"enunciado": "Paciente com lesões de células gigantes nos maxilares, perda da lâmina dura, cálculos renais e cálcio sérico elevado deve ser investigado para:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "querubismo."
+},
+{
+"letra": "B",
+"texto": "doença de Paget."
+},
+{
+"letra": "C",
+"texto": "osteopetrose."
+},
+{
+"letra": "D",
+"texto": "hiperparatireoidismo."
+},
+{
+"letra": "E",
+"texto": "displasia fibrosa."
+}
+],
+"correta": "D",
+"comentario": "As lesões ósseas do hiperparatireoidismo são os \"tumores marrons\"."
+},
+{
+"id": "t24",
+"tema": "Patologia",
+"enunciado": "Idoso com aumento progressivo da maxila, prótese que deixou de adaptar, aspecto radiográfico \"em flocos de algodão\", hipercementose e fosfatase alcalina muito elevada. O diagnóstico mais provável é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "osteomielite crônica."
+},
+{
+"letra": "B",
+"texto": "mieloma múltiplo."
+},
+{
+"letra": "C",
+"texto": "doença de Paget óssea."
+},
+{
+"letra": "D",
+"texto": "fibroma ossificante."
+},
+{
+"letra": "E",
+"texto": "displasia fibrosa monostótica."
+}
+],
+"correta": "C",
+"comentario": "Na doença de Paget, as exodontias são difíceis pela hipercementose e há risco de sangramento e infecção."
+},
+{
+"id": "t25",
+"tema": "Glândulas salivares",
+"enunciado": "Mulher de 50 anos com boca seca, olhos secos e aumento bilateral das parótidas. Para o diagnóstico, um exame útil feito pelo cirurgião-dentista é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "biópsia de glândulas salivares menores do lábio inferior."
+},
+{
+"letra": "B",
+"texto": "biópsia excisional da parótida inteira."
+},
+{
+"letra": "C",
+"texto": "cultura bacteriana da saliva."
+},
+{
+"letra": "D",
+"texto": "radiografia periapical."
+},
+{
+"letra": "E",
+"texto": "sialografia de rotina em todos os casos como único exame."
+}
+],
+"correta": "A",
+"comentario": "A síndrome de Sjögren se confirma com infiltrado linfocitário focal na biópsia labial, associado a sorologia."
+},
+{
+"id": "t26",
+"tema": "Sedação",
+"enunciado": "São contraindicações relativas à sedação inalatória com óxido nitroso, EXCETO:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "primeiro trimestre da gestação."
+},
+{
+"letra": "B",
+"texto": "obstrução nasal importante."
+},
+{
+"letra": "C",
+"texto": "doença pulmonar obstrutiva crônica grave."
+},
+{
+"letra": "D",
+"texto": "incapacidade de comunicação ou de cooperação."
+},
+{
+"letra": "E",
+"texto": "ansiedade leve a moderada em paciente saudável."
+}
+],
+"correta": "E",
+"comentario": "Ansiedade leve a moderada em paciente ASA I ou II é a indicação típica."
+},
+{
+"id": "t27",
+"tema": "Farmacologia",
+"enunciado": "Na profilaxia antibiótica de cirurgias limpas-contaminadas, como a cirurgia ortognática, o esquema mais usado é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "amoxicilina oral por 10 dias antes da cirurgia."
+},
+{
+"letra": "B",
+"texto": "metronidazol tópico."
+},
+{
+"letra": "C",
+"texto": "vancomicina oral no pós-operatório."
+},
+{
+"letra": "D",
+"texto": "cefazolina 2 g intravenosa, 30 a 60 minutos antes da incisão, com repetição conforme a duração."
+},
+{
+"letra": "E",
+"texto": "não há indicação de profilaxia."
+}
+],
+"correta": "D",
+"comentario": "O antibiótico precisa estar no tecido no momento da incisão; doses repetidas seguem a meia-vida do fármaco em cirurgias longas."
+},
+{
+"id": "t28",
+"tema": "Anatomia",
+"enunciado": "Após cirurgia na região lingual de terceiro molar, o paciente relata perda de sensibilidade nos dois terços anteriores da língua e alteração do paladar do mesmo lado. O nervo lesado é o:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "glossofaríngeo."
+},
+{
+"letra": "B",
+"texto": "lingual (com as fibras da corda do tímpano)."
+},
+{
+"letra": "C",
+"texto": "bucal."
+},
+{
+"letra": "D",
+"texto": "alveolar inferior."
+},
+{
+"letra": "E",
+"texto": "hipoglosso."
+}
+],
+"correta": "B",
+"comentario": "O hipoglosso é motor: sua lesão causaria desvio da língua, não perda de sensibilidade."
+},
+{
+"id": "t29",
+"tema": "Seio maxilar",
+"enunciado": "Paciente com sinusite maxilar unilateral de repetição, odor fétido, e tomografia mostrando lesão periapical em molar superior em contato com o assoalho do seio. A conduta essencial é:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "antibiótico prolongado sem intervenção dentária."
+},
+{
+"letra": "B",
+"texto": "observação."
+},
+{
+"letra": "C",
+"texto": "tratar a causa odontogênica (endodontia ou exodontia), associada ao tratamento clínico da sinusite."
+},
+{
+"letra": "D",
+"texto": "cirurgia endoscópica isolada."
+},
+{
+"letra": "E",
+"texto": "somente lavagem nasal."
+}
+],
+"correta": "C",
+"comentario": "Na sinusite odontogênica, sem tratar o dente a infecção recidiva."
+},
+{
+"id": "t30",
+"tema": "Princípios de cirurgia",
+"enunciado": "Durante osteotomias com brocas, a irrigação abundante é obrigatória principalmente porque:",
+"alternativas": [
+{
+"letra": "A",
+"texto": "temperaturas ósseas acima de cerca de 47 °C por 1 minuto causam necrose óssea térmica."
+},
+{
+"letra": "B",
+"texto": "acelera a broca."
+},
+{
+"letra": "C",
+"texto": "reduz a necessidade de anestesia."
+},
+{
+"letra": "D",
+"texto": "melhora a visibilidade apenas."
+},
+{
+"letra": "E",
+"texto": "evita a contaminação por fungos."
+}
+],
+"correta": "A",
+"comentario": "A necrose térmica compromete a cicatrização e a osseointegração."
+}
+]
+},
+{
+"id": "pt-unesp-escrita",
+"tipo": "prova",
+"inst": "unesp",
+"cad": "residencia",
+"materia": "CTBMF",
+"titulo": "Prova de treino da UNESP · Prova escrita",
+"sub": "5 temas dissertativos de CTBMF, para escrever à mão e com tempo.",
+"fase": "Prova escrita",
+"tempoMin": 210,
+"eixo": "Prova de treino",
+"slides": [
+{
+"t": "intro",
+"titulo": "Prova de treino da UNESP · Prova escrita",
+"sub": "5 temas dissertativos de CTBMF, para escrever à mão e com tempo.",
+"itens": [
+"5 temas dissertativos. Na FOAr a prova é feita a caneta: se puder, escreva no papel e depois copie ou compare.",
+"Tempo: 3h30. A correção avalia lógica do raciocínio, linguagem, quantidade e qualidade das informações.",
+"Nota mínima 5,0.",
+"Depois de entregar, cada dissertativa mostra a resposta esperada e os pontos que a banca cobraria. Você marca o que incluiu e avalia sua resposta.",
+"O cronômetro começa ao abrir a primeira questão. Dá para pausar e continuar depois, no celular ou no computador."
+]
+}
+],
+"quiz": [
+{
+"id": "e1",
+"tipo": "disc",
+"tema": "Fraturas de mandíbula",
+"enunciado": "Disserte sobre as fraturas de mandíbula: classificação, diagnóstico clínico e por imagem, princípios de tratamento e complicações.",
+"pontos": [
+"Classificação por região (sínfise, parassínfise, corpo, ângulo, ramo, côndilo, coronoide, dentoalveolar), por tipo (simples, cominutiva, exposta, em galho verde) e por favorabilidade",
+"Clínica: maloclusão, degrau, mobilidade, dor, equimose sublingual, parestesia do lábio inferior, desvio na abertura, limitação de abertura",
+"Imagem: panorâmica e PA de mandíbula; tomografia computadorizada é o padrão atual, especialmente para o côndilo",
+"Princípios: restabelecer a oclusão, redução anatômica, fixação estável e tratar dentes na linha de fratura",
+"Tratamento fechado (bloqueio maxilomandibular) ou aberto (miniplacas pelos princípios de Champy, placas de reconstrução em cominutivas e atróficas, parafusos compressivos)",
+"Complicações: infecção, má união, não união, maloclusão, lesão do nervo alveolar inferior, exposição de placa, anquilose (côndilo)"
+],
+"resposta": "As fraturas de mandíbula se classificam pela região (sínfise, parassínfise, corpo, ângulo, ramo, côndilo e coronoide, além das dentoalveolares), pelo tipo (simples, cominutiva, exposta, em galho verde) e pela favorabilidade em relação à tração muscular. O diagnóstico clínico reúne maloclusão, degrau, mobilidade, dor, equimose sublingual, parestesia do lábio inferior e desvio ou limitação da abertura. A panorâmica e o PA de mandíbula ajudam, mas a tomografia é o exame de escolha, especialmente para o côndilo. O tratamento busca restabelecer a oclusão com redução anatômica e fixação estável, de forma fechada, com bloqueio maxilomandibular, ou aberta, com miniplacas pelos princípios de Champy, placas de reconstrução em fraturas cominutivas ou mandíbulas atróficas e parafusos compressivos; dentes na linha de fratura são avaliados caso a caso. As complicações incluem infecção, má união e não união, maloclusão, lesão do nervo alveolar inferior, exposição de placa e, no côndilo, anquilose."
+},
+{
+"id": "e2",
+"tipo": "disc",
+"tema": "Cistos dos maxilares",
+"enunciado": "Disserte sobre os cistos odontogênicos: classificação, características do cisto radicular, do cisto dentígero e do ceratocisto, e modalidades de tratamento.",
+"pontos": [
+"Classificação: inflamatórios (radicular, residual, colateral inflamatório) e de desenvolvimento (dentígero, ceratocisto, periodontal lateral, ortoceratinizado, glandular, calcificante)",
+"Cisto radicular: o mais comum, associado a dente não vital, radiolucidez periapical; tratamento endodôntico, cirurgia parendodôntica ou enucleação",
+"Cisto dentígero: envolve a coroa de dente incluso, inserido na junção amelocementária, mais comum em terceiros molares e caninos",
+"Ceratocisto: alta recidiva, crescimento no sentido anteroposterior, cápsula fina, cistos-satélites; associação com a síndrome do carcinoma nevoide basocelular",
+"Tratamentos: enucleação, marsupialização ou descompressão (lesões grandes, preservar estruturas), terapias adjuvantes no ceratocisto (Carnoy, ostectomia periférica)",
+"Exame histopatológico obrigatório e acompanhamento radiográfico"
+],
+"resposta": "Os cistos odontogênicos dividem-se em inflamatórios, como o radicular, o residual e o colateral inflamatório, e de desenvolvimento, como o dentígero, o ceratocisto, o periodontal lateral, o ortoceratinizado, o glandular e o calcificante. O cisto radicular, o mais comum, associa-se a dente não vital e aparece como radiolucidez periapical; trata-se com endodontia, cirurgia parendodôntica ou enucleação. O dentígero envolve a coroa de um dente incluso, inserindo-se na junção amelocementária, e é mais comum em terceiros molares e caninos. O ceratocisto tem alta recidiva pela cápsula fina e pelos cistos-satélites, cresce no sentido anteroposterior e pode associar-se à síndrome do carcinoma nevoide basocelular. O tratamento varia entre enucleação, marsupialização ou descompressão para lesões grandes e, no ceratocisto, terapias adjuvantes como solução de Carnoy e ostectomia periférica, sempre com exame histopatológico e acompanhamento radiográfico."
+},
+{
+"id": "e3",
+"tipo": "disc",
+"tema": "Infecções odontogênicas",
+"enunciado": "Disserte sobre as infecções odontogênicas: origem, estágios, disseminação para os espaços fasciais, avaliação da gravidade e princípios de tratamento.",
+"pontos": [
+"Origem periapical ou periodontal (pericoronarite), microbiota mista com anaeróbios",
+"Estágios: inoculação (edema), celulite e abscesso",
+"Disseminação pelo caminho de menor resistência: relação dos ápices com inserções musculares (bucinador, milo-hióideo) define o espaço",
+"Espaços primários (canino, bucal, submandibular, sublingual, submentoniano) e secundários (massetérico, pterigomandibular, temporal, laterofaríngeo, retrofaríngeo)",
+"Gravidade: via aérea, trismo, disfagia, febre, espaço envolvido, velocidade de progressão e estado imunológico",
+"Tratamento: remover a causa, drenar, antibiótico adequado, suporte (hidratação, analgesia) e reavaliação; internação nos casos graves"
+],
+"resposta": "As infecções odontogênicas têm origem periapical ou periodontal, como na pericoronarite, e microbiota mista com predomínio de anaeróbios. Evoluem do estágio de inoculação para celulite e abscesso, disseminando-se pelo caminho de menor resistência: a relação dos ápices com as inserções musculares, como o bucinador e o milo-hióideo, define o espaço acometido. Os espaços primários incluem canino, bucal, submandibular, sublingual e submentoniano; os secundários, massetérico, pterigomandibular, temporal, laterofaríngeo e retrofaríngeo, estes com risco de obstrução da via aérea e mediastinite. A gravidade se avalia pela via aérea, trismo, disfagia, febre, espaços envolvidos, rapidez da progressão e estado imunológico. O tratamento consiste em remover a causa, drenar, usar antibiótico adequado e dar suporte, com reavaliação frequente e internação nos casos graves."
+},
+{
+"id": "e4",
+"tipo": "disc",
+"tema": "Osteomielite e osteonecroses",
+"enunciado": "Disserte sobre a osteonecrose dos maxilares relacionada a medicamentos: fármacos envolvidos, fatores de risco, estadiamento e condutas de prevenção e tratamento.",
+"pontos": [
+"Fármacos: antirreabsortivos (bisfosfonatos, denosumabe) e antiangiogênicos (bevacizumabe, sunitinibe)",
+"Critério diagnóstico: osso exposto ou sondável por fístula por mais de 8 semanas, uso atual ou prévio do fármaco e ausência de radioterapia nos maxilares ou metástase local",
+"Fatores de risco: via intravenosa e dose oncológica, tempo de uso, procedimentos dentoalveolares (exodontias), doença periodontal, próteses traumáticas, corticoides, diabetes, tabagismo",
+"Estadiamento AAOMS: em risco, estágio 0, 1, 2 e 3",
+"Prevenção: adequação bucal antes do início do fármaco, evitar exodontias durante o uso quando possível, acompanhamento",
+"Tratamento: bochechos antimicrobianos, analgesia e antibiótico (estágios iniciais e 2), debridamento e ressecção (estágio 3 ou casos refratários)"
+],
+"resposta": "A osteonecrose relacionada a medicamentos ocorre com antirreabsortivos, como bisfosfonatos e denosumabe, e antiangiogênicos, como bevacizumabe e sunitinibe. O diagnóstico exige osso exposto ou sondável por fístula por mais de 8 semanas, uso atual ou prévio desses fármacos e ausência de radioterapia nos maxilares ou de metástase local. O risco é maior com uso intravenoso em doses oncológicas, tempo prolongado, exodontias, doença periodontal, próteses traumáticas, corticoides, diabetes e tabagismo. A AAOMS estadia os pacientes em risco e nos estágios 0 a 3. A prevenção se baseia na adequação bucal antes do início do tratamento e em evitar procedimentos invasivos durante o uso. Estágios iniciais são tratados com bochechos antimicrobianos, analgesia e antibiótico nas infecções; casos avançados ou refratários exigem debridamento ou ressecção."
+},
+{
+"id": "e5",
+"tipo": "disc",
+"tema": "Avaliação pré-operatória",
+"enunciado": "Disserte sobre a avaliação pré-operatória em cirurgia bucomaxilofacial de pacientes hipertensos, diabéticos e anticoagulados.",
+"pontos": [
+"Anamnese, exame físico e classificação ASA",
+"Hipertensos: aferir a pressão; adiar procedimentos eletivos com pressão muito elevada (em geral 180/110 mmHg ou mais); limitar a dose de epinefrina; reduzir estresse",
+"Diabéticos: controle glicêmico (glicemia e hemoglobina glicada), atendimento pela manhã após alimentação e medicação, risco de hipoglicemia e de infecção, cicatrização mais lenta",
+"Anticoagulados: INR recente para varfarina; com anticoagulantes diretos, planejar o horário em relação à última dose; não suspender sem o médico; hemostasia local",
+"Exames complementares conforme a condição e o porte da cirurgia",
+"Interconsulta médica e registro no prontuário"
+],
+"resposta": "A avaliação começa com anamnese, exame físico e classificação ASA. No hipertenso, afere-se a pressão em todas as consultas; procedimentos eletivos são adiados com pressão muito elevada (em geral 180/110 mmHg ou mais), a dose de epinefrina é limitada e reduz-se o estresse com protocolos de ansiedade. No diabético, avaliam-se glicemia e hemoglobina glicada, atende-se de preferência pela manhã, após alimentação e medicação habituais, e vigiam-se hipoglicemia, infecção e cicatrização. No anticoagulado, exige-se INR recente para quem usa varfarina e, com anticoagulantes diretos, planeja-se o horário em relação à última dose, sem suspender o medicamento por conta própria e com medidas hemostáticas locais. Exames complementares e interconsulta médica seguem a condição e o porte da cirurgia, com registro no prontuário."
+}
+]
+}
+]
