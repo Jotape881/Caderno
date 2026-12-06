@@ -706,7 +706,7 @@ function toastErr(msg){const m=$("#main");const n=document.createElement("div");
 
 /* fora do Claude (por exemplo, no GitHub Pages): guarda no navegador deste aparelho */
 function localDb(){
-  const K="cdb:";const subs={doc:{},col:{}};
+  const K="caderno-pcd-odonto/";const subs={doc:{},col:{}}; /* mesmo prefixo da versão antiga: o progresso salvo nela continua aparecendo */
   try{localStorage.setItem(K+"_t","1");localStorage.removeItem(K+"_t");}catch(e){return null;}
   const get=p=>{try{const v=localStorage.getItem(K+p);return v?JSON.parse(v):null;}catch(e){return null;}};
   const chaves=()=>{const o=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith(K))o.push(k.slice(K.length));}}catch(e){}return o;};
