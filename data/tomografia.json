@@ -1,0 +1,6 @@
+{"modulos":[
+ {"id":"fund","nome":"Fundamentos","desc":"Como a tomografia funciona e como ler os tons de cinza.","aulas":["tc-como-funciona","tc-tons-de-cinza"]},
+ {"id":"planos","nome":"Planos e anatomia normal","desc":"Navegar pelos cortes e reconhecer a anatomia normal da maxila e da mandíbula.","aulas":["tc-planos","tc-anatomia-maxila","tc-anatomia-mandibula"]},
+ {"id":"aplic","nome":"Aplicações em cirurgia","desc":"Terceiro molar, implantes, lesões, seio maxilar e trauma.","aulas":["tc-terceiro-molar-implantes","tc-lesoes-seio-trauma"]},
+ {"id":"laudo","nome":"Artefatos e laudo","desc":"O que engana na imagem e como descrever o que você vê.","aulas":["tc-artefatos-laudo"]}
+]}

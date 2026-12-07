@@ -86,7 +86,7 @@ header.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:
 .cads a:hover{opacity:1;background:rgba(255,255,255,.1)}
 .cads a.on{opacity:1;background:#EAF6F1;color:#0E3B36}
 .cads a .dot{width:9px;height:9px;border-radius:50%;flex:none}
-.cads a[data-c="faculdade"] .dot{background:#8DBBE8} .cads a[data-c="residencia"] .dot{background:#7FD8C4} .cads a[data-c="concurso"] .dot{background:#F0A3B0}
+.cads a[data-c="faculdade"] .dot{background:#8DBBE8} .cads a[data-c="residencia"] .dot{background:#7FD8C4} .cads a[data-c="concurso"] .dot{background:#F0A3B0} .cads a[data-c="tomografia"] .dot{background:#C9B6F2}
 .cads a.on .dot{box-shadow:0 0 0 2px rgba(14,59,54,.15)}
 .sync{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;min-height:42px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap}
 .sync .dot{width:8px;height:8px;border-radius:50%;background:#F2B84B}
@@ -110,7 +110,8 @@ h3{font-weight:700;font-size:16.5px;margin:0 0 6px}
 .link svg.i{width:16px;height:16px}
 .pill{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface2);color:var(--muted);white-space:nowrap}
 .pill.pcd{background:var(--pcd-soft);color:var(--pcd)} .pill.odo{background:var(--odo-soft);color:var(--odo)}
-.pill.res{background:var(--c-res-soft);color:var(--c-res)} .pill.con{background:var(--c-con-soft);color:var(--c-con)}
+.pill.res{background:var(--c-res-soft);color:var(--c-res)} .pill.con{background:var(--c-con-soft);color:var(--c-con)} .pill.tom{background:#ECE6FA;color:#5B3FA0}
+:root[data-modo="noturno"] .pill.tom{background:#2A2240;color:#CDBDF5}
 .pill.ok{background:var(--ok-soft);color:var(--ok)} .pill.warn{background:var(--warn-soft);color:var(--warn)}
 .pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.pri{background:var(--pri-soft);color:var(--pri)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid transparent;background:var(--pri);color:var(--on-pri);border-radius:12px;padding:9px 18px;min-height:44px;cursor:pointer;font-size:15px;font-weight:700;text-decoration:none;box-shadow:0 6px 16px rgba(10,52,46,.18)}
@@ -443,6 +444,50 @@ ol.rot li{padding:9px 0;border-top:1px solid var(--line)}
 :root[data-modo="noturno"] .pes{stroke:#86C9BA}:root[data-modo="noturno"] .pesh{fill:#86C9BA}
 :root[data-modo="noturno"] .pes2{stroke:#4D6460}:root[data-modo="noturno"] .pes2h{fill:#4D6460}
 :root[data-modo="noturno"] .nec{fill:#4A4532;stroke:#D9C98F}
+/* visualizador de tomografia */
+.tcv{background:#0B1416;border-radius:16px;padding:10px;color:#E6EEEC;border:1px solid rgba(255,255,255,.08)}
+.tcbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.tcsp{flex:1}
+.tcsel{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+.tcsel select{background:#16262A;color:#E6EEEC;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:8px 10px;font-size:15px;max-width:240px}
+.tctabs,.tcjan{display:flex;flex-wrap:wrap;gap:4px}
+.tct,.tcb{background:#16262A;color:#D6E3E0;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 12px;font-size:14px;font-weight:600;cursor:pointer;min-height:36px}
+.tct.on,.tcb.on{background:#86D3C1;color:#06201D;border-color:#86D3C1}
+.tcarea{min-height:200px}
+.tcg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tcp{background:#000;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column}
+.tch{display:flex;align-items:center;gap:7px;padding:6px 10px;font-size:13px;font-weight:700;color:#CFE0DC;background:#0F1C1F}
+.tcdot{width:9px;height:9px;border-radius:50%}
+.tcpos{font-weight:500;color:#9FB7B1;font-size:12.5px}
+.tccv{display:block;width:100%;aspect-ratio:1/1;touch-action:none;cursor:crosshair}
+.tcg .tccv{aspect-ratio:4/3}
+.tcone .tccv{aspect-ratio:4/3;max-height:62vh}
+.tcbig{aspect-ratio:4/3;max-height:66vh}
+.tcpano .tccv[data-c="pano"]{aspect-ratio:2.6/1}
+.tcpano{display:grid;gap:8px}
+.tcpd{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px}
+.tcpd .tccv[data-c="ax"]{aspect-ratio:1/1}
+.tcpano .tccv[data-c="tr"]{aspect-ratio:auto;height:100%;min-height:280px;max-height:none}
+@media (max-width:700px){.tcpd{grid-template-columns:minmax(0,1fr)}.tcpano .tccv[data-c="tr"]{height:auto;aspect-ratio:3/4}}
+.tcr{width:calc(100% - 20px);margin:6px 10px 8px;accent-color:#86D3C1}
+.tcrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 10px;background:#0F1C1F}
+.tcl{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;flex:1;min-width:200px}
+.tcl input{flex:1;accent-color:#86D3C1}
+.tcinfo{font-size:13.5px;color:#B9CCC7;margin-top:8px;min-height:1.2em}
+.tcload{padding:40px 16px;text-align:center;color:#B9CCC7;font-weight:600}
+.tcload.err{color:#FFB4A8}
+.tcc .tcbar{gap:6px}
+/* modelos 3D */
+.g3box{position:relative;border-radius:14px;overflow:hidden;background:radial-gradient(120% 90% at 50% 20%,#1C3337,#0B1416)}
+.g3cv{display:block;width:100%;aspect-ratio:4/3;touch-action:none;cursor:grab}
+.g3cv:active{cursor:grabbing}
+.g3dica{position:absolute;left:10px;bottom:8px;font-size:12px;color:rgba(230,240,238,.7);pointer-events:none}
+.g3ctl{margin-top:8px}
+.g3ab{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0}
+
+.tccase{text-decoration:none;color:inherit;display:block}.tccase:hover{border-color:var(--pri)}
+@media (max-width:700px){.tcg{grid-template-columns:minmax(0,1fr)}.tcsel select{max-width:180px}.tct,.tcb{padding:6px 10px;font-size:13.5px}}
+
 .chip.on .sw{outline:2px solid #fff}
 .rvg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
 .rv{display:flex;flex-direction:column;gap:6px;text-align:left;border:1.5px solid var(--line);background:var(--glass);border-radius:14px;padding:14px;cursor:pointer;min-height:96px;color:var(--ink)}
@@ -473,7 +518,10 @@ ol.rot li{padding:9px 0;border-top:1px solid var(--line)}
   body.menu .scrim{display:block;position:fixed;inset:0;z-index:45;background:rgba(4,24,21,.45)}
   header.top{flex-wrap:wrap;padding:10px 12px;gap:8px}
   .tbar.l{flex:1 1 100%}
-  .tbar.r{flex:1 1 100%;justify-content:space-between}
+  .tbar.r{flex:1 1 100%;justify-content:space-between;min-width:0}
+  .cads{min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .cads::-webkit-scrollbar{display:none}
+  .cads a{flex:none}
   .hamb .lb{display:none}
   main{padding:18px 14px 80px}
   .hero{grid-template-columns:minmax(0,1fr);padding:26px 22px}
@@ -651,6 +699,8 @@ details.sec summary .sw{margin-right:8px}
 </div>
 <div id="modalRoot"></div>
 <script src="figs.js"></script>
+<script src="tomo.js"></script>
+<script src="g3d.js"></script>
 <script>
 "use strict";
 /* ---------- utilidades ---------- */
@@ -666,15 +716,15 @@ const brDate=iso=>{const [y,m,d]=iso.split("-");return d+"/"+m;};
 const diasEntre=(a,b)=>Math.round((new Date(b+"T12:00:00")-new Date(a+"T12:00:00"))/864e5);
 const SEM=["dom","seg","ter","qua","qui","sex","sáb"];
 const SEMF=["Domingo","Segunda-feira","Terça-feira","Quarta-feira","Quinta-feira","Sexta-feira","Sábado"];
-const matCls=m=>({PCD:"pcd",Odontopediatria:"odo",CTBMF:"res",Concurso:"con"}[m]||"");
+const matCls=m=>({PCD:"pcd",Odontopediatria:"odo",CTBMF:"res",Concurso:"con",Tomografia:"tom"}[m]||"");
 const matPill=m=>`<span class="pill ${matCls(m)}">${esc(m)}</span>`;
 const MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const brLong=iso=>{const [y,m,d]=iso.split("-");return (+d)+" de "+MESES[+m-1]+" de "+y;};
 /* ---------- cadernos ---------- */
-const CADS=[["faculdade","Faculdade","hoje"],["residencia","Residência","residencia"],["concurso","Concurso","concurso"]];
-const CADNOME={faculdade:"Faculdade · PCD e Odontopediatria",residencia:"Residência · CTBMF (UFMG, UEL, UEM, UNESP)",concurso:"Concurso público · cirurgião-dentista"};
-const CADHOME={faculdade:"hoje",residencia:"residencia",concurso:"concurso"};
-const MATS={faculdade:["PCD","Odontopediatria"],residencia:["CTBMF"],concurso:["Concurso"]};
+const CADS=[["faculdade","Faculdade","hoje"],["residencia","Residência","residencia"],["concurso","Concurso","concurso"],["tomografia","Tomografia","tomografia"]];
+const CADNOME={faculdade:"Faculdade · PCD e Odontopediatria",residencia:"Residência · CTBMF (UFMG, UEL, UEM, UNESP)",concurso:"Concurso público · cirurgião-dentista",tomografia:"Tomografia · do zero"};
+const CADHOME={faculdade:"hoje",residencia:"residencia",concurso:"concurso",tomografia:"tomografia"};
+const MATS={faculdade:["PCD","Odontopediatria"],residencia:["CTBMF"],concurso:["Concurso"],tomografia:["Tomografia"]};
 const PROF={PCD:"Profa. Dra. Heloisa Vieira Prado",Odontopediatria:"Profa. Me. Lygia Rostoldo Macedo"};
 const NIVEIS=["Fácil","Médio","Difícil","Nível concurso"];
 const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}};
@@ -697,6 +747,8 @@ const IC={
  refresh:'<path d="M20 12a8 8 0 1 1-2.3-5.7L20 8"/><path d="M20 3v5h-5"/>',
  arrow:'<path d="M5 12h14m-6-6 6 6-6 6"/>',
  plus:'<path d="M12 5v14M5 12h14"/>',
+ cube:'<path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/>',
+ scan:'<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M7 12h10"/>',
  alert:'<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/>',
  book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2z"/>',
  route:'<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/>',
@@ -847,7 +899,8 @@ function sampleErrMsg(e){
 const VIEWS={
   faculdade:[["hoje","Painel do dia","home"],["erros","Meus erros","note"],["simulados","Simulados","clip"],["fixacao","Fixação","bulb"],["cronograma","Cronograma","cal"],["desempenho","Minha evolução","trend"],["resumos","Matérias e tópicos","folder"]],
   residencia:[["residencia","Painel e trilha","route"],["residencia-cronograma","Cronograma","cal"],["residencia-simulados","Provas e simulados","clip"],["residencia-aulas","Aulas interativas","play"],["residencia-erros","Meus erros","note"],["residencia-guia","Guia da residência","book"],["#sl","Instituições"],["residencia-ufmg","UFMG (Enare)","target"],["residencia-uel","UEL","target"],["residencia-uem","UEM","target"],["residencia-unesp","UNESP (FOAr)","target"]],
-  concurso:[["concurso","Painel e trilha","route"],["concurso-aulas","Aulas interativas","play"],["concurso-erros","Meus erros","note"]]};
+  concurso:[["concurso","Painel e trilha","route"],["concurso-aulas","Aulas interativas","play"],["concurso-erros","Meus erros","note"]],
+  tomografia:[["tomografia","Módulos","route"],["tomografia-visualizador","Visualizador 3D","cube"],["tomografia-erros","Meus erros","note"]]};
 const COMUNS=[["pomodoro","Pomodoro","timer"],["backup","Backup e ajustes","sliders"]];
 const FAC_V=new Set(["hoje","erros","simulados","simulado","fixacao","cronograma","desempenho","resumos","analise"]);
 const LIVE=new Set(["hoje","cronograma","simulados","erros","desempenho","residencia","concurso","residencia-erros","concurso-erros","residencia-aulas","concurso-aulas","residencia-cronograma","residencia-simulados","residencia-ufmg","residencia-uel","residencia-uem","residencia-unesp"]);
@@ -856,6 +909,7 @@ function cadDe(v){
   if(FAC_V.has(v))return "faculdade";
   if(v.startsWith("residencia"))return "residencia";
   if(v.startsWith("concurso"))return "concurso";
+  if(v.startsWith("tomografia"))return "tomografia";
   if(v.startsWith("aula-")){const a=S.aulas.find(x=>"aula-"+x.id===v);return a?a.cad:null;}
   if(v.startsWith("estudo-")||v.startsWith("mp-"))return "residencia";
   return null;
@@ -869,8 +923,8 @@ let ultimaView=null;
 window.addEventListener("hashchange",()=>{if(ultimaView==="simulado"&&view()!=="simulado")pausarAoSair();render();window.scrollTo(0,0);});
 window.addEventListener("pagehide",()=>{if(view()==="simulado")pausarAoSair();});
 function live(){if(LIVE.has(view()))render();else renderTabs();}
-const CADSL={faculdade:"Faculdade",residencia:"Residência CTBMF",concurso:"Concurso público"};
-const CRUMB1={faculdade:"Faculdade",residencia:"CTBMF 2027",concurso:"Concurso"};
+const CADSL={faculdade:"Faculdade",residencia:"Residência CTBMF",concurso:"Concurso público",tomografia:"Tomografia"};
+const CRUMB1={faculdade:"Faculdade",residencia:"CTBMF 2027",concurso:"Concurso",tomografia:"Tomografia"};
 function nomeView(v,cad){
   const all=[...VIEWS[cad],...COMUNS];const f=all.find(x=>x[0]===v&&x[0]!=="#sl");if(f)return f[1];
   if(v==="simulado")return "Simulado";if(v==="analise")return "Roteiro de PCD";
@@ -885,6 +939,7 @@ function renderTabs(){
   document.body.dataset.cad=cad;
   const nErr=errosAbertos(cad);const ev=errosView(cad);
   $("#cads").innerHTML=CADS.map(([k,l,home])=>`<a href="#${home}" data-c="${k}" class="${k===cad?"on":""}" ${k===cad?'aria-current="page"':""}><span class="dot"></span>${l}</a>`).join("");
+  {const c=$("#cads"),on=c.querySelector("a.on");if(on&&c.scrollWidth>c.clientWidth)c.scrollLeft=Math.max(0,on.offsetLeft-c.clientWidth/2+on.offsetWidth/2);}
   const aulaV=v.startsWith("aula-")?S.aulas.find(x=>"aula-"+x.id===v):null;
   const ativo=k=>v===k||(v==="simulado"&&k==="simulados")||(v==="analise"&&k==="hoje")||(aulaV&&k===(aulaV.tipo==="simulado"||aulaV.tipo==="prova"?"residencia-simulados":cad+"-aulas"))||(v.startsWith("estudo-")&&k==="residencia")||(v.startsWith("mp-")&&k==="residencia-simulados");
   const item=([k,l,icn],sm)=>k==="#sl"?`<div class="sl">${esc(l)}</div>`:`<a href="#${k}" class="ni${sm?" sm":""}${ativo(k)?" on":""}">${sm?ic(icn):`<span class="ci">${ic(icn)}</span>`}<span>${l}</span>${k===ev&&nErr?`<span class="cnt">${nErr}</span>`:""}</a>`;
@@ -909,10 +964,11 @@ function render(){
   if(!S.plano){return;}
   let fn={hoje:vHoje,cronograma:vCrono,simulados:vSims,simulado:vRun,fixacao:vFix,resumos:vRes,erros:vErros,desempenho:vDesemp,pomodoro:vPomo,backup:vBackup,analise:vAnalise,
     residencia:vResid,"residencia-aulas":vAulas,"residencia-erros":vErros,"residencia-cronograma":vResCrono,"residencia-simulados":vResSims,"residencia-guia":vResGuia,
-    "residencia-ufmg":vInst,"residencia-uel":vInst,"residencia-uem":vInst,"residencia-unesp":vInst,concurso:vConc,"concurso-aulas":vAulas,"concurso-erros":vErros}[v];
+    "residencia-ufmg":vInst,"residencia-uel":vInst,"residencia-uem":vInst,"residencia-unesp":vInst,concurso:vConc,"concurso-aulas":vAulas,"concurso-erros":vErros,tomografia:vTomo,"tomografia-aulas":vTomo,"tomografia-visualizador":vTomoVis,"tomografia-erros":vErros}[v];
   if(!fn&&v.startsWith("aula-"))fn=vAula;if(!fn&&v.startsWith("estudo-"))fn=vEstudo;if(!fn&&v.startsWith("mp-"))fn=vMinha;
-  if(!fn)fn={faculdade:vHoje,residencia:vResid,concurso:vConc}[S.cad]||vHoje;
+  if(!fn)fn={faculdade:vHoje,residencia:vResid,concurso:vConc,tomografia:vTomo}[S.cad]||vHoje;
   fn(m);
+  if(typeof tcLimpar==="function")tcLimpar();if(typeof g3Limpar==="function")g3Limpar();
 }
 
 /* ---------- tarefas ---------- */
@@ -2155,6 +2211,30 @@ function aulaCard(a){const p=aulaProgresso(a);
   <div class="title">${esc(a.titulo)}</div><div class="muted">${esc(a.sub)}</div>
   <div class="prog"><i style="width:${p.iniciada?Math.round((p.slide+1)/p.total*100):0}%"></i></div>
   <div class="row"><a class="btn small" href="#aula-${esc(a.id)}">${p.iniciada?(p.concl?"Rever":"Continuar"):"Começar"}</a>${p.resp?`<span class="pill ${p.ac/p.nq>=0.7?"ok":"warn"}">${p.ac}/${p.nq} no quiz</span>`:""}</div></div>`;}
+/* ---------- TOMOGRAFIA ---------- */
+function vTomo(m){
+  const as=aulasOrdem("tomografia");const T=S.tomo||{modulos:[]};
+  const concl=as.filter(a=>aulaProgresso(a).concl).length;const prox=as.find(a=>!aulaProgresso(a).concl);const nErr=errosAbertos("tomografia");
+  const porMod=md=>md.aulas.map(id=>as.find(a=>a.id===id)).filter(Boolean);
+  m.innerHTML=`${heroHTML({ey:"Tomografia computadorizada · do zero",titulo:"Aprenda a ler tomografia",meta:[`${as.length} aulas em ${T.modulos.length} módulos`,"Exames simulados em 3D","Abre exames reais (DICOM)"],
+      acts:`${prox?`<a class="pbtn" href="#aula-${esc(prox.id)}">${concl?"Continuar":"Começar"} ${ic("chev")}</a>`:""}<a class="pbtn vidro" href="#tomografia-visualizador">${ic("cube")}Abrir o visualizador</a>`,emb:["cube","TCFC"]})}
+    <div class="tiles">
+      ${tile({t:"clr",ic:"trend",titulo:"Aulas concluídas",corpo:ringHTML(as.length?concl/as.length:0,`${concl} de ${as.length}`,"aulas")})}
+      ${tile({t:"esc",ic:"cube",titulo:"Visualizador 3D",bd:["#tomografia-visualizador","arrow","Abrir o visualizador"],corpo:`<div class="tn">${Object.keys(TC_CASOS).length} exames simulados</div><div class="ts">Cortes axial, coronal e sagital, panorâmica, cortes transversais, régua e reconstrução 3D.</div>`})}
+      ${tile({t:"clr",ic:"note",titulo:"Erros para revisar",bd:["#tomografia-erros","arrow","Abrir Meus erros"],corpo:tVal(nErr,"",nErr?"refaça até acertar":"nenhum pendente")})}
+      ${tile({t:"clr",ic:"scan",titulo:"Próxima aula",corpo:prox?`<div class="tn">${esc(prox.titulo)}</div><div class="ts"><a class="link" href="#aula-${esc(prox.id)}">Abrir a aula</a></div>`:`<div class="tn">Todas concluídas</div><div class="ts">Pratique no visualizador com os casos simulados.</div>`})}
+    </div>
+    ${T.modulos.map((md,i)=>{const xs=porMod(md);return `<section class="secao"><div class="sh"><div style="flex:1;min-width:240px"><h2>Módulo ${i+1}. ${esc(md.nome)}</h2><p class="sub">${esc(md.desc)} · ${xs.filter(a=>aulaProgresso(a).concl).length} de ${xs.length} concluídas</p></div></div><div class="grid2">${xs.map(aulaCard).join("")}</div></section>`;}).join("")}
+    <section class="secao"><div class="sh"><div style="flex:1;min-width:240px"><h2>Pratique nos exames simulados</h2><p class="sub">Cada exame abre no visualizador já no ponto que importa.</p></div></div>
+      <div class="grid2">${Object.entries(TC_CASOS).map(([k,c])=>`<a class="card tccase" href="#tomografia-visualizador" data-caso="${k}"><h3>${esc(c.nome)}</h3><p class="muted" style="margin:0">${esc(c.desc)}</p></a>`).join("")}</div></section>`;
+  m.querySelectorAll("[data-caso]").forEach(a=>a.onclick=()=>{S.tcCaso=a.dataset.caso;});
+}
+function vTomoVis(m){
+  m.innerHTML=`<h1>Visualizador de tomografia</h1><p class="sub">Escolha um exame simulado ou abra uma tomografia sua. Toque num corte para mover os outros, use o controle embaixo de cada corte para passar as imagens e a Régua para medir.</p>
+    <div id="tcPage"></div>
+    <div class="note info" style="margin-top:12px"><b>Exames reais.</b> Em “Exame”, escolha “Abrir exame DICOM…” e selecione todos os arquivos dos cortes. O exame é lido só neste aparelho e não é enviado para lugar nenhum. Use exames sem dados do paciente. O caderno lê DICOM sem compressão; se o seu exame estiver comprimido, exporte de novo no programa do tomógrafo.</div>`;
+  tcAbrir($("#tcPage"),{caso:S.tcCaso||"normal"});S.tcCaso=null;
+}
 function vAulas(m){
   const cad=cadAtual();const as=aulasOrdem(cad);
   if(cad==="residencia"&&as.length>3){
@@ -2194,7 +2274,7 @@ function vAula(m){
   const sl=$("#sl");let x0=null,y0=null;
   sl.addEventListener("touchstart",e=>{const t=e.touches[0];x0=t.clientX;y0=t.clientY;},{passive:true});
   sl.addEventListener("touchend",e=>{if(x0==null)return;const t=e.changedTouches[0];const dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
-    if(e.target.closest&&e.target.closest(".wfig"))return;
+    if(e.target.closest&&e.target.closest(".wfig,.nosw,.tcv,.g3v"))return;
     if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6)irPara(a,AP.i+(dx<0?1:-1));},{passive:true});
   bindSlide(a,cur,sl);
   if(pr){const mp=$("#mapa");if(mp)mp.onclick=()=>irPara(a,n-1);
@@ -2416,6 +2496,8 @@ function deslocSVG(fav){
 function placa(x1,y1,x2,y2){let h="";for(let i=0;i<4;i++){const t=i/3;h+=`<circle class="furo" cx="${Math.round(x1+(x2-x1)*t)}" cy="${Math.round(y1+(y2-y1)*t)}" r="4"/>`;}return `<line class="placa" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>${h}`;}
 const WIDGETS={
   fig(el,s){figWidget(el,s);},
+  tomo(el,s){tcWidget(el,s);},
+  g3d(el,s){g3Widget(el,s);},
   regioes(el){
     let sel="angulo";
     const draw=()=>{
@@ -2468,8 +2550,8 @@ const WIDGETS={
 /* ---------- início ---------- */
 async function boot(){
   try{
-    const [plano,fix,res,sims,tops,resid,conc,aulas,inst,crono,simres,ptreino,resres]=await Promise.all(["data/plano.json","data/fixacao.json","data/resumos.json","data/simulados.json","data/topicos.json","data/residencia.json","data/concurso.json","data/aulas.json","data/instituicoes.json","data/cronograma-res.json","data/simulados-res.json","data/provas-treino.json","data/resumos-res.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();})));
-    S.plano=plano;S.fix=fix;S.resumos=res;S.sims=sims;S.topicos=tops;S.res=resid;S.con=conc;S.aulas=aulas.concat(simres,ptreino);S.resRes=resres;S.inst=inst;S.cronoRes=crono;
+    const [plano,fix,res,sims,tops,resid,conc,aulas,inst,crono,simres,ptreino,resres,tomo]=await Promise.all(["data/plano.json","data/fixacao.json","data/resumos.json","data/simulados.json","data/topicos.json","data/residencia.json","data/concurso.json","data/aulas.json","data/instituicoes.json","data/cronograma-res.json","data/simulados-res.json","data/provas-treino.json","data/resumos-res.json","data/tomografia.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();})));
+    S.plano=plano;S.fix=fix;S.resumos=res;S.sims=sims;S.topicos=tops;S.res=resid;S.con=conc;S.aulas=aulas.concat(simres,ptreino);S.resRes=resres;S.tomo=tomo;S.inst=inst;S.cronoRes=crono;
   }catch(e){$("#main").innerHTML=`<div class="note bad">Não consegui carregar o conteúdo do caderno (${esc(e.message)}). Recarregue a página.</div>`;return;}
   render();renderSync();initDb();
   const hambTxt=()=>{const sem=document.body.classList.contains("semmenu");$("#hambTxt").textContent=sem?"Mostrar menu":"Ocultar menu";$("#hamb").setAttribute("aria-label",sem?"Mostrar menu":"Ocultar menu");};

@@ -4,6 +4,7 @@ Painel de estudos de odontologia com três cadernos separados:
 
 - **Faculdade**: PCD e Odontopediatria, com cronograma, simulados com gabarito comentado, fixação por aula, resumos, registro de erros, evolução e Pomodoro.
 - **Residência em CTBMF**: trilha de 27 temas com resumos, cronograma de 46 semanas para 2027, páginas da UFMG (Enare), UEL, UEM e UNESP, provas de treino no formato oficial de cada seleção, simulados por banca, aulas interativas para os 27 temas (slides, figura interativa, casos clínicos, verdadeiro ou falso e 10 questões cada) e Minhas provas.
+- **Tomografia**: 8 aulas em 4 módulos para aprender do zero (fundamentos, planos e anatomia, aplicações em cirurgia, artefatos e laudo), visualizador com exames simulados dos maxilares (cortes axial, coronal e sagital, panorâmica reconstruída, cortes transversais, régua e reconstrução 3D) e leitura de exames reais em DICOM sem compressão, feita só no aparelho.
 - **Concurso**: trilha de temas para concurso público de cirurgião-dentista.
 
 ## Onde o progresso fica salvo
@@ -18,6 +19,8 @@ Fora do Claude não funcionam a correção de dissertativas pelo Claude e o envi
 ```
 index.html          a página inteira
 figs.js             figuras interativas das aulas (desenhos em SVG)
+tomo.js             visualizador de tomografia: exames simulados, leitor DICOM e reconstrução 3D
+g3d.js              modelos 3D das aulas (mandíbula, terceiro molar e ATM)
 data/               conteúdo em JSON
   plano.json, fixacao.json, simulados.json, resumos.json, topicos.json   faculdade
   residencia.json     trilha da residência
@@ -27,6 +30,7 @@ data/               conteúdo em JSON
   simulados-res.json  simulados curtos por banca
   provas-treino.json  provas de treino no formato oficial
   aulas.json          aulas interativas
+  tomografia.json     módulos da aba Tomografia
   concurso.json       trilha do concurso
 img/                texturas do visual
 ```
