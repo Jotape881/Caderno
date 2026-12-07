@@ -64,25 +64,55 @@ function g3Dente(W,L,H,R,nr){
     raizes.push(g3Tubo(pts,t=>Math.max(0.35,(nr===1?L*0.38:L*0.3)*(1-t*0.8)),t=>Math.max(0.35,(nr===1?W*0.36:W*0.17)*(1-t*0.8)),{seg:14,ref:[1,0,0]}));});
   return {coroa,raiz:g3Juntar(...raizes)};}
 
+/* ---- malhas pré-calculadas (data/g3): anatomia esculpida, com oclusão ambiente embutida ---- */
+G3.dir="data/g3/";G3.cache={};
+function g3B64(t){t=t.replace(/\s+/g,"");const s=atob(t),n=s.length,u=new Uint8Array(n);for(let i=0;i<n;i++)u[i]=s.charCodeAt(i);return u.buffer;}
+function g3Baixar(nome){if(G3.cache[nome])return G3.cache[nome];
+  const pr=(async()=>{const r=await fetch(G3.dir+nome+".txt");if(!r.ok)throw new Error("modelo indisponível");
+    let buf=g3B64(await r.text());const b=new Uint8Array(buf);
+    if(b[0]===0x1f&&b[1]===0x8b){if(typeof DecompressionStream==="undefined")throw new Error("sem descompressão");buf=await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();}
+    const nh=new DataView(buf).getUint32(0,true);const cab=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,4,nh)));const b0=4+nh;
+    cab.meshes.forEach(x=>{const q=new Int16Array(buf,b0+x.p,x.nv*3),n8=new Int8Array(buf,b0+x.n,x.nv*3),a8=new Uint8Array(buf,b0+x.a,x.nv);
+      const I=x.i32?new Uint32Array(buf,b0+x.i,x.ni):new Uint16Array(buf,b0+x.i,x.ni);
+      const p=new Float32Array(x.nv*3),n=new Float32Array(x.nv*3),a=new Float32Array(x.nv);for(let k=0;k<x.nv*3;k++){p[k]=q[k]/50;n[k]=n8[k]/127;}for(let k=0;k<x.nv;k++)a[k]=a8[k]/255;
+      x.g={p,n,a,i:Uint32Array.from(I)};});
+    return cab;})();
+  G3.cache[nome]=pr;pr.catch(()=>{delete G3.cache[nome];});return pr;}
+/* curva suave em 3D (Catmull-Rom) */
+function g3Suave(P,n){const o=[];for(let i=0;i<P.length-1;i++){const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
+  for(let k=0;k<n;k++){const t=k/n,t2=t*t,t3=t2*t;o.push([0,1,2].map(c=>0.5*((2*p1[c])+(-p0[c]+p2[c])*t+(2*p0[c]-5*p1[c]+4*p2[c]-p3[c])*t2+(-p0[c]+3*p1[c]-3*p2[c]+p3[c])*t3)));}}
+  o.push(P[P.length-1].slice());return o;}
+
 /* ---- visualizador ---- */
 const G3_VS=`#version 300 es
-in vec3 p;in vec3 n;uniform mat4 mvp,mo;out vec3 vn;out vec3 vp;void main(){vn=mat3(mo)*n;vec4 w=mo*vec4(p,1.);vp=w.xyz;gl_Position=mvp*vec4(p,1.);}`;
+in vec3 p;in vec3 n;in float ao;uniform mat4 mvp,mo;out vec3 vn;out vec3 vp;out float va;void main(){vn=mat3(mo)*n;vec4 w=mo*vec4(p,1.);vp=w.xyz;va=ao;gl_Position=mvp*vec4(p,1.);}`;
 const G3_FS=`#version 300 es
-precision highp float;in vec3 vn;in vec3 vp;uniform vec3 cor,eye;uniform float alfa,sel;out vec4 o;
+precision highp float;in vec3 vn;in vec3 vp;in float va;uniform vec3 cor,eye;uniform float alfa,sel,brilho;out vec4 o;
 void main(){vec3 n=normalize(vn);vec3 v=normalize(eye-vp);if(dot(n,v)<0.0)n=-n;
-  vec3 L1=normalize(v+vec3(0.3,0.2,0.6));float d=max(dot(n,L1),0.0);float d2=max(dot(n,normalize(vec3(-0.5,0.4,-0.3))),0.0);
-  float sp=pow(max(dot(n,normalize(L1+v)),0.0),30.0);float rim=pow(1.0-max(dot(n,v),0.0),2.5);
-  vec3 c=cor*(0.30+0.62*d+0.14*d2)+vec3(0.18)*sp;c=mix(c,vec3(0.06,0.75,0.62),sel*0.55)+vec3(0.1,0.9,0.75)*rim*sel*0.6;
+  vec3 base=pow(cor,vec3(2.2));float a=clamp(va,0.0,1.0);float a2=a*a;
+  float hemi=0.5+0.5*n.z;vec3 amb=mix(vec3(0.16,0.17,0.20),vec3(0.46,0.44,0.40),hemi)*mix(0.35,1.0,a2);
+  vec3 L1=normalize(v*0.55+vec3(0.35,0.15,0.80));float nl=dot(n,L1);float d1=max(nl,0.0);float wr=max((nl+0.4)/1.4,0.0);
+  vec3 L2=normalize(-v*0.2+vec3(-0.65,0.35,-0.25));float d2=max(dot(n,L2),0.0);
+  vec3 h=normalize(L1+v);float fr=0.04+0.96*pow(1.0-max(dot(h,v),0.0),5.0);
+  float sp=pow(max(dot(n,h),0.0),brilho)*fr*(brilho>40.0?2.2:1.0);
+  float rim=pow(1.0-max(dot(n,v),0.0),3.0);
+  vec3 c=base*(amb+vec3(1.0,0.96,0.90)*mix(d1,wr,0.45)*0.95*mix(0.6,1.0,a)+vec3(0.50,0.58,0.72)*d2*0.32)
+    +vec3(1.0)*sp*0.55*a+vec3(0.55,0.62,0.75)*rim*0.18*a;
+  c=pow(c,vec3(1.0/2.2));
+  c=mix(c,vec3(0.06,0.75,0.62),sel*0.5)+vec3(0.1,0.9,0.75)*rim*sel*0.55;
   o=vec4(c,alfa);}`;
 function g3Viewer(cv,meshes,o){o=o||{};
   const gl=cv.getContext("webgl2",{antialias:true,premultipliedAlpha:false});if(!gl)return null;
   const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x;};
   const pg=gl.createProgram();gl.attachShader(pg,sh(gl.VERTEX_SHADER,G3_VS));gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,G3_FS));gl.linkProgram(pg);gl.useProgram(pg);
-  const U=n=>gl.getUniformLocation(pg,n);const lp=gl.getAttribLocation(pg,"p"),ln=gl.getAttribLocation(pg,"n");
+  const U=n=>gl.getUniformLocation(pg,n);const lp=gl.getAttribLocation(pg,"p"),ln=gl.getAttribLocation(pg,"n"),la=gl.getAttribLocation(pg,"ao");
   const up=m=>{if(m.vao)return;m.vao=gl.createVertexArray();gl.bindVertexArray(m.vao);
     const b1=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b1);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(m.g.p),gl.STATIC_DRAW);gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,3,gl.FLOAT,false,0,0);
     const b2=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b2);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(m.g.n),gl.STATIC_DRAW);gl.enableVertexAttribArray(ln);gl.vertexAttribPointer(ln,3,gl.FLOAT,false,0,0);
-    const b3=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b3);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(m.g.i),gl.STATIC_DRAW);m.nI=m.g.i.length;m.bufs=[b1,b2,b3];gl.bindVertexArray(null);};
+    const b3=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,b3);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,m.g.i instanceof Uint32Array?m.g.i:new Uint32Array(m.g.i),gl.STATIC_DRAW);m.nI=m.g.i.length;m.bufs=[b1,b2,b3];
+    if(la>=0){if(m.g.a){const b4=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b4);gl.bufferData(gl.ARRAY_BUFFER,m.g.a,gl.STATIC_DRAW);gl.enableVertexAttribArray(la);gl.vertexAttribPointer(la,1,gl.FLOAT,false,0,0);m.bufs.push(b4);}
+      else{gl.disableVertexAttribArray(la);gl.vertexAttrib1f(la,0.92);}}
+    gl.bindVertexArray(null);};
   meshes.forEach(m=>{m.mo=m.mo||g3M.id();up(m);});
   const st={yaw:o.yaw??0.5,pitch:o.pitch??0.25,dist:o.dist||120,alvo:o.alvo||[0,0,0],sel:null,xray:false};
   let VP=null,eye=[0,0,0];
@@ -94,7 +124,7 @@ function g3Viewer(cv,meshes,o){o=o||{};
     gl.uniform3fv(U("eye"),eye);
     const lista=meshes.filter(m=>!m.oculto);
     const transp=m=>(m.alfa!=null&&m.alfa<1)||(st.xray&&m.osso);
-    const des=m=>{gl.bindVertexArray(m.vao);gl.uniformMatrix4fv(U("mvp"),false,g3M.mul(VP,m.mo));gl.uniformMatrix4fv(U("mo"),false,m.mo);gl.uniform3fv(U("cor"),m.cor);
+    const des=m=>{gl.bindVertexArray(m.vao);gl.uniformMatrix4fv(U("mvp"),false,g3M.mul(VP,m.mo));gl.uniformMatrix4fv(U("mo"),false,m.mo);gl.uniform3fv(U("cor"),m.cor);gl.uniform1f(U("brilho"),m.brilho||24);if(la>=0&&!m.g.a)gl.vertexAttrib1f(la,0.92);
       gl.uniform1f(U("alfa"),st.xray&&m.osso?0.26:(m.alfa??1));gl.uniform1f(U("sel"),st.sel&&m.zona===st.sel?1:0);gl.drawElements(gl.TRIANGLES,m.nI,gl.UNSIGNED_INT,0);};
     gl.disable(gl.BLEND);gl.depthMask(true);lista.filter(m=>!transp(m)).forEach(des);
     gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
@@ -142,7 +172,19 @@ function g3Inv(m){const a=m,inv=new Array(16);
 function g3Unp(inv,x,y,z){const v=[inv[0]*x+inv[4]*y+inv[8]*z+inv[12],inv[1]*x+inv[5]*y+inv[9]*z+inv[13],inv[2]*x+inv[6]*y+inv[10]*z+inv[14],inv[3]*x+inv[7]*y+inv[11]*z+inv[15]];return [v[0]/v[3],v[1]/v[3],v[2]/v[3]];}
 
 /* ---- cores ---- */
-const G3C={osso:[0.93,0.88,0.77],dente:[0.99,0.98,0.94],canal:[0.96,0.77,0.25],nervo:[0.98,0.86,0.32],musc:[0.84,0.45,0.40],disco:[0.52,0.72,0.84],retro:[0.86,0.58,0.55]};
+const G3C={osso:[0.90,0.84,0.72],dente:[0.97,0.96,0.92],raiz:[0.93,0.86,0.70],temporal:[0.86,0.80,0.69],canal:[0.95,0.74,0.24],nervo:[0.98,0.86,0.32],musc:[0.80,0.42,0.38],disco:[0.52,0.72,0.84],retro:[0.86,0.58,0.55]};
+/* ---- versões com malhas anatômicas (pré-calculadas) ---- */
+function g3DeCab(cab){const ms=cab.meshes.map(x=>({g:x.g,cor:G3C[x.cor]||G3C.osso,zona:x.zona||undefined,osso:!!x.osso,brilho:x.brilho,papel:x.papel}));
+  (cab.tubos||[]).forEach(t=>ms.push({g:g3Tubo(g3Suave(t.pts,5),t.r,t.r,{seg:14}),cor:G3C[t.cor]||G3C.canal,zona:t.zona,canal:!!t.canal,brilho:34}));return ms;}
+async function g3MandibulaHD(){const cab=await g3Baixar("mandibula");return {ms:g3DeCab(cab),alvo:cab.alvo,dist:cab.dist,yaw:cab.yaw,pitch:cab.pitch};}
+async function g3TerceiroHD(){const cab=await g3Baixar("terceiro");
+  return {ms:g3DeCab(cab),alvo:cab.alvo,dist:cab.dist,yaw:cab.yaw,pitch:cab.pitch,xray:cab.xray,
+    vistas:[["Vestibular",-(Math.PI/2+0.2),0.15],["Oclusal",-Math.PI/2,1.35],["Lingual",Math.PI/2+0.2,0.15]]};}
+async function g3AtmHD(){const cab=await g3Baixar("atm");const M=g3Atm();
+  const c=cab.meshes.find(x=>x.papel==="condilo"),t=cab.meshes.find(x=>x.papel==="temporal");
+  if(c){M.atm.condilo.g=c.g;M.atm.condilo.brilho=c.brilho;}
+  const mt=M.ms.find(x=>x.zona==="temporal");if(t&&mt){mt.g=t.g;mt.brilho=t.brilho;mt.cor=G3C.temporal;}
+  return M;}
 /* ---- mandíbula inteira, com as regiões de Dingman e Natvig ---- */
 function g3Mandibula(){
   const A=tcArcada();const smax=A.L[A.L.length-1]-A.mid-0.5;const ms=[];
@@ -221,16 +263,19 @@ function g3AtmPose(M,vw,modo,t){
   return {solto,abertura:Math.round(t*100)};}
 
 /* ---- widget das aulas ---- */
-const G3_MOD={mandibula:g3Mandibula,terceiro:g3Terceiro,atm:g3Atm};
+const G3_MOD={mandibula:()=>g3MandibulaHD().catch(e=>{console.warn(e);return g3Mandibula();}),terceiro:()=>g3TerceiroHD().catch(e=>{console.warn(e);return g3Terceiro();}),atm:()=>g3AtmHD().catch(e=>{console.warn(e);return g3Atm();})};
 const G3_VISTAS={mandibula:[["Frente",0,0.15],["Lado",Math.PI/2,0.1],["De cima",0,1.35],["Por dentro",Math.PI,0.35]],
   terceiro:[["Vestibular",Math.PI/2+0.2,0.15],["Oclusal",Math.PI/2,1.35],["Lingual",-Math.PI/2-0.2,0.15]],atm:[["Lado",Math.PI/2,0.05],["Oblíqua",Math.PI/2+0.7,0.35],["De frente",0.02,0.1]]};
 function g3Limpar(){G3.inst=G3.inst.filter(x=>{if(x.el&&x.el.isConnected)return true;try{x.destroy();}catch(e){}return false;});}
 function g3Widget(el,s){
-  const mod=G3_MOD[s.modelo]();const zonas=s.zonas||[];let sel=zonas.length?zonas[0].k:null;
+  el.innerHTML=`<div class="g3box"><div class="tcload" style="color:var(--muted)">Carregando o modelo 3D…</div></div>`;
+  Promise.resolve(G3_MOD[s.modelo]()).then(mod=>{if(el.isConnected)g3Montar(el,s,mod);});}
+function g3Montar(el,s,mod){
+  const zonas=s.zonas||[];let sel=zonas.length?zonas[0].k:null;const VIS=mod.vistas||G3_VISTAS[s.modelo];
   const atm=s.modelo==="atm";let modo="normal",t=0,play=null;
   el.innerHTML=`<div class="wgrid g3v"><div>
       <div class="g3box"><canvas class="g3cv nosw" aria-label="Modelo 3D: arraste para girar, use dois dedos ou a roda do mouse para aproximar"></canvas><span class="g3dica">Arraste para girar · aproxime com dois dedos</span></div>
-      <div class="chips g3ctl">${G3_VISTAS[s.modelo].map((v,i)=>`<button class="chip" data-vi="${i}">${v[0]}</button>`).join("")}${atm?"":`<button class="chip ${mod.xray?"on":""}" id="g3x" aria-pressed="${!!mod.xray}">Ver por dentro</button>`}</div>
+      <div class="chips g3ctl">${VIS.map((v,i)=>`<button class="chip" data-vi="${i}">${v[0]}</button>`).join("")}${atm?"":`<button class="chip ${mod.xray?"on":""}" id="g3x" aria-pressed="${!!mod.xray}">Ver por dentro</button>`}</div>
       ${atm?`<div class="chips g3ctl">${[["normal","Normal"],["comred","Com redução"],["semred","Sem redução"],["luxacao","Luxação"]].map(([k,l])=>`<button class="chip ${k===modo?"on":""}" data-md="${k}">${l}</button>`).join("")}</div>
         <div class="g3ab"><button class="btn small" id="g3play">Abrir e fechar</button><label class="tcl" style="color:inherit">Abertura <input type="range" id="g3t" min="0" max="100" value="0"></label></div>`:""}
       ${zonas.length?`<div class="chips" role="group" aria-label="${esc(s.titulo)}">${zonas.map(z=>`<button class="chip ${z.k===sel?"on":""}" data-z="${z.k}" aria-pressed="${z.k===sel}">${esc(z.nome)}</button>`).join("")}</div>`:""}</div>
@@ -243,7 +288,7 @@ function g3Widget(el,s){
   if(!vw){el.querySelector(".g3box").innerHTML=`<div class="tcload" style="color:var(--muted)">Este aparelho não tem WebGL 2, necessário para o modelo 3D.</div>`;}
   else{if(mod.xray)vw.xray(true);G3.inst.push({el,destroy(){if(play)cancelAnimationFrame(play);vw.destroy();}});}
   el.querySelectorAll("[data-z]").forEach(b=>b.onclick=()=>{sel=b.dataset.z;mostrar();});
-  el.querySelectorAll("[data-vi]").forEach(b=>b.onclick=()=>{const v=G3_VISTAS[s.modelo][+b.dataset.vi];if(vw)vw.vista(v[1],v[2]);});
+  el.querySelectorAll("[data-vi]").forEach(b=>b.onclick=()=>{const v=VIS[+b.dataset.vi];if(vw)vw.vista(v[1],v[2]);});
   const bx=el.querySelector("#g3x");if(bx)bx.onclick=()=>{const on=bx.getAttribute("aria-pressed")!=="true";bx.setAttribute("aria-pressed",on);bx.classList.toggle("on",on);if(vw)vw.xray(on);};
   if(atm&&vw){const ex=el.querySelector("#g3e"),rg=el.querySelector("#g3t");
     const TX={normal:"O côndilo gira nos primeiros milímetros e depois desliza para a frente pela eminência, com o disco acompanhando sobre ele.",

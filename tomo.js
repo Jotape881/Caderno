@@ -24,7 +24,39 @@ function tcArcPt(A,s,lado){const alvo=A.mid+lado*s;let i=1;while(i<A.L.length-1&
   return {x:p[0],y:p[1],tx,ty,nx,ny};}
 function tcNovoVol(nx,ny,nz,h,x0,y0,z0){const N=nx*ny*nz;return {nx,ny,nz,h:[h,h,h],o:[x0,y0,z0],v:new Int16Array(N).fill(-1000),nome:"",fonte:"sim"};}
 
-/* ---------- gerador do exame simulado ---------- */
+
+/* ---------- exames simulados pré-calculados (data/tc): anatomia esculpida em alta resolução ---------- */
+TC.dir="data/tc/";TC.vols={};TC.ordem=[];
+async function tcDescomp(buf){const b=new Uint8Array(buf);if(b.length<2||b[0]!==0x1f||b[1]!==0x8b)return buf;
+  if(typeof DecompressionStream==="undefined")throw new Error("Este navegador não descompacta arquivos.");
+  return await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();}
+/* os exames vêm como texto base64 de um arquivo gzip */
+function tcB64(t){t=t.replace(/\s+/g,"");const s=atob(t),n=s.length,u=new Uint8Array(n);for(let i=0;i<n;i++)u[i]=s.charCodeAt(i);return u.buffer;}
+async function tcBaixarGz(arq){
+  const r=await fetch(TC.dir+arq);if(!r.ok)throw new Error("Não consegui baixar "+arq+".");
+  return new Uint8Array(await tcDescomp(tcB64(await r.text())));}
+async function tcMeta(){if(!TC.meta){const r=await fetch(TC.dir+"meta.json");if(!r.ok)throw new Error("Sem metadados do exame.");TC.meta=await r.json();}return TC.meta;}
+function tcBase(){if(!TC.base)TC.base=tcBaixarGz("base.txt").catch(e=>{TC.base=null;throw e;});return TC.base;}
+async function tcCaso(caso){
+  if(TC.vols[caso])return TC.vols[caso];
+  const M=await tcMeta();const [nx,ny,nz]=M.n;const C=M.casos[caso]||{};
+  const [base,bloco]=await Promise.all([tcBase(),C.arq?tcBaixarGz(C.arq):Promise.resolve(null)]);
+  if(base.length!==nx*ny*nz)throw new Error("Exame incompleto.");
+  const V={nx,ny,nz,h:[M.h,M.h,M.h],o:M.o.slice(),v:new Int16Array(nx*ny*nz),nome:(TC_CASOS[caso]||{}).nome||caso,caso,fonte:"sim"};
+  const v=V.v,ka=M.escala[0],kb=M.escala[1];
+  /* ruído do aparelho (determinístico, perto de gaussiano) */
+  let s=(2166136261^caso.length*16777619)>>>0||7;
+  for(let q=0;q<v.length;q++){s^=s<<13;s>>>=0;s^=s>>17;s^=s<<5;s>>>=0;
+    const n=((s&1023)+((s>>>10)&1023)+((s>>>20)&1023)-1534.5)*0.066;v[q]=base[q]*ka+kb+n;}
+  if(bloco){const [i0,j0,k0,ni,nj,nk]=C.caixa;let p=0;
+    for(let k=0;k<nk;k++)for(let j=0;j<nj;j++){const b=i0+nx*((j0+j)+ny*(k0+k));for(let i=0;i<ni;i++,p++){s^=s<<13;s>>>=0;s^=s>>17;s^=s<<5;s>>>=0;
+      const n=((s&1023)+((s>>>10)&1023)+((s>>>20)&1023)-1534.5)*0.066;v[b+i]=bloco[p]*ka+kb+n;}}}
+  V.arcada={c:M.arcada};V.canais=C.canais||M.canais;V.alvo=C.alvo||null;V.trz=M.trz;
+  TC.vols[caso]=V;TC.ordem=TC.ordem.filter(x=>x!==caso);TC.ordem.push(caso);
+  while(TC.ordem.length>2){delete TC.vols[TC.ordem.shift()];}
+  return V;}
+
+/* ---------- gerador antigo (reserva, se o navegador não conseguir abrir os arquivos) ---------- */
 const TC_CASOS={
   normal:{nome:"Exame normal",desc:"Dentes completos, canal mandibular, seios e fossas nasais sem alterações."},
   "terceiro-molar":{nome:"Terceiro molar incluso",desc:"Terceiro molar inferior direito mesioangular, com as raízes encostadas no canal mandibular."},
@@ -193,17 +225,19 @@ function tcCurva(V,pts,passo){const out=[];const P=tcSpline(pts,12);let acc=0;ou
   for(let i=0;i<out.length;i++){const a=out[Math.max(0,i-1)],b=out[Math.min(out.length-1,i+1)];let tx=(b.x-a.x)*V.h[0],ty=(b.y-a.y)*V.h[1];const l=Math.hypot(tx,ty)||1;tx/=l;ty/=l;out[i].nx=ty;out[i].ny=-tx;}
   const cx=out.reduce((s,p)=>s+p.x,0)/out.length,cy=out.reduce((s,p)=>s+p.y,0)/out.length;
   for(const p of out){if((p.nx*(p.x-cx)+p.ny*(p.y-cy))<0){p.nx=-p.nx;p.ny=-p.ny;}}
-  return out;}
-function tcPanoramica(V,C,L,slab){const nz=V.nz,w=C.length,h=nz,px=new Uint8ClampedArray(w*h);const n=Math.max(1,Math.round(slab/0.75));
-  for(let c=0;c<w;c++){const p=C[c];for(let r=0;r<h;r++){const k=nz-1-r;let s=0;for(let t=-n;t<=n;t++){const off=t*0.75;s+=tcAmostra(V,p.x+p.nx*off/V.h[0],p.y+p.ny*off/V.h[1],k);}
-    px[r*w+c]=L[Math.round(s/(2*n+1))-V.min]||0;}}
-  return {w,h,px,sx:0.75,sy:V.h[2]};}
+  out.passo=passo;return out;}
+function tcPanoramica(V,C,L,esp){const nz=V.nz,w=C.length,h=nz,px=new Uint8ClampedArray(w*h);const st=V.h[0];const n=Math.max(0,Math.round(esp/2/st));
+  const acc=new Float32Array(w*h);
+  for(let c=0;c<w;c++){const p=C[c];for(let t=-n;t<=n;t++){const off=t*st;const x=p.x+p.nx*off/V.h[0],y=p.y+p.ny*off/V.h[1];
+    for(let r=0;r<h;r++)acc[r*w+c]+=tcAmostra(V,x,y,nz-1-r);}}
+  const d=2*n+1;for(let q=0;q<w*h;q++)px[q]=L[Math.round(acc[q]/d)-V.min]||0;
+  return {w,h,px,sx:C.passo||0.75,sy:V.h[2]};}
 function tcTransversal(V,p,L,meia,k0,k1){const nz=V.nz;k0=Math.max(0,k0||0);k1=Math.min(nz-1,k1==null?nz-1:k1);const st=0.3,w=Math.round(2*meia/st),h=k1-k0+1,px=new Uint8ClampedArray(w*h);
   for(let c=0;c<w;c++){const off=-meia+c*st;const x=p.x-p.nx*off/V.h[0],y=p.y-p.ny*off/V.h[1];for(let r=0;r<h;r++){px[r*w+c]=L[Math.round(tcAmostra(V,x,y,k1-r))-V.min]||0;}}
   return {w,h,px,sx:st,sy:V.h[2]};}
 
 function tcViewer(el,o){o=o||{};
-  const S={V:null,cur:[0,0,0],wl:TC_JAN.osso[0],ww:TC_JAN.osso[1],L:null,modo:null,med:{},vista:o.vista||(o.compacto?"ax":"grade"),curvaPts:null,desenhando:false,panoPos:0.5,v3d:null,lim3d:500};
+  const S={V:null,cur:[0,0,0],wl:TC_JAN.osso[0],ww:TC_JAN.osso[1],L:null,modo:null,med:{},vista:o.vista||(o.compacto?"ax":"grade"),curvaPts:null,desenhando:false,panoPos:0.5,v3d:null,lim3d:500,esp:10,canal:false,m3:"sup"};
   const compacto=!!o.compacto;
   const vistas=o.vistas||["ax","co","sa","pano","3d"];
   const NOMES={ax:"Axial",co:"Coronal",sa:"Sagital",pano:"Panorâmica",grade:"Todos","3d":"3D"};
@@ -225,13 +259,14 @@ function tcViewer(el,o){o=o||{};
     if(S.v3d){S.v3d.destroy();S.v3d=null;}
     if(S.vista==="grade")area.innerHTML=`<div class="tcg">${painel("ax")}${painel("co")}${painel("sa")}<div class="tcp" data-p="3d"><div class="tch"><span class="tcdot" style="background:#fff"></span>3D<span class="tcsp"></span></div><canvas class="tccv nosw" data-c="3d"></canvas>${ctrl3d()}</div></div>`;
     else if(S.vista==="pano")area.innerHTML=`<div class="tcpano"><div class="tcp" data-p="pano"><div class="tch">Panorâmica reconstruída<span class="tcsp"></span><span class="tcpos" id="tcPos-pano"></span></div><canvas class="tccv nosw" data-c="pano"></canvas><input type="range" class="tcr" data-r="pano" min="0" max="1000" value="${Math.round(S.panoPos*1000)}" aria-label="Posição do corte transversal"></div>
+      <div class="tcrow tcpctl"><span class="tcrl">Espessura</span><div class="tcseg" role="group" aria-label="Espessura da panorâmica">${[[1,"Fina"],[10,"Média"],[20,"Espessa"]].map(([e,l])=>`<button class="tcb${S.esp===e?" on":""}" data-esp="${e}" aria-pressed="${S.esp===e}">${l}</button>`).join("")}</div>${S.V&&S.V.canais?`<button class="tcb${S.canal?" on":""}" data-canal aria-pressed="${S.canal}">Mostrar o canal</button>`:""}</div>
       <div class="tcpd">${S.desenhando?"":painel("ax")}<div class="tcp" data-p="tr"><div class="tch">Corte transversal<span class="tcsp"></span><span class="tcpos">vestibular à esquerda</span></div><canvas class="tccv nosw" data-c="tr"></canvas></div></div>
       ${S.V&&S.V.fonte!=="sim"?`<div class="tcrow"><button class="tcb" id="tcCurva">${S.curvaPts?"Desenhar a curva de novo":"Desenhar a curva no axial"}</button><span class="muted" style="font-size:13px">Toque nos dentes do corte axial, de um lado ao outro, e depois em Pronto.</span></div>`:""}</div>`;
     else if(S.vista==="3d")area.innerHTML=`<div class="tcp" data-p="3d"><div class="tch">Reconstrução 3D<span class="tcsp"></span><span class="tcpos">arraste para girar</span></div><canvas class="tccv tcbig nosw" data-c="3d"></canvas>${ctrl3d()}</div>`;
     else area.innerHTML=`<div class="tcone">${painel(S.vista)}</div>`;
     bindArea();desenhar();
   };
-  const ctrl3d=()=>`<div class="tcrow"><label class="tcl">Limiar <input type="range" class="tcr3" min="${S.V&&S.V.fonte!=="sim"?Math.round(S.V.r3d[0]):-200}" max="${S.V&&S.V.fonte!=="sim"?Math.round(S.V.r3d[1]):2400}" value="${S.lim3d}" aria-label="Limiar da reconstrução 3D"></label><button class="tcb" data-m3="sup">Superfície</button><button class="tcb" data-m3="mip">MIP</button></div>`;
+  const ctrl3d=()=>`<div class="tcrow"><label class="tcl">Limiar <input type="range" class="tcr3" min="${S.V&&S.V.fonte!=="sim"?Math.round(S.V.r3d[0]):-200}" max="${S.V&&S.V.fonte!=="sim"?Math.round(S.V.r3d[1]):2400}" value="${S.lim3d}" aria-label="Limiar da reconstrução 3D"></label>${[["sup","Superfície"],["vol","Volume"],["mip","MIP"]].map(([k,l])=>`<button class="tcb${S.m3===k?" on":""}" data-m3="${k}">${l}</button>`).join("")}</div>`;
   const maxIdx=k=>k==="ax"?S.V.nz-1:k==="co"?S.V.ny-1:S.V.nx-1;
   const idxDe=k=>k==="ax"?S.cur[2]:k==="co"?S.cur[1]:S.cur[0];
   const setIdx=(k,val)=>{val=Math.max(0,Math.min(maxIdx(k),val|0));if(k==="ax")S.cur[2]=val;else if(k==="co")S.cur[1]=val;else S.cur[0]=val;};
@@ -247,6 +282,7 @@ function tcViewer(el,o){o=o||{};
       if(S.desenhando&&S.curvaPts){ctx.fillStyle="#FFE066";S.curvaPts.forEach(p=>{ctx.beginPath();ctx.arc(ox+(p[0]+.5)*mx,oy+(p[1]+.5)*my,3.5,0,7);ctx.fill();});}}
     if(k==="co"){const X=ox+(S.cur[0]+.5)*mx,Y=oy+(V.nz-1-S.cur[2]+.5)*my;linha(TC_COR.sa,X,oy,X,oy+H);linha(TC_COR.ax,ox,Y,ox+W,Y);}
     if(k==="sa"){const X=ox+(S.cur[1]+.5)*mx,Y=oy+(V.nz-1-S.cur[2]+.5)*my;linha(TC_COR.co,X,oy,X,oy+H);linha(TC_COR.ax,ox,Y,ox+W,Y);}
+    if(k==="ax"&&S.canal)canalAx(g);
     rotulos(ctx,k,g);desenhaMed(k);
     const pos=el.querySelector("#tcPos-"+k);if(pos)pos.textContent=mm(k)+" mm";
     const r=area.querySelector(`input[data-r="${k}"]`);if(r){r.max=maxIdx(k);r.value=idxDe(k);}
@@ -264,12 +300,27 @@ function tcViewer(el,o){o=o||{};
     if(k===S.ultimaMed)info.textContent="Medida: "+lab+". Toque em Régua de novo para medir outra coisa.";};
   const desenhaPano=()=>{const V=S.V;const cv=area.querySelector('canvas[data-c="pano"]');if(!cv)return;
     if(!S.curva){const g=tcPintar(cv,{w:2,h:2,px:new Uint8ClampedArray(4),sx:1,sy:1});g.ctx.fillStyle="#bbb";g.ctx.font="600 13px system-ui";g.ctx.textAlign="center";g.ctx.fillText("Desenhe a curva no corte axial para gerar a panorâmica.",g.W/2,g.H/2);return;}
-    if(!S.panoImg||S.panoKey!==S.wl+"|"+S.ww)S.panoImg=tcPanoramica(V,S.curva,S.L,3),S.panoKey=S.wl+"|"+S.ww;
+    const pk=S.wl+"|"+S.ww+"|"+S.esp;if(!S.panoImg||S.panoKey!==pk)S.panoImg=tcPanoramica(V,S.curva,S.L,S.esp),S.panoKey=pk;
     const g=tcPintar(cv,S.panoImg);g.img=S.panoImg;geo.pano=g;const X=g.ox+(S.panoPos*(S.curva.length-1)+.5)*g.mx;g.ctx.strokeStyle="#FF6B6B";g.ctx.lineWidth=1.5;g.ctx.beginPath();g.ctx.moveTo(X,g.oy);g.ctx.lineTo(X,g.oy+S.panoImg.h*g.my);g.ctx.stroke();
     g.ctx.font="600 11px system-ui";g.ctx.fillStyle="rgba(255,255,255,.75)";g.ctx.textAlign="left";g.ctx.fillText("D",g.ox+6,g.oy+14);g.ctx.textAlign="right";g.ctx.fillText("E",g.ox+S.panoImg.w*g.mx-6,g.oy+14);
     const p=S.curva[Math.round(S.panoPos*(S.curva.length-1))];const tv=area.querySelector('canvas[data-c="tr"]');
-    if(tv&&p){const kz=V.fonte==="sim"?[Math.round((-8-V.o[2])/V.h[2]),Math.round((62-V.o[2])/V.h[2])]:[0,V.nz-1];const img=tcTransversal(V,p,S.L,18,kz[0],kz[1]);const g2=tcPintar(tv,img);g2.img=img;geo.tr=g2;rotT(g2);desenhaMed("tr");desenhaMed("pano");}
+    if(S.canal)canalPano(g);
+    if(tv&&p){const kz=V.fonte==="sim"?(V.trz?[Math.round((V.trz[0]-V.o[2])/V.h[2]),Math.round((V.trz[1]-V.o[2])/V.h[2])]:[Math.round((-8-V.o[2])/V.h[2]),Math.round((62-V.o[2])/V.h[2])]):[0,V.nz-1];const img=tcTransversal(V,p,S.L,18,kz[0],kz[1]);const g2=tcPintar(tv,img);g2.img=img;g2.kz=kz;geo.tr=g2;rotT(g2);if(S.canal)canalTr(g2,p,kz);desenhaMed("tr");desenhaMed("pano");}
     const pos=el.querySelector("#tcPos-pano");if(pos)pos.textContent=Math.round(S.panoPos*100)+"% da curva";};
+  /* canal mandibular sobreposto (para estudar o trajeto) */
+  const CAN="#E04BD6";
+  const mmVox=(q)=>[(q[0]-S.V.o[0])/S.V.h[0],(q[1]-S.V.o[1])/S.V.h[1],(q[2]-S.V.o[2])/S.V.h[2]];
+  const canalPano=(g)=>{const V=S.V,C=S.curva;if(!V.canais||!C)return;const {ctx,ox,oy,mx,my}=g;ctx.save();ctx.strokeStyle=CAN;ctx.lineWidth=2.6;ctx.lineCap="round";ctx.lineJoin="round";ctx.globalAlpha=.9;
+    for(const lin of V.canais){ctx.beginPath();let on=false;for(const q of lin){const [vx,vy,vz]=mmVox(q);let bi=0,bd=1e9;for(let i=0;i<C.length;i+=2){const d=(C[i].x-vx)**2+(C[i].y-vy)**2;if(d<bd){bd=d;bi=i;}}
+      if(Math.sqrt(bd)*V.h[0]>22){on=false;continue;}const X=ox+(bi+.5)*mx,Y=oy+(V.nz-1-vz+.5)*my;if(on)ctx.lineTo(X,Y);else{ctx.moveTo(X,Y);on=true;}}ctx.stroke();}
+    ctx.restore();};
+  const canalTr=(g,p,kz)=>{const V=S.V;if(!V.canais)return;const {ctx,ox,oy,mx,my}=g;const P=[V.o[0]+p.x*V.h[0],V.o[1]+p.y*V.h[1]];const n=[p.nx,p.ny],t=[-p.ny,p.nx];
+    for(const lin of V.canais)for(let i=0;i<lin.length-1;i++){const a=lin[i],b=lin[i+1];const da=(a[0]-P[0])*t[0]+(a[1]-P[1])*t[1],db=(b[0]-P[0])*t[0]+(b[1]-P[1])*t[1];if(da*db>0||da===db)continue;
+      const f=da/(da-db);const q=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];const nd=(q[0]-P[0])*n[0]+(q[1]-P[1])*n[1];if(Math.abs(nd)>18||Math.abs((q[0]-P[0])*t[0]+(q[1]-P[1])*t[1])>2)continue;
+      const off=-nd;const cx=ox+((off+18)/0.3)*mx,cy=oy+(kz[1]-(q[2]-V.o[2])/V.h[2]+.5)*my;ctx.save();ctx.strokeStyle=CAN;ctx.lineWidth=2;ctx.globalAlpha=.95;ctx.beginPath();ctx.arc(cx,cy,Math.max(4,1.6/0.3*mx),0,7);ctx.stroke();ctx.restore();}};
+  const canalAx=(g)=>{const V=S.V;if(!V.canais)return;const {ctx,ox,oy,mx,my}=g;const z=V.o[2]+S.cur[2]*V.h[2];
+    for(const lin of V.canais)for(let i=0;i<lin.length-1;i++){const a=lin[i],b=lin[i+1];if((a[2]-z)*(b[2]-z)>0||a[2]===b[2])continue;const f=(z-a[2])/(b[2]-a[2]);const q=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f];
+      const X=ox+((q[0]-V.o[0])/V.h[0]+.5)*mx,Y=oy+((q[1]-V.o[1])/V.h[1]+.5)*my;ctx.save();ctx.strokeStyle=CAN;ctx.lineWidth=2;ctx.beginPath();ctx.arc(X,Y,Math.max(4,1.6/V.h[0]*mx),0,7);ctx.stroke();ctx.restore();}};
   const rotT=(g)=>{g.ctx.font="600 11px system-ui";g.ctx.fillStyle="rgba(255,255,255,.75)";g.ctx.textAlign="left";g.ctx.fillText("V",g.ox+6,g.oy+g.img.h*g.my/2);g.ctx.textAlign="right";g.ctx.fillText("L",g.ox+g.img.w*g.mx-6,g.oy+g.img.h*g.my/2);};
   const desenhar=()=>{if(!S.V)return;
     if(S.vista==="grade"){["ax","co","sa"].forEach(desenha2d);inicia3d();}
@@ -279,7 +330,7 @@ function tcViewer(el,o){o=o||{};
     if(S.vista==="pano"&&area.querySelector('canvas[data-c="ax"]'))desenha2d("ax");};
   const inicia3d=()=>{const cv=area.querySelector('canvas[data-c="3d"]');if(!cv)return;
     if(!S.v3d){S.v3d=tc3d(cv,S.V);if(!S.v3d){const c=cv.getContext("2d");cv.width=cv.clientWidth;cv.height=cv.clientHeight;c.fillStyle="#000";c.fillRect(0,0,cv.width,cv.height);c.fillStyle="#ccc";c.font="13px system-ui";c.textAlign="center";c.fillText("Este aparelho não tem WebGL 2 para a reconstrução 3D.",cv.width/2,cv.height/2);return;}}
-    S.v3d.lim(S.lim3d);S.v3d.janela(S.wl,S.ww);S.v3d.render();};
+    S.v3d.lim(S.lim3d);S.v3d.janela(S.wl,S.ww);S.v3d.modo(S.m3);S.v3d.render();};
   /* converte clique no canvas para coordenadas do corte */
   const ptCorte=(k,e)=>{const g=geo[k];if(!g)return null;const r=e.target.getBoundingClientRect();const x=(e.clientX-r.left-g.ox)/g.mx,y=(e.clientY-r.top-g.oy)/g.my;if(x<0||y<0||x>g.img.w||y>g.img.h)return null;return [x,y];};
   const aplicaClique=(k,p)=>{const V=S.V;if(k==="ax"){S.cur[0]=Math.min(V.nx-1,p[0]|0);S.cur[1]=Math.min(V.ny-1,p[1]|0);}
@@ -299,8 +350,10 @@ function tcViewer(el,o){o=o||{};
       cv.addEventListener("pointerup",()=>{arr=false;});
       cv.addEventListener("wheel",e=>{if(k==="pano"||k==="tr")return;e.preventDefault();setIdx(k,idxDe(k)+(e.deltaY>0?-1:1));desenhar();},{passive:false});
     });
+    area.querySelectorAll("[data-esp]").forEach(b=>b.onclick=()=>{S.esp=+b.dataset.esp;area.querySelectorAll("[data-esp]").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b);});desenhaPano();});
+    const bcn=area.querySelector("[data-canal]");if(bcn)bcn.onclick=()=>{S.canal=!S.canal;bcn.classList.toggle("on",S.canal);bcn.setAttribute("aria-pressed",S.canal);desenhar();};
     const r3=area.querySelector(".tcr3");if(r3)r3.oninput=()=>{S.lim3d=+r3.value;if(S.v3d){S.v3d.lim(S.lim3d);S.v3d.render();}};
-    area.querySelectorAll("[data-m3]").forEach(b=>b.onclick=()=>{if(S.v3d){S.v3d.modo(b.dataset.m3);S.v3d.render();}area.querySelectorAll("[data-m3]").forEach(x=>x.classList.toggle("on",x===b));});
+    area.querySelectorAll("[data-m3]").forEach(b=>b.onclick=()=>{S.m3=b.dataset.m3;if(S.v3d){S.v3d.modo(S.m3);S.v3d.render();}area.querySelectorAll("[data-m3]").forEach(x=>x.classList.toggle("on",x===b));});
     const bc=area.querySelector("#tcCurva");if(bc)bc.onclick=()=>{if(!S.desenhando){S.desenhando=true;S.curvaPts=[];bc.textContent="Pronto";S.vistaAnt="pano";area.querySelector(".tcpano").insertAdjacentHTML("afterbegin",`<div class="tcone" id="tcAxCurva">${painel("ax")}</div>`);bindArea();desenha2d("ax");info.textContent="Toque nos dentes do corte axial, de um lado ao outro. Depois toque em Pronto.";}
       else{S.desenhando=false;if(S.curvaPts.length>=3){S.curva=tcCurva(S.V,S.curvaPts,0.6);S.panoImg=null;}montar();}};
   };
@@ -313,13 +366,14 @@ function tcViewer(el,o){o=o||{};
     const a=alvo||V.alvo;if(a){S.cur=[Math.round((a[0]-V.o[0])/V.h[0]),Math.round((a[1]-V.o[1])/V.h[1]),Math.round((a[2]-V.o[2])/V.h[2])].map((x,i)=>Math.max(0,Math.min([V.nx,V.ny,V.nz][i]-1,x)));}
     else S.cur=[V.nx>>1,V.ny>>1,V.nz>>1];
     S.curva=null;S.curvaPts=null;
-    if(V.fonte==="sim"&&V.arcada){const pts=[];const A=V.arcada;for(let i=0;i<A.c.length;i+=6)pts.push([(A.c[i][0]-V.o[0])/V.h[0],(A.c[i][1]-V.o[1])/V.h[1]]);S.curva=tcCurva(V,pts,0.75);
+    if(V.fonte==="sim"&&V.arcada){const pts=[];const A=V.arcada;for(let i=0;i<A.c.length;i+=6)pts.push([(A.c[i][0]-V.o[0])/V.h[0],(A.c[i][1]-V.o[1])/V.h[1]]);S.curva=tcCurva(V,pts,Math.max(0.4,V.h[0]));
       if(V.alvo){let best=0,bd=1e9;S.curva.forEach((p,i)=>{const d=Math.hypot(p.x-S.cur[0],p.y-S.cur[1]);if(d<bd){bd=d;best=i;}});S.panoPos=best/(S.curva.length-1);}}
     if(S.v3d){S.v3d.destroy();S.v3d=null;}
     if(o.lim3d!=null)S.lim3d=o.lim3d;
     info.textContent=V.fonte==="sim"?(TC_CASOS[V.caso]||{}).desc||"":`${V.nome||"Exame"}: ${V.nx} × ${V.ny} × ${V.nz} voxels de ${V.h.map(x=>x.toFixed(2).replace(".",",")).join(" × ")} mm.`;
     montar();};
-  const abrirCaso=(caso)=>{info.textContent="Montando o exame…";area.innerHTML=`<div class="tcload">Montando o exame simulado…</div>`;setTimeout(()=>{carregar(tcGerar(caso),o.alvo);},30);};
+  const abrirCaso=(caso)=>{info.textContent="Abrindo o exame…";area.innerHTML=`<div class="tcload">Abrindo o exame simulado…</div>`;const tok=S.tok=(S.tok||0)+1;
+    tcCaso(caso).then(V=>{if(tok===S.tok)carregar(V,o.alvo);}).catch(err=>{console.warn("Exame pré-calculado indisponível:",err);setTimeout(()=>{if(tok===S.tok)carregar(tcGerar(caso));},30);});};
   const sel=el.querySelector("#tcCaso");
   if(sel){sel.value=o.caso||"normal";sel.onchange=()=>{if(sel.value==="__dicom"){el.querySelector("#tcFile").click();sel.value=S.V&&S.V.caso||"normal";return;}abrirCaso(sel.value);};}
   const fi=el.querySelector("#tcFile");
@@ -346,6 +400,15 @@ void main(){
   vec3 fundo=mix(vec3(0.03,0.05,0.06),vec3(0.10,0.14,0.15),uv.y);
   if(a>b||b<0.0){o=vec4(fundo,1.);return;}
   a=max(a,0.0);float dt=(b-a)/steps;
+  if(mode==2){vec4 acc=vec4(0.0);vec3 Lv=normalize(-rd+cU*0.6+cR*0.3);float e2=1.6/160.0;
+    for(float i=0.0;i<900.0;i++){if(i>=steps||acc.a>0.97)break;vec3 p=ro+rd*(a+dt*(i+0.5));float v=S(p);
+      float al=smoothstep(thr-0.07,thr+0.16,v)*0.085+smoothstep(0.66,0.80,v)*0.22+smoothstep(0.235,0.262,v)*0.0011;
+      if(al<0.002)continue;
+      float sh=clamp(0.62+(v-S(p+Lv*e2))*5.5,0.25,1.25);
+      vec3 col=mix(vec3(0.42,0.25,0.14),vec3(0.86,0.63,0.42),smoothstep(thr-0.04,thr+0.22,v));
+      col=mix(col,vec3(1.0,0.96,0.88),smoothstep(0.68,0.84,v));
+      acc.rgb+=(1.0-acc.a)*al*col*sh;acc.a+=(1.0-acc.a)*al;}
+    o=vec4(fundo*(1.0-acc.a)+acc.rgb,1.0);return;}
   if(mode==1){float m=0.0;for(float i=0.0;i<900.0;i++){if(i>=steps)break;m=max(m,S(ro+rd*(a+dt*(i+0.5))));}
     float g=clamp((m-win.x)/(win.y-win.x),0.0,1.0);o=vec4(vec3(g),1.);return;}
   float tt=a,pr=a;bool hit=false;
@@ -404,7 +467,7 @@ function tc3d(cv,V){
   const wheel=e=>{e.preventDefault();st.dist=Math.max(1.1,Math.min(5,st.dist*(e.deltaY>0?1.08:0.93)));pede();};
   cv.addEventListener("pointerdown",down);cv.addEventListener("pointermove",move);cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);cv.addEventListener("wheel",wheel,{passive:false});
   cv.style.touchAction="none";
-  return {render:pede,lim(hu){st.thr=nrm(hu);},janela(wl,ww){st.win=[nrm(wl-ww/2),nrm(wl+ww/2)];},modo(m){st.mode=m==="mip"?1:0;},girar(y,p){st.yaw=y;st.pitch=p;pede();},
+  return {render:pede,lim(hu){st.thr=nrm(hu);},janela(wl,ww){st.win=[nrm(wl-ww/2),nrm(wl+ww/2)];},modo(m){st.mode=m==="mip"?1:m==="vol"?2:0;},girar(y,p){st.yaw=y;st.pitch=p;pede();},
     destroy(){cancelAnimationFrame(raf);cv.removeEventListener("pointerdown",down);cv.removeEventListener("pointermove",move);cv.removeEventListener("wheel",wheel);const lx=gl.getExtension("WEBGL_lose_context");if(lx)lx.loseContext();}};
 }
 
