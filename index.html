@@ -390,6 +390,59 @@ ol.rot li{padding:9px 0;border-top:1px solid var(--line)}
 .go-fav .traco{stroke:var(--ok);stroke-dasharray:none}
 .chip svg.i{width:15px;height:15px;vertical-align:-3px}
 .sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+/* figuras interativas das aulas */
+.osf{fill:var(--bone);stroke:none}
+.oss{fill:none;stroke:var(--bone-line);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.cav{fill:var(--bone-line);fill-opacity:.13;stroke:var(--bone-line);stroke-width:2;stroke-linejoin:round}
+.cavf{fill:var(--bone-line);fill-opacity:.13;stroke:none}
+.sut{fill:none;stroke:var(--bone-line);stroke-width:1.3;opacity:.6;stroke-linecap:round}
+.fino{fill:none;stroke:var(--bone-line);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.trc{fill:none;stroke:var(--bone-line);stroke-width:1.4;stroke-dasharray:5 5;opacity:.55}
+.raiz{fill:var(--tooth);stroke:var(--bone-line);stroke-width:1.3;opacity:.9}
+.polpa{fill:var(--bad);fill-opacity:.18;stroke:var(--bad);stroke-opacity:.45;stroke-width:1}
+.musc{fill:#E7B4AA;stroke:#9A4A3E;stroke-width:1.4;stroke-opacity:.6}
+.gord{fill:#F3E2B3;stroke:#A88B3A;stroke-width:1.2;stroke-opacity:.6}
+.muc{fill:#F4D7D2;stroke:#B0665B;stroke-width:1.4;stroke-opacity:.55}
+.glan{fill:#E9D2EA;stroke:#7D4F87;stroke-width:1.4;stroke-opacity:.7}
+.les{fill:var(--bone-line);fill-opacity:.2;stroke:var(--bone-line);stroke-width:1.6}
+.opq{fill:var(--surface);stroke:var(--bone-line);stroke-width:1.8}
+.pele{fill:#F7E7DC;stroke:var(--bone-line);stroke-width:2}
+.metal{fill:#C9D1D3;stroke:#4B5A5D;stroke-width:1.5}
+.cx{fill:var(--surface);stroke:var(--bone-line);stroke-width:1.6}
+.cxt{font:600 14px var(--font-body);fill:var(--ink)}
+.cxs{font:500 12.5px var(--font-body);fill:var(--muted)}
+.lbl2{font:600 13px var(--font-body);fill:var(--muted)}
+.za{fill:var(--pri);fill-opacity:.2;stroke:none}
+.zb{fill:none;stroke:var(--pri);stroke-width:13;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.45}
+.zf{fill:none;stroke:var(--bad);stroke-width:3;stroke-dasharray:7 5;stroke-linecap:round}
+.zt{font:700 15px var(--font-body);fill:var(--ink)}
+.fz{cursor:pointer}
+.fz .za{fill-opacity:.07;transition:fill-opacity .2s}
+.fz:hover .za{fill-opacity:.15}.fz.all .za{fill-opacity:.15}.fz.on .za{fill-opacity:.32}
+.fz .zb{stroke-opacity:.16;transition:stroke-opacity .2s}
+.fz.all .zb{stroke-opacity:.3}.fz.on .zb{stroke-opacity:.55}
+.fz .zf{opacity:.3;transition:opacity .2s}
+.fz.all .zf,.fz.on .zf{opacity:1}
+.fz .zd{opacity:.3;transition:opacity .2s}.fz.all .zd,.fz.on .zd{opacity:1}
+.fz .zt{fill:var(--muted);transition:fill .2s}
+.fz.all .zt{fill:var(--ink)}.fz.on .zt{fill:var(--pri)}
+.fz .hit{fill:none;stroke:transparent;stroke-width:26;pointer-events:stroke}
+.fz .hita{fill:transparent;stroke:none}
+.ffig{aspect-ratio:640/400}
+.ffig svg{width:100%;height:100%}
+:root[data-modo="noturno"] .musc{fill:#5A3530;stroke:#E7B4AA}
+:root[data-modo="noturno"] .gord{fill:#4A4126;stroke:#E8D49A}
+:root[data-modo="noturno"] .muc{fill:#4A3230;stroke:#F0B8AE}
+:root[data-modo="noturno"] .glan{fill:#3E2D44;stroke:#D9B6E0}
+:root[data-modo="noturno"] .pele{fill:#3A302B}
+:root[data-modo="noturno"] .metal{fill:#5E686B;stroke:#D7DEE0}
+.pes{fill:none;stroke:#4E7D75;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}.pesh{fill:#4E7D75}
+.pes2{fill:none;stroke:#AFC2BD;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}.pes2h{fill:#AFC2BD}
+.nec{fill:#ECE3C6;stroke:#8A7A4A;stroke-width:1.6}
+.coag{fill:#B5312F;fill-opacity:.75}
+:root[data-modo="noturno"] .pes{stroke:#86C9BA}:root[data-modo="noturno"] .pesh{fill:#86C9BA}
+:root[data-modo="noturno"] .pes2{stroke:#4D6460}:root[data-modo="noturno"] .pes2h{fill:#4D6460}
+:root[data-modo="noturno"] .nec{fill:#4A4532;stroke:#D9C98F}
 .chip.on .sw{outline:2px solid #fff}
 .rvg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin-top:12px}
 .rv{display:flex;flex-direction:column;gap:6px;text-align:left;border:1.5px solid var(--line);background:var(--glass);border-radius:14px;padding:14px;cursor:pointer;min-height:96px;color:var(--ink)}
@@ -448,6 +501,8 @@ ol.rot li{padding:9px 0;border-top:1px solid var(--line)}
   .tb .tr{grid-template-columns:minmax(0,1fr)}
   .tb .tk{padding-bottom:4px}
   .lbl.opc{display:none}
+  .wfig .fz:not(.on) .zt,.capa .ffig .zt,.wfig .opc2{display:none}
+  .wfig .fz.on .zt{font-size:21px}
   .slide{min-height:0}
   .secao{padding:18px 14px}
 }
@@ -595,6 +650,7 @@ details.sec summary .sw{margin-right:8px}
   </div>
 </div>
 <div id="modalRoot"></div>
+<script src="figs.js"></script>
 <script>
 "use strict";
 /* ---------- utilidades ---------- */
@@ -1640,7 +1696,7 @@ function bindTrilhaDash(m,cad){
   bindCentral(m,cad,()=>{const s=$("#trilha");if(s)s.scrollIntoView({behavior:"smooth",block:"start"});});
 }
 const focoHoje=cad=>{const ses=(S.pomo[hoje()]&&S.pomo[hoje()].sessoes)||[];return ses.filter(s=>MATS[cad].includes(s.materia)).reduce((a,s)=>a+(s.min||0),0);};
-function capaFig(a){const e=(S.res&&S.res.eixos||[]).find(x=>x.nome===a.eixo);
+function capaFig(a){if(a.fig&&typeof FIGS!=="undefined"&&FIGS[a.fig])return `<div class="fig ffig">${FIGS[a.fig](null)}</div>`;const e=(S.res&&S.res.eixos||[]).find(x=>x.nome===a.eixo);
   return `<div class="fig neb cfig" aria-hidden="true">${ic(e&&e.icone||"book")}<span>${esc(a.eixo)}</span></div>`;}
 function aulasOrdem(cad){const as=S.aulas.filter(a=>a.cad===cad&&a.tipo!=="simulado"&&a.tipo!=="prova");
   const T=cad==="residencia"?S.res:cad==="concurso"?S.con:null;if(!T)return as;
@@ -2232,7 +2288,7 @@ function bindSlide(a,cur,sl){
   sl.querySelectorAll("[data-rever]").forEach(b=>b.onclick=()=>irPara(a,+b.dataset.rever));
   if(cur.k==="s"){
     const s=cur.s;
-    if(s.t==="widget"&&WIDGETS[s.w])WIDGETS[s.w]($("#wbox"));
+    if(s.t==="widget"&&WIDGETS[s.w])WIDGETS[s.w]($("#wbox"),s);
     if(s.t==="caso"){
       sl.querySelectorAll("[data-cs]").forEach(b=>b.onclick=()=>{const i=+b.dataset.cs;const o=s.opcoes[i];
         b.classList.remove("right","wrong");b.classList.add(o[1]?"right":"wrong");
@@ -2359,6 +2415,7 @@ function deslocSVG(fav){
 }
 function placa(x1,y1,x2,y2){let h="";for(let i=0;i<4;i++){const t=i/3;h+=`<circle class="furo" cx="${Math.round(x1+(x2-x1)*t)}" cy="${Math.round(y1+(y2-y1)*t)}" r="4"/>`;}return `<line class="placa" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>${h}`;}
 const WIDGETS={
+  fig(el,s){figWidget(el,s);},
   regioes(el){
     let sel="angulo";
     const draw=()=>{
