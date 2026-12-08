@@ -9,7 +9,7 @@ Painel de estudos de odontologia com três cadernos separados:
 
 ## Visual
 
-Tema claro em lilás, no estilo de planner de estudos: menu flutuante, saudação do dia, cartões pastel e, nos painéis, uma agenda com calendário do mês e o que há em cada dia. O tema Noturno fica em Backup e ajustes, junto com o nome usado na saudação.
+Tema claro em azul-marinho, grafite e areia, com detalhes em bronze, no estilo de planner de estudos: menu escuro flutuante, saudação do dia, cartões pastel e, nos painéis, uma agenda com calendário do mês e o que há em cada dia. O tema Noturno (grafite com bronze) fica em Backup e ajustes, junto com o nome usado na saudação.
 
 ## Onde o progresso fica salvo
 
