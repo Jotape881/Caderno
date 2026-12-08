@@ -7,6 +7,10 @@ Painel de estudos de odontologia com três cadernos separados:
 - **Tomografia**: 8 aulas em 4 módulos para aprender do zero (fundamentos, planos e anatomia, aplicações em cirurgia, artefatos e laudo), visualizador com seis exames simulados dos maxilares, feitos a partir de uma anatomia esculpida em 0,5 mm (cortes axial, coronal e sagital, panorâmica reconstruída com espessura fina, média ou espessa, canal mandibular destacável, cortes transversais, régua e reconstrução 3D em superfície, volume ou MIP) e leitura de exames reais em DICOM sem compressão, feita só no aparelho.
 - **Concurso**: trilha de temas para concurso público de cirurgião-dentista.
 
+## Visual
+
+Tema claro em lilás, no estilo de planner de estudos: menu flutuante, saudação do dia, cartões pastel e, nos painéis, uma agenda com calendário do mês e o que há em cada dia. O tema Noturno fica em Backup e ajustes, junto com o nome usado na saudação.
+
 ## Onde o progresso fica salvo
 
 - **Dentro do Claude** (artefato): na conta, igual no celular e no computador.
@@ -34,7 +38,6 @@ data/               conteúdo em JSON
   concurso.json       trilha do concurso
   tc/                 exames simulados: base.txt (exame normal) e um bloco por caso, em gzip codificado em base64
   g3/                 malhas dos modelos 3D das aulas, no mesmo formato
-img/                texturas do visual
 ferramentas/anatomia/  scripts em Python (numpy, scipy, scikit-image) que esculpem a anatomia
                        e geram data/tc e data/g3: volume.py <caso>, depois exportar.py e malhas.py
 ```
